@@ -709,3 +709,153 @@
   width:38px!important;height:38px!important;
  }
 }
+
+/* Approved colorful stitched mockup — functional CSS, not a flat screenshot. */
+.page-main>.ja-stitched-reviews{
+ background:
+ radial-gradient(ellipse at 6% 23%,rgba(255,166,196,.32),transparent 34%),
+ radial-gradient(ellipse at 96% 66%,rgba(216,171,241,.31),transparent 39%),
+ linear-gradient(180deg,#fff0f6 0%,#ffe1ed 58%,#ffe8f2 100%)!important;
+ --ja-floral:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20220%20155%22%3E%3Cg%20stroke%3D%22%238f5673%22%20stroke-width%3D%222.2%22%20stroke-linecap%3D%22round%22%3E%3Cpath%20d%3D%22M12%20137C60%20121%2085%2072%20160%2024%22%20fill%3D%22none%22%2F%3E%3Cpath%20d%3D%22M53%20112C26%20105%2024%2080%2031%2070c20%2012%2027%2028%2022%2042M82%2086c-12-27-2-37%2014-43%205%2016%201%2031-14%2043M130%2048c-3-25%2016-32%2031-31-3%2017-12%2029-31%2031%22%20fill%3D%22%23b4d29b%22%2F%3E%3C%2Fg%3E%3Cg%20fill%3D%22%23ffc8de%22%20stroke%3D%22%23bd6186%22%20stroke-width%3D%222%22%3E%3Cpath%20d%3D%22M60%2063C30%2030%2065%2017%2078%2042c5-33%2037-23%2031%202%2030-12%2039%2022%2012%2034%2020%2024-8%2044-27%2025-8%2032-39%2015-34-11-29%2013-37-22%200-29Z%22%2F%3E%3Cpath%20d%3D%22M134%2017c-20-18%206-29%2017-10%209-23%2029-9%2020%2011%2024-1%2022%2025%203%2027%2012%2020-12%2033-24%2016-10%2021-32%205-22-15-21%204-25-21%206-29Z%22%2F%3E%3C%2Fg%3E%3Ccircle%20cx%3D%2284%22%20cy%3D%2270%22%20r%3D%2210%22%20fill%3D%22%23ffe5a0%22%20stroke%3D%22%23ae6789%22%20stroke-width%3D%222%22%2F%3E%3Ccircle%20cx%3D%22154%22%20cy%3D%2229%22%20r%3D%227%22%20fill%3D%22%23ffdfa0%22%20stroke%3D%22%23ae6789%22%20stroke-width%3D%222%22%2F%3E%3Cg%20fill%3D%22%23e9a1be%22%20stroke%3D%22%23ab6f8a%22%3E%3Cellipse%20cx%3D%22198%22%20cy%3D%2238%22%20rx%3D%229%22%20ry%3D%226%22%2F%3E%3Cellipse%20cx%3D%22192%22%20cy%3D%2260%22%20rx%3D%227%22%20ry%3D%224%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E");
+ --ja-cherries:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20140%20155%22%3E%3Cg%20stroke%3D%22%237c7657%22%20stroke-width%3D%223%22%20fill%3D%22none%22%20stroke-linecap%3D%22round%22%3E%3Cpath%20d%3D%22M64%2085Q56%2033%2096%2020M104%2090Q78%2044%2096%2020%22%2F%3E%3C%2Fg%3E%3Cpath%20d%3D%22M95%2019Q60-5%2048%2022Q64%2040%2095%2019%22%20fill%3D%22%23afd296%22%20stroke%3D%22%23678d64%22%20stroke-width%3D%222%22%2F%3E%3Cg%20fill%3D%22%23dc6086%22%20stroke%3D%22%23a94069%22%20stroke-width%3D%223%22%3E%3Ccircle%20cx%3D%2262%22%20cy%3D%22103%22%20r%3D%2224%22%2F%3E%3Ccircle%20cx%3D%22104%22%20cy%3D%22108%22%20r%3D%2224%22%2F%3E%3C%2Fg%3E%3Cg%20fill%3D%22%23fff0f3%22%3E%3Cellipse%20cx%3D%2254%22%20cy%3D%2294%22%20rx%3D%227%22%20ry%3D%2210%22%20transform%3D%22rotate(28%2054%2094)%22%2F%3E%3Cellipse%20cx%3D%2296%22%20cy%3D%2299%22%20rx%3D%227%22%20ry%3D%2210%22%20transform%3D%22rotate(28%2096%2099)%22%2F%3E%3C%2Fg%3E%3Cpath%20d%3D%22M55%2025Q93%2012%20107%2034%22%20fill%3D%22none%22%20stroke%3D%22%23e38fae%22%20stroke-width%3D%224%22%2F%3E%3Cpath%20d%3D%22M86%2029Q49%201%2048%2028Q69%2042%2086%2029M91%2029Q121-2%20127%2027Q111%2046%2091%2029%22%20fill%3D%22%23ffd1e3%22%20stroke%3D%22%23c45e84%22%20stroke-width%3D%222.5%22%2F%3E%3C%2Fsvg%3E");
+ --ja-bow:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20170%2086%22%3E%3Cg%20fill%3D%22%23ffe2ed%22%20stroke%3D%22%23dc7c9e%22%20stroke-width%3D%223%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M77%2039C45%205%2019%2014%2021%2035%2023%2056%2056%2051%2078%2043%22%2F%3E%3Cpath%20d%3D%22M92%2039C124%205%20150%2014%20148%2035%20146%2056%20113%2051%2091%2043%22%2F%3E%3Cpath%20d%3D%22M77%2048L63%2082%2084%2065%20104%2082%2094%2048%22%2F%3E%3C%2Fg%3E%3Cellipse%20cx%3D%2285%22%20cy%3D%2242%22%20rx%3D%2213%22%20ry%3D%2211%22%20fill%3D%22%23f2a2bc%22%20stroke%3D%22%23c86389%22%20stroke-width%3D%223%22%2F%3E%3Cpath%20d%3D%22M47%2033Q61%2034%2077%2041M124%2033Q111%2034%2094%2041%22%20fill%3D%22none%22%20stroke%3D%22%23fff%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22%2F%3E%3C%2Fsvg%3E");
+ --ja-gold:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2090%20100%22%3E%3Cg%20fill%3D%22%23fff2b5%22%20stroke%3D%22%23e2a042%22%20stroke-width%3D%222.8%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M45%207Q50%2033%2070%2048Q49%2052%2045%2082Q40%2053%2018%2048Q40%2042%2045%207Z%22%2F%3E%3Cpath%20d%3D%22M76%2012Q78%2023%2087%2029Q77%2031%2076%2043Q74%2032%2064%2029Q74%2026%2076%2012Z%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E");
+}
+.page-main>.ja-stitched-reviews>.review-intro .review-eyebrow{
+ color:#ae386d!important;
+ letter-spacing:.2em!important;
+}
+.page-main>.ja-stitched-reviews>.review-intro .review-eyebrow::before,
+.page-main>.ja-stitched-reviews>.review-intro .review-eyebrow::after{
+ background-image:var(--ja-gold)!important;
+ width:26px!important;height:28px!important;
+}
+.page-main>.ja-stitched-reviews>.review-intro h2{
+ color:#a31d54!important;
+ text-shadow:0 2px 0 rgba(255,255,255,.55);
+}
+.page-main>.ja-stitched-reviews>.home-review-summary{
+ background:
+ var(--ja-floral) top 16px left 15px/145px auto no-repeat,
+ var(--ja-cherries) bottom 12px right 23px/80px auto no-repeat,
+ radial-gradient(ellipse at 6% 20%,rgba(255,202,219,.5),transparent 36%),
+ linear-gradient(140deg,#fffefd,#ffedf5)!important;
+ border-color:#eca7c0!important;
+ box-shadow:0 11px 0 #efbbd0,0 21px 32px rgba(157,60,103,.14)!important;
+}
+.page-main>.ja-stitched-reviews>.home-review-summary::after{
+ border-color:#e8699e!important;
+}
+.page-main>.ja-stitched-reviews>.home-review-summary .ja-review-ornament{
+ background-image:var(--ja-gold)!important;
+ width:31px!important;height:36px!important;
+ filter:none!important;
+}
+.page-main>.ja-stitched-reviews>.home-review-summary .ja-review-left{
+ top:42%!important;left:16%!important;
+}
+.page-main>.ja-stitched-reviews>.home-review-summary .ja-review-right{
+ right:17%!important;bottom:25%!important;
+}
+.page-main>.ja-stitched-reviews .home-review-summary-stars{
+ color:#e24c8e!important;
+ text-shadow:0 2px 0 rgba(255,255,255,.75);
+}
+.page-main>.ja-stitched-reviews>.ja-featured-review-panel{
+ --ja-featured-accent:#b77bce;
+ background:
+ var(--ja-cherries) left 25px bottom 22px/76px auto no-repeat,
+ var(--ja-floral) right 13px bottom 9px/133px auto no-repeat,
+ radial-gradient(ellipse at 4% 45%,rgba(229,199,255,.43),transparent 48%),
+ radial-gradient(ellipse at 97% 85%,rgba(198,236,211,.37),transparent 35%),
+ linear-gradient(140deg,#fffcff,#fff1fd)!important;
+ border-color:#d5a3e5!important;
+ box-shadow:0 11px 0 #e4bddf,0 21px 32px rgba(135,76,148,.13)!important;
+}
+.page-main>.ja-stitched-reviews>.ja-featured-review-panel::after{
+ border-color:#bc80cf!important;
+}
+.page-main>.ja-stitched-reviews .ja-featured-review-panel .home-featured-intro h3{
+ border-color:#ca8cce!important;
+ background:linear-gradient(#fffefa,#fce2f2)!important;
+ box-shadow:0 5px 14px rgba(160,64,127,.17)!important;
+ color:#9d2359!important;
+}
+.page-main>.ja-stitched-reviews .ja-featured-review-panel .home-featured-intro h3::before,
+.page-main>.ja-stitched-reviews .ja-featured-review-panel .home-featured-intro h3::after{
+ background-image:var(--ja-floral)!important;
+ background-size:contain!important;
+ width:36px!important;height:35px!important;
+}
+.page-main>.ja-stitched-reviews .ja-featured-review-panel .ja-review-ornament{
+ background-image:var(--ja-gold)!important;
+ width:27px!important;height:32px!important;
+}
+.page-main>.ja-stitched-reviews .ja-featured-review-panel .ja-review-left{
+ left:10%!important;top:25%!important;bottom:auto!important;
+}
+.page-main>.ja-stitched-reviews .ja-featured-review-panel .ja-review-right{
+ right:10%!important;top:30%!important;bottom:auto!important;
+}
+.page-main>.ja-stitched-banner{
+ --ja-floral:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20220%20155%22%3E%3Cg%20stroke%3D%22%238f5673%22%20stroke-width%3D%222.2%22%20stroke-linecap%3D%22round%22%3E%3Cpath%20d%3D%22M12%20137C60%20121%2085%2072%20160%2024%22%20fill%3D%22none%22%2F%3E%3Cpath%20d%3D%22M53%20112C26%20105%2024%2080%2031%2070c20%2012%2027%2028%2022%2042M82%2086c-12-27-2-37%2014-43%205%2016%201%2031-14%2043M130%2048c-3-25%2016-32%2031-31-3%2017-12%2029-31%2031%22%20fill%3D%22%23b4d29b%22%2F%3E%3C%2Fg%3E%3Cg%20fill%3D%22%23ffc8de%22%20stroke%3D%22%23bd6186%22%20stroke-width%3D%222%22%3E%3Cpath%20d%3D%22M60%2063C30%2030%2065%2017%2078%2042c5-33%2037-23%2031%202%2030-12%2039%2022%2012%2034%2020%2024-8%2044-27%2025-8%2032-39%2015-34-11-29%2013-37-22%200-29Z%22%2F%3E%3Cpath%20d%3D%22M134%2017c-20-18%206-29%2017-10%209-23%2029-9%2020%2011%2024-1%2022%2025%203%2027%2012%2020-12%2033-24%2016-10%2021-32%205-22-15-21%204-25-21%206-29Z%22%2F%3E%3C%2Fg%3E%3Ccircle%20cx%3D%2284%22%20cy%3D%2270%22%20r%3D%2210%22%20fill%3D%22%23ffe5a0%22%20stroke%3D%22%23ae6789%22%20stroke-width%3D%222%22%2F%3E%3Ccircle%20cx%3D%22154%22%20cy%3D%2229%22%20r%3D%227%22%20fill%3D%22%23ffdfa0%22%20stroke%3D%22%23ae6789%22%20stroke-width%3D%222%22%2F%3E%3Cg%20fill%3D%22%23e9a1be%22%20stroke%3D%22%23ab6f8a%22%3E%3Cellipse%20cx%3D%22198%22%20cy%3D%2238%22%20rx%3D%229%22%20ry%3D%226%22%2F%3E%3Cellipse%20cx%3D%22192%22%20cy%3D%2260%22%20rx%3D%227%22%20ry%3D%224%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E");
+ --ja-bow:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20170%2086%22%3E%3Cg%20fill%3D%22%23ffe2ed%22%20stroke%3D%22%23dc7c9e%22%20stroke-width%3D%223%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M77%2039C45%205%2019%2014%2021%2035%2023%2056%2056%2051%2078%2043%22%2F%3E%3Cpath%20d%3D%22M92%2039C124%205%20150%2014%20148%2035%20146%2056%20113%2051%2091%2043%22%2F%3E%3Cpath%20d%3D%22M77%2048L63%2082%2084%2065%20104%2082%2094%2048%22%2F%3E%3C%2Fg%3E%3Cellipse%20cx%3D%2285%22%20cy%3D%2242%22%20rx%3D%2213%22%20ry%3D%2211%22%20fill%3D%22%23f2a2bc%22%20stroke%3D%22%23c86389%22%20stroke-width%3D%223%22%2F%3E%3Cpath%20d%3D%22M47%2033Q61%2034%2077%2041M124%2033Q111%2034%2094%2041%22%20fill%3D%22none%22%20stroke%3D%22%23fff%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22%2F%3E%3C%2Fsvg%3E");
+ --ja-gold:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2090%20100%22%3E%3Cg%20fill%3D%22%23fff2b5%22%20stroke%3D%22%23e2a042%22%20stroke-width%3D%222.8%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M45%207Q50%2033%2070%2048Q49%2052%2045%2082Q40%2053%2018%2048Q40%2042%2045%207Z%22%2F%3E%3Cpath%20d%3D%22M76%2012Q78%2023%2087%2029Q77%2031%2076%2043Q74%2032%2064%2029Q74%2026%2076%2012Z%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E");
+ background:linear-gradient(180deg,#ffe6ee,#fff0f0)!important;
+}
+.page-main>.ja-stitched-banner .ja-banner-inner{
+ background:
+ var(--ja-floral) left 11px bottom 9px/128px auto no-repeat,
+ var(--ja-floral) right 9px bottom 10px/128px auto no-repeat,
+ radial-gradient(ellipse at 4% 15%,rgba(255,217,180,.35),transparent 43%),
+ linear-gradient(140deg,#fff8f4,#ffe6ef 75%,#fff5f2)!important;
+ border-color:#f2b1ba!important;
+ box-shadow:0 11px 0 #f3c5cf,0 20px 32px rgba(176,84,113,.13)!important;
+}
+.page-main>.ja-stitched-banner .ja-banner-inner::after{
+ border-color:#e66b99!important;
+}
+.page-main>.ja-stitched-banner .ja-banner-inner::before{
+ background-image:var(--ja-gold)!important;
+ left:6%!important;top:25%!important;
+}
+.page-main>.ja-stitched-banner .ja-banner-inner .ja-banner-flower{
+ background-image:var(--ja-gold)!important;
+ width:31px!important;height:39px!important;
+ opacity:.96;
+}
+.page-main>.ja-stitched-banner .ja-banner-inner .ja-banner-flower-left{
+ left:16%!important;bottom:25%!important;
+}
+.page-main>.ja-stitched-banner .ja-banner-inner .ja-banner-flower-right{
+ right:15%!important;bottom:25%!important;
+}
+.page-main>.ja-stitched-banner .ja-banner-inner h2{
+ color:#a0164e!important;
+}
+.page-main>.ja-stitched-banner .ja-banner-inner .btn-primary{
+ background:linear-gradient(180deg,#f46d9e 0%,#c82d72 64%,#9b205a 100%)!important;
+ border-color:#a52464!important;
+ box-shadow:inset 0 2px 0 rgba(255,255,255,.48),0 6px 0 #e3a6bf,0 13px 24px rgba(157,35,91,.25)!important;
+}
+@media(max-width:600px){
+ .page-main>.ja-stitched-reviews>.home-review-summary{
+  background-size:100px auto,55px auto,auto,auto!important;
+  background-position:top 14px left 7px,bottom 14px right 8px,center,center!important;
+ }
+ .page-main>.ja-stitched-reviews>.ja-featured-review-panel{
+  background-size:54px auto,85px auto,auto,auto!important;
+  background-position:left 9px bottom 14px,right 3px bottom 8px,center,center!important;
+ }
+ .page-main>.ja-stitched-reviews .home-review-summary-stars{
+  letter-spacing:2px!important;
+ }
+ .page-main>.ja-stitched-reviews .home-review-summary .ja-review-left{left:12%!important}
+ .page-main>.ja-stitched-reviews .home-review-summary .ja-review-right{right:12%!important}
+ .page-main>.ja-stitched-banner .ja-banner-inner{
+  background-size:75px auto,75px auto,auto,auto!important;
+  background-position:left 5px bottom 8px,right 4px bottom 8px,center,center!important;
+ }
+ .page-main>.ja-stitched-banner .ja-banner-inner .ja-banner-flower-left{left:20%!important;bottom:12%!important}
+ .page-main>.ja-stitched-banner .ja-banner-inner .ja-banner-flower-right{right:20%!important;bottom:12%!important}
+}

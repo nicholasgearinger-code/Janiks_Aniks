@@ -391,3 +391,236 @@
  }
  .page-main>.ja-stitched-banner .ja-banner-inner::before{font-size:26px}
 }
+
+/* v3: tighten the implementation to the approved stitched reference image.
+   Decorative touches stay outside the dynamic customer review content. */
+.page-main>.ja-stitched-reviews{
+ padding:clamp(42px,5.7vw,72px) clamp(15px,4vw,58px) clamp(35px,4.5vw,65px)!important;
+ background:linear-gradient(180deg,#fff6f9 0%,#ffedf4 70%,#ffe5ee 100%)!important;
+}
+.page-main>.ja-stitched-reviews>.review-intro{
+ max-width:920px!important;margin:0 auto clamp(22px,3.2vw,33px)!important;
+}
+.page-main>.ja-stitched-reviews>.review-intro .review-eyebrow{
+ display:flex!important;justify-content:center;align-items:center;
+ gap:15px;width:min(100%,660px)!important;
+ margin:0 auto 17px!important;
+ white-space:nowrap;
+ font-weight:800!important;
+ color:#a64072!important;
+}
+.page-main>.ja-stitched-reviews>.review-intro .review-eyebrow::before,
+.page-main>.ja-stitched-reviews>.review-intro .review-eyebrow::after{
+ content:"✧"!important;flex:0 0 auto;
+ margin:0!important;font-size:23px!important;
+ color:#a84472!important;
+}
+.page-main>.ja-stitched-reviews>.review-intro .review-eyebrow{
+ background:
+ linear-gradient(to right,#be608b 0,#be608b 100%) left center/26% 1px no-repeat,
+ linear-gradient(to right,#be608b 0,#be608b 100%) right center/26% 1px no-repeat!important;
+}
+.page-main>.ja-stitched-reviews>.review-intro h2{
+ font-family:Georgia,'Times New Roman',serif!important;
+ font-weight:700!important;
+ font-size:clamp(37px,5.6vw,64px)!important;
+ line-height:1.09!important;letter-spacing:-.035em!important;
+ color:#933258!important;margin:0 auto 18px!important;
+}
+.page-main>.ja-stitched-reviews>.review-intro>p:last-child{
+ color:#8e6174!important;
+ font-size:clamp(14px,1.7vw,19px)!important;
+}
+.page-main>.ja-stitched-reviews>.home-review-summary,
+.page-main>.ja-stitched-reviews>.ja-featured-review-panel,
+.page-main>.ja-stitched-banner .ja-banner-inner{
+ background:linear-gradient(145deg,#fffdfc,#fff4f8)!important;
+ border:2px solid #ecb1cb!important;
+ border-radius:clamp(24px,4.5vw,41px)!important;
+ box-shadow:0 11px 0 #f0c2d5,0 17px 25px rgba(144,68,102,.09)!important;
+}
+.page-main>.ja-stitched-reviews>.home-review-summary::after,
+.page-main>.ja-stitched-reviews>.ja-featured-review-panel::after,
+.page-main>.ja-stitched-banner .ja-banner-inner::after{
+ border:2px dashed #d882a9!important;
+ inset:14px!important;
+ border-radius:clamp(17px,3.2vw,30px)!important;
+}
+.page-main>.ja-stitched-reviews>.home-review-summary{
+ width:min(100%,850px)!important;max-width:850px!important;
+ margin:0 auto 76px!important;
+ padding:clamp(43px,5vw,60px) 40px clamp(40px,4.5vw,54px)!important;
+ gap:11px!important;
+}
+.page-main>.ja-stitched-reviews>.home-review-summary::before{
+ content:""!important;display:none!important;
+}
+.page-main>.ja-stitched-reviews .ja-review-ornament{
+ position:absolute!important;z-index:1!important;
+ font:400 clamp(25px,3.5vw,40px)/1 Georgia,serif;
+ color:#d180a7;pointer-events:none;
+}
+.page-main>.ja-stitched-reviews>.home-review-summary .ja-review-left{
+ top:27%;left:9%;
+}
+.page-main>.ja-stitched-reviews>.home-review-summary .ja-review-right{
+ bottom:19%;right:8%;
+}
+.page-main>.ja-stitched-reviews .home-review-summary-stars{
+ color:#dc5b96!important;
+ letter-spacing:4px!important;
+ font-size:clamp(30px,4.4vw,42px)!important;
+}
+.page-main>.ja-stitched-reviews .home-review-summary-link{
+ font-size:clamp(14px,1.65vw,18px)!important;
+ font-weight:800!important;
+ text-decoration:underline!important;
+ text-decoration-thickness:1.5px!important;
+ text-underline-offset:5px!important;
+}
+.page-main>.ja-stitched-reviews>.ja-featured-review-panel{
+ width:min(100%,900px)!important;
+ margin:0 auto!important;
+ padding:48px clamp(22px,4.5vw,46px) 35px!important;
+}
+.page-main>.ja-stitched-reviews .ja-featured-review-panel .home-featured-intro{
+ position:relative;z-index:2;
+ padding:0!important;margin:0 auto 23px!important;
+}
+.page-main>.ja-stitched-reviews .ja-featured-review-panel .home-featured-intro h3{
+ position:relative!important;z-index:2!important;
+ display:inline-flex!important;align-items:center;justify-content:center;
+ max-width:100%!important;
+ margin:-75px auto 20px!important;
+ padding:11px clamp(18px,3.3vw,36px)!important;
+ border:2px solid #dc90b0!important;
+ border-radius:999px!important;
+ background:linear-gradient(180deg,#fffafb,#fce7f0)!important;
+ box-shadow:0 5px 13px rgba(135,58,95,.10)!important;
+ font-family:Georgia,'Times New Roman',serif!important;
+ font-size:clamp(28px,4.5vw,46px)!important;
+ font-weight:700!important;letter-spacing:-.025em!important;
+ color:#92385d!important;
+ line-height:1.15!important;
+ white-space:normal;
+}
+.page-main>.ja-stitched-reviews .ja-featured-review-panel .home-featured-intro h3::before,
+.page-main>.ja-stitched-reviews .ja-featured-review-panel .home-featured-intro h3::after{
+ content:"✿"!important;
+ font:400 clamp(18px,2.8vw,29px)/1 Georgia,serif!important;
+ color:#bf6087!important;
+}
+.page-main>.ja-stitched-reviews .ja-featured-review-panel .home-featured-intro h3::before{margin-right:17px!important}
+.page-main>.ja-stitched-reviews .ja-featured-review-panel .home-featured-intro h3::after{margin-left:17px!important}
+.page-main>.ja-stitched-reviews .ja-featured-review-panel .ja-review-left{
+ bottom:18%;left:8%;
+}
+.page-main>.ja-stitched-reviews .ja-featured-review-panel .ja-review-right{
+ bottom:18%;right:8%;
+}
+.page-main>.ja-stitched-reviews .ja-featured-review-panel #home-five-star-reviews{
+ width:100%!important;
+ margin:0 auto!important;
+ font-size:clamp(15px,1.7vw,18px)!important;
+ line-height:1.6!important;
+}
+.page-main>.ja-stitched-reviews .ja-featured-review-panel .review-more{
+ display:inline-flex!important;
+ margin:18px auto 0!important;
+ font-size:clamp(15px,1.7vw,19px)!important;
+}
+.page-main>.ja-stitched-banner{
+ background:linear-gradient(180deg,#ffe7f0,#fff0f4)!important;
+ padding:clamp(26px,4vw,45px) clamp(14px,4vw,55px) clamp(35px,5vw,65px)!important;
+}
+.page-main>.ja-stitched-banner .ja-banner-inner{
+ position:relative!important;
+ width:min(100%,1050px)!important;max-width:1050px!important;
+ padding:clamp(48px,6vw,75px) clamp(25px,5vw,60px) clamp(51px,6vw,72px)!important;
+}
+.page-main>.ja-stitched-banner .ja-banner-inner::before{
+ content:"✧"!important;top:20%!important;left:6%!important;
+ font-size:clamp(27px,4.5vw,47px)!important;
+ color:#a74978!important;
+}
+.page-main>.ja-stitched-banner .ja-banner-inner .ja-banner-flower{
+ position:absolute!important;z-index:1!important;
+ bottom:8%!important;
+ color:#b44e7b;
+ font:400 clamp(27px,5vw,48px)/1 Georgia,serif;
+ pointer-events:none;
+ text-shadow:1px 1px 0 #fff;
+}
+.page-main>.ja-stitched-banner .ja-banner-inner .ja-banner-flower-left{left:6%}
+.page-main>.ja-stitched-banner .ja-banner-inner .ja-banner-flower-right{right:6%}
+.page-main>.ja-stitched-banner .ja-banner-inner h2{
+ font-family:Georgia,'Times New Roman',serif!important;
+ font-weight:700!important;letter-spacing:-.03em!important;
+ font-size:clamp(37px,5.4vw,69px)!important;
+ line-height:1.07!important;margin-bottom:25px!important;
+}
+.page-main>.ja-stitched-banner .ja-banner-inner p{
+ font-size:clamp(15px,1.9vw,20px)!important;
+ margin:0 auto 29px!important;
+}
+.page-main>.ja-stitched-banner .ja-banner-inner .btn-primary{
+ padding:14px clamp(20px,3.2vw,38px)!important;
+ min-height:50px!important;
+ border-radius:999px!important;
+ font-weight:800!important;
+ text-decoration:none!important;
+ font-size:clamp(14px,1.8vw,19px)!important;
+}
+@media(max-width:600px){
+ .page-main>.ja-stitched-reviews{
+  padding:32px 14px 38px!important;
+ }
+ .page-main>.ja-stitched-reviews>.review-intro .review-eyebrow{
+  font-size:11px!important;letter-spacing:.14em!important;gap:11px!important;
+  background-size:19% 1px,19% 1px!important;
+ }
+ .page-main>.ja-stitched-reviews>.review-intro h2{
+  font-size:clamp(34px,8vw,46px)!important;
+ }
+ .page-main>.ja-stitched-reviews>.home-review-summary{
+  padding:49px 24px 38px!important;
+  margin-bottom:67px!important;
+ }
+ .page-main>.ja-stitched-reviews>.home-review-summary::after,
+ .page-main>.ja-stitched-reviews>.ja-featured-review-panel::after,
+ .page-main>.ja-stitched-banner .ja-banner-inner::after{
+  inset:10px!important;border-width:1.5px!important;
+  border-radius:18px!important;
+ }
+ .page-main>.ja-stitched-reviews>.home-review-summary .ja-review-left{left:7%;top:23%}
+ .page-main>.ja-stitched-reviews>.home-review-summary .ja-review-right{right:7%;bottom:16%}
+ .page-main>.ja-stitched-reviews>.ja-featured-review-panel{
+  padding:44px 21px 34px!important;
+ }
+ .page-main>.ja-stitched-reviews .ja-featured-review-panel .home-featured-intro h3{
+  font-size:clamp(27px,6.3vw,35px)!important;
+  padding:12px 16px!important;
+  margin:-65px auto 16px!important;
+ }
+ .page-main>.ja-stitched-reviews .ja-featured-review-panel .home-featured-intro h3::before,
+ .page-main>.ja-stitched-reviews .ja-featured-review-panel .home-featured-intro h3::after{
+  font-size:17px!important;
+ }
+ .page-main>.ja-stitched-reviews .ja-featured-review-panel .home-featured-intro h3::before{margin-right:9px!important}
+ .page-main>.ja-stitched-reviews .ja-featured-review-panel .home-featured-intro h3::after{margin-left:9px!important}
+ .page-main>.ja-stitched-reviews .ja-featured-review-panel .ja-review-left{left:7%;bottom:17%}
+ .page-main>.ja-stitched-reviews .ja-featured-review-panel .ja-review-right{right:7%;bottom:17%}
+ .page-main>.ja-stitched-banner{padding:26px 13px 45px!important}
+ .page-main>.ja-stitched-banner .ja-banner-inner{
+  padding:48px 28px 60px!important;
+ }
+ .page-main>.ja-stitched-banner .ja-banner-inner h2{
+  font-size:clamp(34px,8.2vw,47px)!important;margin-bottom:17px!important;
+ }
+ .page-main>.ja-stitched-banner .ja-banner-inner p{
+  font-size:clamp(14px,3.5vw,17px)!important;
+ }
+ .page-main>.ja-stitched-banner .ja-banner-inner .ja-banner-flower{
+  font-size:28px!important;bottom:7%!important;
+ }
+}

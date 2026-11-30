@@ -624,3 +624,88 @@
   font-size:28px!important;bottom:7%!important;
  }
 }
+
+/* v4 — custom illustrated motifs replace platform-dependent Unicode symbols.
+   Pastel cherry blossoms, delicate hand-drawn glints, and signature cherries. */
+.page-main>.ja-stitched-reviews,
+.page-main>.ja-stitched-banner{
+ --ja-hand-blossom:url('data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2080%2082%22%3E%3Cg%20stroke%3D%22%239b4168%22%20stroke-width%3D%222.2%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M40%2034C22%205%209%2017%2021%2036%201%2033%201%2056%2026%2057%2017%2077%2037%2084%2044%2062%2059%2081%2077%2063%2062%2051%2083%2043%2070%2022%2053%2034%2052%208%2029%208%2040%2034Z%22%20fill%3D%22%23ffdae7%22%2F%3E%3Cpath%20d%3D%22M40%2031C27%2016%2020%2024%2030%2038%2015%2039%2018%2053%2032%2051%2029%2065%2043%2068%2047%2054%2059%2062%2068%2050%2055%2043%2064%2031%2050%2024%2044%2035%22%20fill%3D%22%23fff1f5%22%20opacity%3D%22.72%22%20stroke%3D%22none%22%2F%3E%3C%2Fg%3E%3Ccircle%20cx%3D%2241%22%20cy%3D%2245%22%20r%3D%229%22%20fill%3D%22%23ffd78c%22%20stroke%3D%22%23ad6585%22%20stroke-width%3D%222%22%2F%3E%3Ccircle%20cx%3D%2238%22%20cy%3D%2242%22%20r%3D%222%22%20fill%3D%22%23fffaf2%22%2F%3E%3C%2Fsvg%3E');
+ --ja-hand-sparkle:url('data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20100%20100%22%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%23af537d%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M46%208C43%2031%2035%2040%2012%2046c23%204%2031%2013%2034%2038%205-26%2012-34%2036-38C57%2041%2051%2031%2046%208Z%22%20stroke-width%3D%223%22%2F%3E%3Cpath%20d%3D%22M82%2012c-1%207-4%2011-11%2013%207%202%2010%205%2011%2012%202-7%205-10%2012-12-7-2-10-5-12-13Z%22%20stroke-width%3D%222%22%2F%3E%3Cpath%20d%3D%22M17%2068c-2%207-5%2010-11%2012%206%201%209%204%2011%2010%202-6%204-9%2010-10-6-2-8-5-10-12Z%22%20stroke-width%3D%222%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E');
+ --ja-hand-cherries:url('data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20100%20100%22%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%23954065%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20stroke-width%3D%223%22%3E%3Cpath%20d%3D%22M44%2043c5-23%2020-32%2034-27M67%2050c-1-20%202-26%2011-34%22%2F%3E%3Cpath%20d%3D%22M77%2016c-18-7-32-3-39%209%2020%206%2031%201%2039-9Z%22%20fill%3D%22%23b2ceb2%22%2F%3E%3C%2Fg%3E%3Ccircle%20cx%3D%2242%22%20cy%3D%2259%22%20r%3D%2218%22%20fill%3D%22%23c95a79%22%20stroke%3D%22%239f4161%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2270%22%20cy%3D%2266%22%20r%3D%2218%22%20fill%3D%22%23db6e88%22%20stroke%3D%22%239f4161%22%20stroke-width%3D%223%22%2F%3E%3Cellipse%20cx%3D%2235%22%20cy%3D%2252%22%20rx%3D%225%22%20ry%3D%227%22%20fill%3D%22%23ffe5ed%22%20transform%3D%22rotate(30%2035%2052)%22%2F%3E%3Cellipse%20cx%3D%2264%22%20cy%3D%2259%22%20rx%3D%225%22%20ry%3D%227%22%20fill%3D%22%23ffe5ed%22%20transform%3D%22rotate(30%2064%2059)%22%2F%3E%3C%2Fsvg%3E');
+}
+.page-main>.ja-stitched-reviews .ja-review-ornament,
+.page-main>.ja-stitched-banner .ja-banner-flower{
+ display:block!important;
+ width:clamp(32px,4.3vw,53px)!important;
+ height:clamp(32px,4.3vw,53px)!important;
+ font-size:0!important;
+ line-height:0!important;
+ background-image:var(--ja-hand-sparkle)!important;
+ background-size:contain!important;
+ background-position:center!important;
+ background-repeat:no-repeat!important;
+ filter:drop-shadow(0 2px 2px rgba(139,70,99,.09));
+}
+.page-main>.ja-stitched-reviews .ja-review-ornament.ja-review-right{
+ transform:rotate(18deg) scale(.8);
+}
+.page-main>.ja-stitched-reviews .ja-featured-review-panel .ja-review-left,
+.page-main>.ja-stitched-reviews .ja-featured-review-panel .ja-review-right{
+ width:35px!important;height:35px!important;
+ opacity:.82;
+}
+.page-main>.ja-stitched-reviews>.review-intro .review-eyebrow::before,
+.page-main>.ja-stitched-reviews>.review-intro .review-eyebrow::after{
+ content:""!important;
+ display:inline-block!important;
+ width:24px!important;height:27px!important;
+ background:var(--ja-hand-sparkle) center/contain no-repeat!important;
+ vertical-align:middle!important;
+ margin:0!important;
+}
+.page-main>.ja-stitched-reviews .ja-featured-review-panel .home-featured-intro h3::before,
+.page-main>.ja-stitched-reviews .ja-featured-review-panel .home-featured-intro h3::after{
+ content:""!important;display:inline-block!important;
+ flex:0 0 auto!important;
+ width:clamp(27px,3.3vw,38px)!important;
+ height:clamp(27px,3.3vw,38px)!important;
+ background:var(--ja-hand-blossom) center/contain no-repeat!important;
+ vertical-align:middle!important;
+ margin-inline:0!important;
+}
+.page-main>.ja-stitched-reviews .ja-featured-review-panel .home-featured-intro h3::before{margin-right:12px!important}
+.page-main>.ja-stitched-reviews .ja-featured-review-panel .home-featured-intro h3::after{margin-left:12px!important;transform:rotate(18deg)}
+.page-main>.ja-stitched-banner .ja-banner-inner .ja-banner-flower{
+ background-image:var(--ja-hand-blossom)!important;
+ width:clamp(39px,5.6vw,61px)!important;
+ height:clamp(39px,5.6vw,61px)!important;
+ text-shadow:none!important;
+}
+.page-main>.ja-stitched-banner .ja-banner-inner .ja-banner-flower-right{
+ transform:rotate(19deg);
+}
+.page-main>.ja-stitched-banner .ja-banner-inner::before{
+ content:""!important;
+ display:block!important;
+ width:clamp(39px,5vw,59px)!important;
+ height:clamp(39px,5vw,59px)!important;
+ background:var(--ja-hand-sparkle) center/contain no-repeat!important;
+}
+.page-main>.ja-stitched-banner .ja-banner-inner .ja-banner-flower-left{
+ background-image:var(--ja-hand-cherries)!important;
+}
+@media(max-width:600px){
+ .page-main>.ja-stitched-reviews .ja-featured-review-panel .home-featured-intro h3::before,
+ .page-main>.ja-stitched-reviews .ja-featured-review-panel .home-featured-intro h3::after{
+  width:23px!important;height:23px!important;
+ }
+ .page-main>.ja-stitched-reviews .ja-featured-review-panel .home-featured-intro h3::before{margin-right:8px!important}
+ .page-main>.ja-stitched-reviews .ja-featured-review-panel .home-featured-intro h3::after{margin-left:8px!important}
+ .page-main>.ja-stitched-reviews>.review-intro .review-eyebrow::before,
+ .page-main>.ja-stitched-reviews>.review-intro .review-eyebrow::after{
+  width:20px!important;height:22px!important;
+ }
+ .page-main>.ja-stitched-banner .ja-banner-inner .ja-banner-flower{
+  width:38px!important;height:38px!important;
+ }
+}

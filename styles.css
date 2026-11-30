@@ -2186,3 +2186,38 @@ html.ja-lightbox-open,html.ja-lightbox-open body{overflow:hidden!important}
 @media(prefers-reduced-motion:reduce){
   .ja-lightbox *,.ja-story-photo img{transition:none!important}
 }
+
+/* Header logo sizing — make the existing brand mark easier to read without
+   adding a second logo or crowding the mobile menu. */
+@media(max-width:850px){
+ #site-sidebar>.header-wordmark{
+  width:clamp(178px,53vw,255px)!important;
+  max-width:calc(100% - 125px)!important;
+  height:62px!important;
+ }
+ #site-sidebar>.header-wordmark img{
+  width:100%!important;height:100%!important;
+  max-height:62px!important;object-fit:contain!important;
+ }
+}
+@media(max-width:360px){
+ #site-sidebar>.header-wordmark{
+  width:clamp(156px,49vw,190px)!important;
+  max-width:calc(100% - 119px)!important;
+ }
+}
+@media(min-width:851px){
+ body #site-sidebar>a.brand,
+ body #site-sidebar>a.brand:hover,
+ body #site-sidebar>a.brand:focus-visible{
+  width:clamp(195px,17vw,240px)!important;
+  height:60px!important;
+  min-height:60px!important;
+  padding:4px 8px!important;
+ }
+ body #site-sidebar>a.brand::before{
+  height:100%!important;max-width:none!important;
+  width:100%!important;flex:1 1 auto!important;
+  background-size:contain!important;
+ }
+}

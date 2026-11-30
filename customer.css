@@ -31,3 +31,21 @@
 .customer-order-items li{overflow-wrap:anywhere}
 .customer-order-note{margin:8px 0 0;color:#795b69;font-size:12px;line-height:1.55}
 @media(max-width:530px){.customer-order-header{flex-direction:column;gap:5px}.customer-order-card{padding:14px}}
+
+/* Prepaid scheduled pickup agreement at checkout. */
+.customer-body .ja-pickup-agreement{
+ display:flex;align-items:flex-start;gap:12px;
+ margin:18px 0 16px;padding:16px;
+ border:1px solid #e3baca;border-radius:15px;
+ background:#fff8fa;color:#654557;
+ font-size:13px;line-height:1.6;
+}
+.customer-body .ja-pickup-agreement input[type="checkbox"]{
+ flex:0 0 auto;width:21px;height:21px;margin:2px 0 0;
+ accent-color:#a34d73;cursor:pointer;
+}
+.customer-body .ja-pickup-agreement span{min-width:0}
+.customer-body .ja-pickup-agreement strong{font-weight:800}
+.customer-body .ja-pickup-agreement:focus-within{
+ outline:2px solid #a34d73;outline-offset:3px;
+}

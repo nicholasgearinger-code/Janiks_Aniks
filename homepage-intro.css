@@ -20,17 +20,10 @@
  text-align:left!important;
  min-width:0;
 }
-.page-main .ja-unified-intro .ja-intro-logo{
- width:clamp(150px,18vw,235px);
- height:auto;max-height:130px;object-fit:contain;
- object-position:left;
- margin:0 0 14px;
-}
-.page-main .ja-unified-intro .ja-story-kicker{margin:0 0 10px!important}
 .page-main .ja-unified-intro #ja-story-heading{
  font-size:clamp(40px,4.6vw,64px)!important;
  line-height:1.06!important;
- margin:12px 0 11px!important;
+ margin:0 0 13px!important;
  letter-spacing:-.035em!important;
 }
 .page-main .ja-unified-intro .ja-story-lead{
@@ -92,14 +85,9 @@
   text-align:center!important;
   margin:0 auto!important;
  }
- .page-main .ja-unified-intro .ja-intro-logo{
-  width:min(48vw,220px);
-  margin:0 auto 13px!important;
-  object-position:center;
- }
- .page-main .ja-unified-intro #ja-story-heading{
+  .page-main .ja-unified-intro #ja-story-heading{
   font-size:clamp(36px,8.2vw,52px)!important;
-  margin:12px auto 11px!important;
+  margin:0 auto 13px!important;
  }
  .page-main .ja-unified-intro .ja-story-copy>p:not(.ja-story-kicker):not(.ja-story-lead):not(.ja-intro-pickup){
   font-size:14px!important;
@@ -124,11 +112,7 @@
 }
 @media(max-width:480px){
  .page-main>.ja-unified-intro{padding:29px 15px 35px!important}
- .page-main .ja-unified-intro .ja-intro-logo{
-  width:min(48vw,185px);
-  margin-bottom:10px!important;
- }
- .page-main .ja-unified-intro #ja-story-heading{
+  .page-main .ja-unified-intro #ja-story-heading{
   font-size:clamp(34px,9vw,43px)!important;
  }
  .page-main .ja-unified-intro .ja-story-lead{font-size:19px!important}

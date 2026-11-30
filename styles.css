@@ -2221,3 +2221,22 @@ html.ja-lightbox-open,html.ja-lightbox-open body{overflow:hidden!important}
   background-size:contain!important;
  }
 }
+
+/* Center the footer logo consistently across mobile and desktop. */
+footer .footer-brand{
+ display:block!important;
+ width:min(240px,72vw)!important;
+ max-width:100%!important;
+ margin:0 auto 14px!important;
+ text-align:center!important;
+}
+footer .footer-brand img{
+ display:block!important;
+ width:100%!important;
+ height:auto!important;
+ max-width:100%!important;
+ max-height:110px!important;
+ margin:0 auto!important;
+ object-fit:contain!important;
+ object-position:center!important;
+}

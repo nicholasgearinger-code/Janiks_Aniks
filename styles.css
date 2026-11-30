@@ -5043,3 +5043,29 @@ body .ja-product-page .ja-related-heading h2{font-family:'Quicksand',sans-serif!
   transition:none!important;
  }
 }
+
+/* Clear, consistent fulfillment reminder on the homepage. */
+.page-main .hero .ja-pickup-policy{
+ max-width:540px;
+ margin:14px 0 20px;
+ padding:11px 15px;
+ border:1px solid rgba(185,111,139,.24);
+ border-radius:14px;
+ background:rgba(255,250,247,.86);
+ box-shadow:0 4px 15px rgba(123,66,88,.06);
+ color:#7a465d;
+ font-size:13px;
+ line-height:1.6;
+}
+.page-main .hero .ja-pickup-policy strong{
+ color:#8a3f61;font-weight:800;
+}
+@media(max-width:850px){
+ .page-main .hero .ja-pickup-policy{
+  margin:12px auto 17px;
+  padding:10px 13px;
+  max-width:480px;
+  font-size:12px;
+  line-height:1.5;
+ }
+}

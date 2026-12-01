@@ -2240,3 +2240,13 @@ footer .footer-brand img{
  object-fit:contain!important;
  object-position:center!important;
 }
+
+
+/* Seasonal collection stickers sit directly on the pastel cards, no white medallions. */
+.page-main .seasonal-page .seasonal-grid .season-card .ja-season-halo{
+  display:none!important;
+  background:none!important;
+  border:0!important;
+  outline:0!important;
+  box-shadow:none!important;
+}

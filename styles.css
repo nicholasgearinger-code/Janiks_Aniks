@@ -2250,3 +2250,21 @@ footer .footer-brand img{
   outline:0!important;
   box-shadow:none!important;
 }
+
+
+/* Dedicated Fall collection card — warm peach and pumpkin tones. */
+.page-main .seasonal-page .seasonal-grid .season-card.fall{
+  --ja-deco:#c47e55;
+  --ja-showcase-deep:#a56846;
+  --ja-showcase-soft:#f3c9a6;
+  background:linear-gradient(145deg,#fff0df,#f9d5b9)!important;
+  border-color:#dba47d!important;
+  color:#754c34!important;
+}
+.page-main .seasonal-page .seasonal-grid .season-card.fall:hover,
+.page-main .seasonal-page .seasonal-grid .season-card.fall:focus-visible{
+  border-color:#c78b64!important;
+}
+.page-main .seasonal-page .seasonal-grid .season-card.fall .ja-season-halo{
+  display:none!important;
+}

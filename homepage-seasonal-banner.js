@@ -27,6 +27,11 @@
       label: 'Explore the summer collection',
       description: 'Sunny colors, playful treasures, and bright little surprises.'
     },
+    fall: {
+      href: 'fall.html',
+      label: 'Explore the fall collection',
+      description: 'Cozy colors, charming finds, and sweet autumn favorites.'
+    },
     halloween: {
       href: 'category.html?category=halloween',
       label: 'Explore the Halloween collection',
@@ -54,7 +59,8 @@
     if (month === 1 || month === 2) return 'valentines';
     if (month >= 3 && month <= 5) return 'spring';
     if (month >= 6 && month <= 8) return 'summer';
-    if (month === 9 || month === 10) return 'halloween';
+    if (month === 9) return 'fall';
+    if (month === 10) return 'halloween';
     return 'christmas'; // November and December
   }
 

@@ -1289,3 +1289,49 @@ body .page-main>.ja-stitched-banner .ja-banner-inner>span.ja-banner-flower-right
     right:2%!important;
   }
 }
+
+
+/* Matching home-button cherries: reuse the actual header cherry-and-bow asset.
+   Keep the mirrored corner placement; no duplicate illustration to drift in style. */
+.page-main>.ja-stitched-banner .ja-banner-inner{
+  padding-bottom:clamp(112px,11vw,152px)!important;
+}
+body .page-main>.ja-stitched-banner .ja-banner-inner>span.ja-banner-flower{
+  background-image:url("images/IMG_5052.png")!important;
+  background-repeat:no-repeat!important;
+  background-size:contain!important;
+  background-position:center!important;
+  width:clamp(115px,14vw,170px)!important;
+  height:clamp(80px,10vw,116px)!important;
+  bottom:10px!important;
+  opacity:1!important;
+  visibility:visible!important;
+  display:block!important;
+  filter:drop-shadow(0 4px 7px rgba(147,65,102,.12))!important;
+}
+body .page-main>.ja-stitched-banner .ja-banner-inner>span.ja-banner-flower-left{
+  left:2%!important;
+  right:auto!important;
+  transform:rotate(-5deg)!important;
+}
+body .page-main>.ja-stitched-banner .ja-banner-inner>span.ja-banner-flower-right{
+  right:2%!important;
+  left:auto!important;
+  transform:scaleX(-1) rotate(-5deg)!important;
+}
+@media(max-width:600px){
+  .page-main>.ja-stitched-banner .ja-banner-inner{
+    padding-bottom:107px!important;
+  }
+  body .page-main>.ja-stitched-banner .ja-banner-inner>span.ja-banner-flower{
+    width:105px!important;
+    height:76px!important;
+    bottom:12px!important;
+  }
+  body .page-main>.ja-stitched-banner .ja-banner-inner>span.ja-banner-flower-left{
+    left:1%!important;
+  }
+  body .page-main>.ja-stitched-banner .ja-banner-inner>span.ja-banner-flower-right{
+    right:1%!important;
+  }
+}

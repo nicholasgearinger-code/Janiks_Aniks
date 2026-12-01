@@ -1235,3 +1235,57 @@ body .page-main>.ja-stitched-banner .ja-banner-inner>span.ja-banner-flower-right
 .page-main>.ja-stitched-banner .ja-banner-inner>span.ja-banner-flower{
   background-image:var(--ja-hand-cherries)!important;
 }
+
+
+/* Coquette double-cherry corner accents, no leaves, mirrored across the banner. */
+.page-main>.ja-stitched-banner{
+  --ja-coquette-cherries:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20160%20145%22%3E%0A%3Cg%20fill%3D%22none%22%20stroke%3D%22%2390697a%22%20stroke-width%3D%223.5%22%20stroke-linecap%3D%22round%22%3E%3Cpath%20d%3D%22M78%2063%20Q64%2038%2080%2028%22%2F%3E%3Cpath%20d%3D%22M98%2066%20Q108%2038%2084%2027%22%2F%3E%3C%2Fg%3E%0A%3Cg%20fill%3D%22%23db5b88%22%20stroke%3D%22%23a83e69%22%20stroke-width%3D%223%22%3E%3Ccircle%20cx%3D%2265%22%20cy%3D%2293%22%20r%3D%2229%22%2F%3E%3Ccircle%20cx%3D%22105%22%20cy%3D%2296%22%20r%3D%2229%22%2F%3E%3C%2Fg%3E%0A%3Cg%20fill%3D%22%23fff5f7%22%20opacity%3D%22.88%22%3E%3Cellipse%20cx%3D%2256%22%20cy%3D%2283%22%20rx%3D%227%22%20ry%3D%2211%22%20transform%3D%22rotate(30%2056%2083)%22%2F%3E%3Cellipse%20cx%3D%2296%22%20cy%3D%2286%22%20rx%3D%227%22%20ry%3D%2211%22%20transform%3D%22rotate(30%2096%2086)%22%2F%3E%3C%2Fg%3E%0A%3Cg%20fill%3D%22%23ffe0eb%22%20stroke%3D%22%23c65c88%22%20stroke-width%3D%223%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M78%2025%20C49%200%2024%208%2031%2028%20C38%2047%2061%2043%2079%2031Z%22%2F%3E%3Cpath%20d%3D%22M84%2025%20C111%201%20139%208%20132%2028%20C127%2047%20102%2043%2083%2031Z%22%2F%3E%3Cpath%20d%3D%22M73%2030%20L57%2064%20L76%2054%20L86%2067%20L90%2031Z%22%2F%3E%3Cpath%20d%3D%22M90%2030%20L108%2062%20L92%2055%20L86%2067%20L82%2032Z%22%2F%3E%3C%2Fg%3E%0A%3Cellipse%20cx%3D%2281%22%20cy%3D%2228%22%20rx%3D%2211%22%20ry%3D%229%22%20fill%3D%22%23f49cbd%22%20stroke%3D%22%23c65c88%22%20stroke-width%3D%223%22%2F%3E%0A%3Cg%20fill%3D%22none%22%20stroke%3D%22%23fff8fa%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22%20opacity%3D%22.85%22%3E%3Cpath%20d%3D%22M44%2022%20Q55%2018%2065%2025%22%2F%3E%3Cpath%20d%3D%22M100%2024%20Q111%2019%20121%2022%22%2F%3E%3C%2Fg%3E%0A%3C%2Fsvg%3E");
+}
+.page-main>.ja-stitched-banner .ja-banner-inner{
+  padding-bottom:132px!important;
+  background:
+    radial-gradient(ellipse at 4% 15%,rgba(255,217,180,.28),transparent 43%),
+    linear-gradient(140deg,#fff8f4,#ffe6ef 75%,#fff5f2)!important;
+  background-size:auto,auto!important;
+  background-position:center,center!important;
+}
+body .page-main>.ja-stitched-banner .ja-banner-inner>span.ja-banner-flower{
+  background-image:var(--ja-coquette-cherries)!important;
+  background-color:transparent!important;
+  background-repeat:no-repeat!important;
+  background-position:center!important;
+  background-size:contain!important;
+  width:94px!important;
+  height:100px!important;
+  bottom:12px!important;
+  opacity:1!important;
+  display:block!important;
+  visibility:visible!important;
+  filter:drop-shadow(0 6px 9px rgba(178,76,119,.18))!important;
+}
+body .page-main>.ja-stitched-banner .ja-banner-inner>span.ja-banner-flower-left{
+  left:3%!important;
+  right:auto!important;
+  transform:rotate(-7deg)!important;
+}
+body .page-main>.ja-stitched-banner .ja-banner-inner>span.ja-banner-flower-right{
+  right:3%!important;
+  left:auto!important;
+  transform:scaleX(-1) rotate(-7deg)!important;
+}
+@media(max-width:600px){
+  .page-main>.ja-stitched-banner .ja-banner-inner{
+    padding-bottom:112px!important;
+  }
+  body .page-main>.ja-stitched-banner .ja-banner-inner>span.ja-banner-flower{
+    width:75px!important;
+    height:79px!important;
+    bottom:12px!important;
+  }
+  body .page-main>.ja-stitched-banner .ja-banner-inner>span.ja-banner-flower-left{
+    left:2%!important;
+  }
+  body .page-main>.ja-stitched-banner .ja-banner-inner>span.ja-banner-flower-right{
+    right:2%!important;
+  }
+}

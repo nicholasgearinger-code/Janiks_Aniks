@@ -1132,3 +1132,39 @@
     background-position:center!important;
   }
 }
+
+
+/* Mirror the signature cherries on the closing collection banner. */
+.page-main>.ja-stitched-banner .ja-banner-inner .ja-banner-flower{
+  background:var(--ja-hand-cherries) center/contain no-repeat!important;
+  width:58px!important;
+  height:64px!important;
+  opacity:1!important;
+  filter:drop-shadow(0 4px 8px rgba(181,77,117,.18));
+}
+.page-main>.ja-stitched-banner .ja-banner-inner .ja-banner-flower-left{
+  left:13%!important;
+  bottom:18%!important;
+  transform:rotate(-4deg)!important;
+}
+.page-main>.ja-stitched-banner .ja-banner-inner .ja-banner-flower-right{
+  right:13%!important;
+  bottom:18%!important;
+  transform:scaleX(-1) rotate(-4deg)!important;
+}
+@media(max-width:600px){
+  .page-main>.ja-stitched-banner .ja-banner-inner .ja-banner-flower{
+    width:44px!important;
+    height:48px!important;
+  }
+  .page-main>.ja-stitched-banner .ja-banner-inner .ja-banner-flower-left{
+    left:17%!important;
+    bottom:11%!important;
+    transform:rotate(-4deg)!important;
+  }
+  .page-main>.ja-stitched-banner .ja-banner-inner .ja-banner-flower-right{
+    right:17%!important;
+    bottom:11%!important;
+    transform:scaleX(-1) rotate(-4deg)!important;
+  }
+}

@@ -1565,3 +1565,43 @@ body .page-main>.ja-stitched-banner .ja-banner-inner>span.ja-banner-flower-right
     transition:none;
   }
 }
+
+
+/* v16: clean, oversized heart between mirrored cherries; no surrounding medallion. */
+.page-main>.ja-stitched-banner .ja-banner-inner .ja-banner-center-detail{
+  position:absolute!important;
+  left:50%!important;
+  bottom:18px!important;
+  transform:translateX(-50%)!important;
+  width:92px!important;
+  height:88px!important;
+  display:flex!important;
+  justify-content:center!important;
+  align-items:center!important;
+  border:0!important;
+  border-radius:0!important;
+  background:none!important;
+  box-shadow:none!important;
+  filter:none!important;
+  pointer-events:none!important;
+}
+.page-main>.ja-stitched-banner .ja-banner-inner .ja-banner-center-detail::before,
+.page-main>.ja-stitched-banner .ja-banner-inner .ja-banner-center-detail::after{
+  content:none!important;
+  display:none!important;
+}
+.page-main>.ja-stitched-banner .ja-banner-inner .ja-banner-center-detail span{
+  font:normal 76px/1 Georgia,serif!important;
+  color:#cf6795!important;
+  text-shadow:0 3px 0 #ffeff6,0 6px 10px rgba(159,64,107,.13)!important;
+}
+@media(max-width:600px){
+ .page-main>.ja-stitched-banner .ja-banner-inner .ja-banner-center-detail{
+  width:69px!important;
+  height:65px!important;
+  bottom:16px!important;
+ }
+ .page-main>.ja-stitched-banner .ja-banner-inner .ja-banner-center-detail span{
+  font-size:58px!important;
+ }
+}

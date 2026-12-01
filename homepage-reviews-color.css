@@ -1217,3 +1217,21 @@ body .page-main>.ja-stitched-banner .ja-banner-inner>span.ja-banner-flower-right
     right:23%!important;
   }
 }
+
+
+/* Replace the remaining corner flower artwork, not just the foreground icons.
+   Keep one mirrored pair of cherry ornaments and the stitched card treatment. */
+.page-main>.ja-stitched-banner .ja-banner-inner{
+  background:
+    radial-gradient(ellipse at 4% 15%,rgba(255,217,180,.35),transparent 43%),
+    linear-gradient(140deg,#fff8f4,#ffe6ef 75%,#fff5f2)!important;
+  background-size:auto,auto!important;
+  background-position:center,center!important;
+}
+.page-main>.ja-stitched-banner .ja-banner-inner::before{
+  content:none!important;
+  display:none!important;
+}
+.page-main>.ja-stitched-banner .ja-banner-inner>span.ja-banner-flower{
+  background-image:var(--ja-hand-cherries)!important;
+}

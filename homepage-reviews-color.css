@@ -1168,3 +1168,52 @@
     transform:scaleX(-1) rotate(-4deg)!important;
   }
 }
+
+
+/* Closing banner cherries: explicit image + reserved bottom space for visibility.
+   The existing stitched-frame ::after remains untouched. */
+.page-main>.ja-stitched-banner .ja-banner-inner{
+  padding-bottom:100px!important;
+}
+body .page-main>.ja-stitched-banner .ja-banner-inner>span.ja-banner-flower{
+  display:block!important;
+  position:absolute!important;
+  z-index:3!important;
+  bottom:20px!important;
+  width:68px!important;
+  height:70px!important;
+  background-color:transparent!important;
+  background-image:var(--ja-hand-cherries)!important;
+  background-position:center!important;
+  background-size:contain!important;
+  background-repeat:no-repeat!important;
+  opacity:1!important;
+  visibility:visible!important;
+  filter:drop-shadow(0 3px 5px rgba(161,67,101,.18))!important;
+}
+body .page-main>.ja-stitched-banner .ja-banner-inner>span.ja-banner-flower-left{
+  left:18%!important;
+  right:auto!important;
+  transform:rotate(-6deg)!important;
+}
+body .page-main>.ja-stitched-banner .ja-banner-inner>span.ja-banner-flower-right{
+  right:18%!important;
+  left:auto!important;
+  transform:scaleX(-1) rotate(-6deg)!important;
+}
+@media(max-width:600px){
+  .page-main>.ja-stitched-banner .ja-banner-inner{
+    padding-bottom:108px!important;
+  }
+  body .page-main>.ja-stitched-banner .ja-banner-inner>span.ja-banner-flower{
+    width:55px!important;
+    height:60px!important;
+    bottom:22px!important;
+  }
+  body .page-main>.ja-stitched-banner .ja-banner-inner>span.ja-banner-flower-left{
+    left:23%!important;
+  }
+  body .page-main>.ja-stitched-banner .ja-banner-inner>span.ja-banner-flower-right{
+    right:23%!important;
+  }
+}

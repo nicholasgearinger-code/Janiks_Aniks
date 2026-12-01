@@ -2268,3 +2268,29 @@ footer .footer-brand img{
 .page-main .seasonal-page .seasonal-grid .season-card.fall .ja-season-halo{
   display:none!important;
 }
+
+
+/* Fall sticker: a modest size boost on the card, dedicated page and seasonal nav. */
+.page-main .seasonal-page .seasonal-grid .season-card.fall .season-artwork{
+  width:92px!important;
+  height:100px!important;
+  max-width:92px!important;
+}
+@media(max-width:390px){
+  .page-main .seasonal-page .seasonal-grid .season-card.fall .season-artwork{
+    width:80px!important;
+    height:86px!important;
+    max-width:80px!important;
+  }
+}
+.page-main:has(.fall-page) .collection-page-header .page-sticker{
+  width:164px!important;
+  height:164px!important;
+  max-width:164px!important;
+}
+#site-sidebar .main-nav a[data-nav="fall"][data-featured-season="fall"] img.nav-sticker{
+  width:88px!important;
+  height:88px!important;
+  max-width:88px!important;
+  object-fit:contain!important;
+}

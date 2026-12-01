@@ -1387,3 +1387,181 @@ body .page-main>.ja-stitched-banner .ja-banner-inner>span.ja-banner-flower-right
     flex-basis:28px;
   }
 }
+
+
+/* Homepage v15 — one review summary followed by a shop showcase. */
+.page-main>.ja-sellers-section{
+  padding-top:clamp(32px,4vw,52px)!important;
+  background:linear-gradient(180deg,#fff4f9 0%,#fff8fb 100%)!important;
+}
+.page-main>.ja-sellers-section>.ja-sellers-panel{
+  padding:clamp(28px,4vw,45px)!important;
+  background:
+    radial-gradient(circle at 0% 0%,rgba(244,210,240,.35),transparent 40%),
+    linear-gradient(145deg,#fffaff,#fff1fa)!important;
+}
+.page-main>.ja-sellers-section .home-featured-intro{
+  margin-bottom:24px!important;
+}
+.page-main>.ja-sellers-section .home-featured-intro .review-eyebrow{
+  font-size:10px!important;
+  letter-spacing:.18em!important;
+  margin-bottom:12px!important;
+  color:#a64c79!important;
+}
+.page-main>.ja-sellers-section .home-featured-intro h2{
+  font-family:'Quicksand',system-ui,sans-serif!important;
+  color:#973b68!important;
+  font-size:clamp(25px,3.3vw,37px)!important;
+  font-weight:700!important;
+  letter-spacing:-.035em!important;
+  line-height:1.16!important;
+  margin:0 auto 10px!important;
+  border:0!important;
+  background:none!important;
+  box-shadow:none!important;
+}
+.page-main>.ja-sellers-section .home-featured-intro p{
+  color:#815f75!important;
+  font-size:14px!important;
+  line-height:1.5!important;
+}
+.page-main>.ja-sellers-section .ja-sellers-grid{
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:clamp(12px,2vw,20px);
+  width:100%;
+  margin:0 auto;
+  font-size:14px;
+  color:#805c70;
+}
+.page-main>.ja-sellers-section .ja-seller-card{
+  display:flex;
+  flex-direction:column;
+  min-width:0;
+  border:1.5px solid #ecd2df;
+  border-radius:20px;
+  background:#fffefd;
+  color:#6e415b;
+  overflow:hidden;
+  text-decoration:none!important;
+  box-shadow:0 5px 0 #f3dbe6,0 13px 25px rgba(144,65,106,.07);
+  transition:transform .2s ease,box-shadow .2s ease;
+}
+.page-main>.ja-sellers-section .ja-seller-card:hover,
+.page-main>.ja-sellers-section .ja-seller-card:focus-visible{
+  transform:translateY(-3px);
+  box-shadow:0 8px 0 #f3dbe6,0 17px 28px rgba(144,65,106,.13);
+}
+.page-main>.ja-sellers-section .ja-seller-card img{
+  display:block;
+  width:100%;
+  aspect-ratio:1/1;
+  object-fit:cover;
+  background:#fbeef4;
+}
+.page-main>.ja-sellers-section .ja-seller-info{
+  display:flex;
+  flex-direction:column;
+  align-items:flex-start;
+  gap:6px;
+  padding:14px 15px 17px;
+  flex:1;
+}
+.page-main>.ja-sellers-section .ja-seller-info strong{
+  font:700 15px/1.35 'Quicksand',system-ui,sans-serif;
+  color:#753c59;
+  overflow-wrap:anywhere;
+}
+.page-main>.ja-sellers-section .ja-seller-price{
+  font-size:14px;
+  font-weight:700;
+  color:#ae437a;
+}
+.page-main>.ja-sellers-section .ja-seller-cue{
+  margin-top:auto;
+  padding-top:5px;
+  color:#a9517f;
+  font-size:12px;
+  font-weight:700;
+  text-decoration:underline;
+  text-underline-offset:4px;
+}
+.page-main>.ja-sellers-section .review-more{
+  margin:27px auto 0!important;
+}
+/* The bow previously above the banner heading is no longer needed. */
+.page-main>.ja-stitched-banner .ja-banner-bow{
+  display:none!important;
+}
+/* A tiny stitched heart seal fills the space between the two cherry pairs. */
+.page-main>.ja-stitched-banner .ja-banner-inner .ja-banner-center-detail{
+  position:absolute;
+  z-index:3;
+  bottom:28px;
+  left:50%;
+  transform:translateX(-50%);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  width:58px;
+  height:47px;
+  border:1.5px solid #dca4bd;
+  border-radius:48% 48% 42% 42%;
+  background:linear-gradient(145deg,#fffafc,#ffeaf3);
+  box-shadow:0 4px 0 #efc9da,0 7px 13px rgba(143,69,104,.09);
+  pointer-events:none;
+}
+.page-main>.ja-stitched-banner .ja-banner-inner .ja-banner-center-detail::before{
+  content:"";
+  position:absolute;
+  inset:5px;
+  border:1px dashed #df9cb9;
+  border-radius:inherit;
+}
+.page-main>.ja-stitched-banner .ja-banner-inner .ja-banner-center-detail span{
+  color:#cc6b98;
+  font:normal 30px/1 Georgia,serif;
+}
+@media(max-width:600px){
+  .page-main>.ja-sellers-section{
+    padding:22px 13px 35px!important;
+  }
+  .page-main>.ja-sellers-section>.ja-sellers-panel{
+    padding:29px 15px 30px!important;
+  }
+  .page-main>.ja-sellers-section .home-featured-intro h2{
+    font-size:clamp(24px,6.8vw,31px)!important;
+  }
+  .page-main>.ja-sellers-section .ja-sellers-grid{
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:11px;
+  }
+  .page-main>.ja-sellers-section .ja-seller-card:last-child:nth-child(odd){
+    grid-column:1/-1;
+    width:min(100%,200px);
+    justify-self:center;
+  }
+  .page-main>.ja-sellers-section .ja-seller-info{
+    padding:11px 10px 13px;
+  }
+  .page-main>.ja-sellers-section .ja-seller-info strong{
+    font-size:13px;
+  }
+  .page-main>.ja-sellers-section .ja-seller-price{
+    font-size:13px;
+  }
+  .page-main>.ja-stitched-banner .ja-banner-inner .ja-banner-center-detail{
+    width:46px;
+    height:39px;
+    bottom:29px;
+  }
+  .page-main>.ja-stitched-banner .ja-banner-inner .ja-banner-center-detail span{
+    font-size:24px;
+  }
+}
+@media(prefers-reduced-motion:reduce){
+  .page-main>.ja-sellers-section .ja-seller-card{
+    transition:none;
+  }
+}

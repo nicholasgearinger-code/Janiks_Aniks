@@ -1098,3 +1098,37 @@
     margin:0 3px!important;
   }
 }
+
+
+/* Cleaner love-notes section: retain stitched borders and pastel treatments,
+   remove illustrative flowers, cherries, bows and sparkle motifs only here. */
+.page-main>.ja-stitched-reviews::before,
+.page-main>.ja-stitched-reviews::after,
+.page-main>.ja-stitched-reviews>.review-intro .review-eyebrow::before,
+.page-main>.ja-stitched-reviews>.review-intro .review-eyebrow::after,
+.page-main>.ja-stitched-reviews .ja-featured-review-panel .home-featured-intro h3::before,
+.page-main>.ja-stitched-reviews .ja-featured-review-panel .home-featured-intro h3::after{
+  content:none!important;
+  display:none!important;
+}
+.page-main>.ja-stitched-reviews .ja-review-ornament{
+  display:none!important;
+}
+.page-main>.ja-stitched-reviews>.home-review-summary{
+  background:
+    radial-gradient(ellipse at 6% 20%,rgba(255,202,219,.36),transparent 44%),
+    linear-gradient(140deg,#fffefd,#ffedf5)!important;
+}
+.page-main>.ja-stitched-reviews>.ja-featured-review-panel{
+  background:
+    radial-gradient(ellipse at 4% 45%,rgba(229,199,255,.35),transparent 48%),
+    radial-gradient(ellipse at 97% 85%,rgba(198,236,211,.25),transparent 35%),
+    linear-gradient(140deg,#fffcff,#fff1fd)!important;
+}
+@media(max-width:600px){
+  .page-main>.ja-stitched-reviews>.home-review-summary,
+  .page-main>.ja-stitched-reviews>.ja-featured-review-panel{
+    background-size:auto!important;
+    background-position:center!important;
+  }
+}

@@ -15,13 +15,15 @@
     if(month<=2)return 'valentines';
     if(month<=5)return 'spring';
     if(month<=8)return 'summer';
-    if(month<=10)return 'halloween';
+    if(month===9)return 'fall';
+    if(month===10)return 'halloween';
     return 'christmas';
   }
   var seasonalNavigation={
     valentines:{label:"Valentine's collection",image:'images/Kawaii%20Valentine%20Heart%20Sticker.png'},
     spring:{label:'Spring collection',image:'images/Janiks_Aniks_Spring_Bunny_Sticker.png'},
     summer:{label:'Summer collection',image:'images/Janiks_Aniks_Summer_Sun_Sticker.png'},
+    fall:{label:'Fall collection',image:'images/Kawaii%20Pumpkin%20Bow%20Sticker%20Badge%20(2).png'},
     halloween:{label:'Halloween collection',image:'images/IMG_5050.png'},
     christmas:{label:'Christmas collection',image:'images/IMG_5046.png'}
   };
@@ -29,7 +31,7 @@
     var nav=document.querySelector('.main-nav [data-nav="fall"]');
     if(!nav)return;
     var season=featuredSeason(),item=seasonalNavigation[season];
-    nav.href='category.html?category='+season;
+    nav.href=season==='fall'?'fall.html':'category.html?category='+season;
     var text=nav.querySelector('span:not(.cart-count)');
     if(text)text.textContent=item.label;
     var img=nav.querySelector('img.nav-sticker');
@@ -37,7 +39,7 @@
     nav.dataset.featuredSeason=season;
     // On a seasonal category page, highlight the current seasonal collection.
     var query=new URLSearchParams(location.search);
-    if(location.pathname.split('/').pop()==='category.html'&&query.get('category')===season){
+    if((season==='fall'&&location.pathname.split('/').pop()==='fall.html')||(location.pathname.split('/').pop()==='category.html'&&query.get('category')===season)){
       nav.setAttribute('aria-current','page');
     }else if(nav.getAttribute('aria-current')==='page'){
       nav.removeAttribute('aria-current');

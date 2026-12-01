@@ -1605,3 +1605,48 @@ body .page-main>.ja-stitched-banner .ja-banner-inner>span.ja-banner-flower-right
   font-size:58px!important;
  }
 }
+
+
+/* v17 — coquette best-seller preview ribbon on product imagery. */
+.page-main>.ja-sellers-section .ja-seller-media{
+  position:relative;
+  display:block;
+  width:100%;
+  overflow:hidden;
+  background:#fbeef4;
+}
+.page-main>.ja-sellers-section .ja-seller-media img{
+  display:block;
+  width:100%;
+  aspect-ratio:1/1;
+  object-fit:cover;
+}
+.page-main>.ja-sellers-section .ja-seller-ribbon{
+  position:absolute;
+  z-index:2;
+  top:12px;
+  left:12px;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  min-height:30px;
+  padding:6px 12px;
+  border:1.5px solid #d97ea7;
+  border-radius:999px;
+  background:linear-gradient(180deg,#ffdeeb,#f7a9c8);
+  box-shadow:0 3px 0 #efc1d5,0 8px 16px rgba(171,79,120,.14);
+  color:#8c315c;
+  font:700 11px/1 'Quicksand',system-ui,sans-serif;
+  letter-spacing:.07em;
+  text-transform:uppercase;
+  white-space:nowrap;
+}
+@media(max-width:600px){
+  .page-main>.ja-sellers-section .ja-seller-ribbon{
+    top:8px;
+    left:8px;
+    min-height:25px;
+    padding:5px 8px;
+    font-size:9px;
+  }
+}

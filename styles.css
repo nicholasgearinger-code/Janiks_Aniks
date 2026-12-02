@@ -3568,24 +3568,20 @@ body[data-collection="christmas"] main.inner-page .christmas-sticker-banner > *{
   position:relative;
   z-index:2;
 }
-/* Evergreen garland with holiday ornaments along the top of the sticker area. */
+/* Uploaded Janiks Aniks garland replaces the old CSS-drawn garland. */
+body[data-collection="christmas"] main.inner-page .christmas-sticker-banner .christmas-custom-garland{
+  display:block;
+  width:100%;
+  max-width:940px;
+  height:auto;
+  aspect-ratio:3 / 1;
+  object-fit:contain;
+  margin:-22px auto -26px;
+  filter:drop-shadow(0 4px 6px rgba(73,22,39,.1));
+}
 body[data-collection="christmas"] main.inner-page .christmas-sticker-banner::before{
-  content:"";
-  position:absolute;
-  z-index:1;
-  top:7px;
-  left:18px;
-  right:18px;
-  height:51px;
-  pointer-events:none;
-  background:
-    radial-gradient(circle at 11% 22px,#f9d77a 0 5px,#fff9db 6px 7px,transparent 8px),
-    radial-gradient(circle at 32% 30px,#d65b77 0 5px,transparent 6px),
-    radial-gradient(circle at 54% 20px,#f9d77a 0 5px,#fff9db 6px 7px,transparent 8px),
-    radial-gradient(circle at 78% 31px,#d65b77 0 5px,transparent 6px),
-    radial-gradient(circle at 92% 19px,#f9d77a 0 5px,#fff9db 6px 7px,transparent 8px),
-    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='50' viewBox='0 0 240 50'%3E%3Cpath d='M-10 5 Q30 47 60 16 T130 17 T190 14 T250 4' fill='none' stroke='%232b7653' stroke-width='6' stroke-linecap='round'/%3E%3Cg fill='%235eab76'%3E%3Cellipse cx='28' cy='22' rx='18' ry='7' transform='rotate(-25 28 22)'/%3E%3Cellipse cx='72' cy='26' rx='16' ry='7' transform='rotate(28 72 26)'/%3E%3Cellipse cx='114' cy='16' rx='17' ry='7' transform='rotate(-25 114 16)'/%3E%3Cellipse cx='160' cy='30' rx='17' ry='7' transform='rotate(24 160 30)'/%3E%3Cellipse cx='212' cy='21' rx='18' ry='7' transform='rotate(-25 212 21)'/%3E%3C/g%3E%3C/svg%3E") repeat-x top center/240px 50px;
-  opacity:.9;
+  content:none!important;
+  display:none!important;
 }
 body[data-collection="christmas"] main.inner-page .christmas-sticker-banner::after{
   content:"✦";
@@ -3600,11 +3596,10 @@ body[data-collection="christmas"] main.inner-page .christmas-sticker-banner::aft
 }
 @media(max-width:600px){
   body[data-collection="christmas"] main.inner-page .christmas-sticker-banner{
-    padding-top:58px;
+    padding-top:12px;
   }
-  body[data-collection="christmas"] main.inner-page .christmas-sticker-banner::before{
-    top:5px;
-    left:14px;
-    right:14px;
+  body[data-collection="christmas"] main.inner-page .christmas-sticker-banner .christmas-custom-garland{
+    width:100%;
+    margin:-12px auto -15px;
   }
 }

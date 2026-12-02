@@ -45,7 +45,15 @@ Deno.serve(async req=>{
   }).select('id').single();
   if(orderError)throw orderError;
   const {error:itemError}=await admin.from('order_items').insert(lines.map(line=>({...line,order_id:order.id})));
-  if(itemError){await admin.from('orders').delete().eq('id',order.id);throw itemError;}
+  if(itemError){await admin.from('orders').delete().eq('id',order.id);console.warn('Order stock reservation rejected',itemError.message);return json({error:'One or more items sold out while you were checking out. Please refresh your bag.'},409);}
+  // Fail closed if the reservation migration has not been installed.
+  const {data:held,error:heldError}=await admin.from('order_items').select('product_id,inventory_reserved').eq('order_id',order.id);
+  const trackedIds=new Set((products||[]).filter(p=>p.stock_quantity!==null).map(p=>String(p.id)));
+  if(heldError||(held||[]).length!==lines.length||(held||[]).some(item=>trackedIds.has(String(item.product_id))&&item.inventory_reserved!==true)){
+   await admin.from('orders').delete().eq('id',order.id);
+   console.error('Inventory reservation not configured',heldError);
+   return json({error:'Inventory checkout is being configured. No order was placed; please contact the shop.'},503);
+  }
   return json({order_number:orderNumber,total:totalCents/100,currency:'PHP',status:'awaiting_manual_payment'});
  }catch(e){console.error('GCash order creation failed',e);return json({error:'Could not submit order'},500);}
 });

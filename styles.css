@@ -4186,14 +4186,15 @@ body[data-collection="statement"] main.inner-page .empty-state{
   }
 }
 
-/* Only the Statement Mugs sticker header gets the periwinkle treatment.
-   Restore the neutral page canvas, keeping language controls and cards intact. */
+/* Statement Mugs: use matching periwinkle instead of the cream
+   collection canvas while preserving contrasting header and language cards. */
 body[data-collection="statement"] main.inner-page,
 body[data-collection="statement"] main.inner-page.cream,
 body[data-collection="statement"]:has(#catalog-grid) main.inner-page{
-  background:#fff5ed!important;
+  background-color:#dfe9ff!important;
+  background-image:linear-gradient(180deg,#e7efff 0%,#dbe7ff 62%,#e8efff 100%)!important;
 }
 body[data-collection="statement"] main.inner-page > header.page-heading{
-  background:linear-gradient(150deg,#d6e4ff 0%,#acc9ff 100%)!important;
+  background:linear-gradient(150deg,#d0e0ff 0%,#9dbbf7 100%)!important;
   border-color:#6487d3!important;
 }

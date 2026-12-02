@@ -3882,3 +3882,26 @@ body[data-collection="christmas"] main.inner-page:has(#catalog-grid) > header.pa
     margin:8px auto 0!important;
   }
 }
+
+/* Fix Christmas header overgrowth: legacy wreath ::after retained aspect-ratio:1.
+   The decorative symbols must only occupy a single line, not a square. */
+body[data-collection="christmas"] main.inner-page:has(#catalog-grid) > header.page-heading::after{
+  aspect-ratio:auto!important;
+  width:fit-content!important;
+  max-width:100%!important;
+  height:auto!important;
+  min-height:0!important;
+  max-height:none!important;
+  position:relative!important;
+  inset:auto!important;
+  display:block!important;
+  margin:8px auto 0!important;
+  padding:0!important;
+  background:none!important;
+  line-height:1.2!important;
+}
+body[data-collection="christmas"] main.inner-page:has(#catalog-grid) > header.page-heading{
+  height:auto!important;
+  min-height:0!important;
+  max-height:none!important;
+}

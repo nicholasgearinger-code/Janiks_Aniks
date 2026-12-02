@@ -3893,3 +3893,6 @@ body[data-collection="christmas"] main.inner-page:has(#catalog-grid) > header.pa
 
 /* Christmas Collection: show the complete catalog without filter/sort/search controls. */
 body[data-collection="christmas"] main.inner-page > .category-toolbar{display:none!important;}
+
+/* Featured seasonal tile is hidden until its promotional period is over. */
+.page-main .seasonal-page .seasonal-grid .season-card[hidden]{display:none!important;}

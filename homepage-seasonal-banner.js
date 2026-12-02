@@ -1,6 +1,5 @@
-/* Date-aware homepage seasonal collection banner.
-   Uses store-local Philippine time, not visitor device time.
-   Featured collection changes automatically on page load and when the date changes. */
+/* Unified annual merchandising schedule for homepage, navigation, and seasonal grid.
+   Store-local Philippine dates ensure the same rotation for all visitors. */
 (function () {
   'use strict';
 
@@ -51,28 +50,43 @@
     christmas: { title: 'Christmas Collection', description: 'Festive gifts and holiday favorites', image: 'images/IMG_6043.png' }
   };
 
-  function monthInManila() {
+  // Retail seasonal dates are evaluated in the store's Asia/Manila timezone.
+  function storeDate() {
     try {
-      return Number(new Intl.DateTimeFormat('en-US', {
-        timeZone: 'Asia/Manila',
-        month: 'numeric'
-      }).format(new Date()));
+      const parts = new Intl.DateTimeFormat('en-US', { timeZone:'Asia/Manila', month:'numeric', day:'numeric' }).formatToParts(new Date());
+      return {month:Number(parts.find(p=>p.type==='month').value), day:Number(parts.find(p=>p.type==='day').value)};
     } catch (error) {
-      return new Date().getMonth() + 1;
+      const d=new Date(); return {month:d.getMonth()+1, day:d.getDate()};
     }
   }
-
-  function selectedSeason(month) {
-    if (month === 1 || month === 2) return 'valentines';
-    if (month >= 3 && month <= 5) return 'spring';
-    if (month >= 6 && month <= 8) return 'summer';
-    if (month === 9) return 'fall';
-    if (month === 10) return 'halloween';
-    return 'christmas'; // November and December
+  function selectedSeason(month,day) {
+    // Christmas Nov 1-Dec 25; Valentine Dec 26-Feb 14; spring Feb 15-May;
+    // summer Jun-Aug; fall Sep; Halloween Oct. Previous cards stay browsable.
+    if ((month===12&&day>=26)||month===1||(month===2&&day<=14))return 'valentines';
+    if ((month===2&&day>=15)||(month>=3&&month<=5))return 'spring';
+    if (month>=6&&month<=8)return 'summer';
+    if (month===9)return 'fall';
+    if (month===10)return 'halloween';
+    return 'christmas';
   }
 
   function update() {
-    const season = selectedSeason(monthInManila());
+    const date=storeDate();
+    const season=selectedSeason(date.month,date.day);
+    // Hide only the featured collection card, and bring it back as soon
+    // as its featured period is over (Christmas appears from December 26).
+    document.querySelectorAll('.seasonal-page .season-card').forEach(card=>{
+      card.hidden=card.classList.contains(season);
+    });
+    document.querySelectorAll('#primary-nav a[data-nav="fall"]').forEach(nav=>{
+      const image=nav.querySelector('img.nav-sticker');
+      const label=nav.querySelector('span');
+      const details=cardDetails[season];
+      nav.href=promotions[season].href;
+      nav.dataset.featuredSeason=season;
+      if(image&&image.getAttribute('src')!==details.image)image.src=details.image;
+      if(label)label.textContent=details.title;
+    });
     const promotion = promotions[season];
     if (link && description && banner) {
       link.href = promotion.href;

@@ -2294,3 +2294,70 @@ footer .footer-brand img{
   max-width:88px!important;
   object-fit:contain!important;
 }
+
+
+/* Christmas collection — festive berry-red cards and seasonal navigation.
+   All other seasons preserve their existing palettes. */
+.page-main .seasonal-page .seasonal-grid .season-card.christmas{
+  --ja-deco:#ffe5d8;
+  --ja-showcase-deep:#8f203c;
+  --ja-showcase-soft:#dc8293;
+  background:radial-gradient(circle at 88% 18%,rgba(255,255,255,.20),transparent 34%),linear-gradient(145deg,#c84b63,#ad2b49)!important;
+  border-color:#8f2742!important;
+  color:#fff7f4!important;
+}
+.page-main .seasonal-page .seasonal-grid .season-card.christmas:hover,
+.page-main .seasonal-page .seasonal-grid .season-card.christmas:focus-visible{
+  border-color:#781d36!important;
+}
+.page-main .seasonal-page .seasonal-grid .season-card.christmas small{
+  color:#fff7f4!important;
+  opacity:1!important;
+}
+.page-main .seasonal-page .seasonal-grid .season-card.christmas .ja-season-edition,
+.page-main .seasonal-page .seasonal-grid .season-card.christmas .ja-season-ornaments{
+  color:#fff1e9!important;
+}
+.page-main .seasonal-page .seasonal-grid .season-card.christmas strong{
+  color:#8f203c!important;
+  background:#fff3ee!important;
+}
+.page-main .home-shortcuts a#home-featured-season[data-featured-season="christmas"],
+.page-main .home-shortcuts a#home-featured-season:not([data-featured-season]){
+  --home-card-ink:#fff7f4;
+  --home-card-edge:#8f2742;
+  background-color:#b83251!important;
+  background-image:radial-gradient(circle at 90% 20%,rgba(255,255,255,.24),transparent 35%),linear-gradient(145deg,#d25870,#a92747)!important;
+  border-color:#8f2742!important;
+}
+.page-main .home-shortcuts a#home-featured-season[data-featured-season="christmas"] strong,
+.page-main .home-shortcuts a#home-featured-season[data-featured-season="christmas"] small,
+.page-main .home-shortcuts a#home-featured-season:not([data-featured-season]) strong,
+.page-main .home-shortcuts a#home-featured-season:not([data-featured-season]) small{
+  color:#fff9f5!important;
+  text-shadow:0 1px 1px rgba(90,18,40,.25)!important;
+  opacity:1!important;
+}
+.page-main .home-shortcuts a#home-featured-season[data-featured-season="christmas"]>span:not(.ja-home-bow):not(.ja-home-sparkle),
+.page-main .home-shortcuts a#home-featured-season:not([data-featured-season])>span:not(.ja-home-bow):not(.ja-home-sparkle){
+  color:#8f203c!important;
+  background:#fff0ec!important;
+}
+#site-sidebar .main-nav a[data-nav="fall"][data-featured-season="christmas"]{
+  --mobile-nav-edge:#8f2742;
+  --mobile-nav-fill:#bc3653;
+  --mobile-nav-ink:#fff7f4;
+  background-color:#bc3653!important;
+  background-image:linear-gradient(145deg,#d45a70,#a82748)!important;
+  border-color:#8f2742!important;
+  color:#fff7f4!important;
+}
+#site-sidebar .main-nav a[data-nav="fall"][data-featured-season="christmas"]>span{
+  color:#fff7f4!important;
+}
+#site-sidebar .main-nav a[data-nav="fall"][data-featured-season="christmas"]:hover,
+#site-sidebar .main-nav a[data-nav="fall"][data-featured-season="christmas"]:focus-visible{
+  background-color:#9e2343!important;
+  background-image:linear-gradient(145deg,#b83d59,#881d3b)!important;
+  color:#fff!important;
+}

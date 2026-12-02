@@ -106,7 +106,22 @@
     if(new URLSearchParams(location.search).get('preview')==='sample-mug'){samplePreview();return;}
     var slug=new URLSearchParams(location.search).get('slug');
     var product=(window.JANIKS_PRODUCTS_BY_SLUG||{})[slug];
-    if(!verified(product))return;
+    if(!verified(product)){
+      if(product&&product.published===true&&product.stockQuantity===0){
+        var sold=$('product-availability');
+        if(sold){sold.textContent='Sold Out';sold.hidden=false;}
+        var button=$('add-to-cart');if(button){button.disabled=true;button.textContent='Sold Out';}
+        $('product-favorite').disabled=true;
+        var groupOut=collection(product);
+        $('product-category-label').textContent=groupOut[0];
+        $('product-collection-link').textContent=groupOut[0];
+        $('product-collection-link').href=groupOut[1];
+        $('product-crumb').textContent=product.name;
+        $('related-more-link').href=groupOut[1];
+        gallery(product);
+      }
+      return;
+    }
     var group=collection(product);
     $('product-category-label').textContent=group[0];
     $('product-collection-link').textContent=group[0];

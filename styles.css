@@ -5281,3 +5281,68 @@ body.contact-theme .page-main.contact-collection-page #contact-status{
 .page-main.about-collection-page .about-pickup-note{
   background:#fffaf5!important;border-color:#efd4c5!important;
 }
+
+/* Seasonal — vivid seafoam/aqua page identity.
+   Only shared framing is recolored; the six seasonal collection cards,
+   their artwork, individual colors, and navigation logic remain unchanged. */
+.page-main.seasonal-collection-page{
+  --seasonal-ink:#135a65!important;
+  --seasonal-edge:#3eaab5!important;
+  background:linear-gradient(180deg,#ecfcfc 0%,#d7f4f5 100%)!important;
+}
+.page-main.seasonal-collection-page .seasonal-collection-hero{
+  background:linear-gradient(145deg,#a8eff0 0%,#51bfc8 100%)!important;
+  border-color:#3eaab5!important;
+  box-shadow:0 7px 0 #bce9e9,0 15px 25px rgba(18,94,107,.14)!important;
+  color:#135a65!important;
+}
+.page-main.seasonal-collection-page .seasonal-collection-eyebrow{
+  color:#236b75!important;
+}
+.page-main.seasonal-collection-page .seasonal-collection-hero-sticker{
+  filter:drop-shadow(0 8px 10px rgba(18,94,107,.16))!important;
+}
+.page-main.seasonal-collection-page .standalone-section.seasonal-page > .seasonal.cream{
+  background:#fff!important;
+  background-image:none!important;
+  border-color:#91d5d8!important;
+  box-shadow:0 6px 0 #c9eded!important;
+  color:#135a65!important;
+}
+
+/* Figurines — richer jewel violet and plum, contrasted against a white
+   collection panel. The existing figurine sticker and content are untouched. */
+body:has(>.gingham-strip + #site-sidebar + .figurine-collection-page){
+  background:#f7f0ff!important;
+}
+.page-main.figurine-collection-page{
+  --figurine-ink:#45245f!important;
+  --figurine-edge:#9255b9!important;
+  background:linear-gradient(180deg,#f8efff 0%,#f0e2fb 100%)!important;
+}
+.page-main.figurine-collection-page .figurine-hero{
+  background:linear-gradient(145deg,#d9b2f5 0%,#ad73d6 100%)!important;
+  border-color:#9255b9!important;
+  box-shadow:0 7px 0 #dbc2ef,0 15px 25px rgba(71,31,98,.15)!important;
+  color:#45245f!important;
+}
+.page-main.figurine-collection-page .figurine-eyebrow{
+  color:#593279!important;
+}
+.page-main.figurine-collection-page .figurine-hero-sticker{
+  filter:drop-shadow(0 8px 10px rgba(76,31,107,.18))!important;
+}
+.page-main.figurine-collection-page .figurine-collection-panel{
+  background:#fff!important;
+  border-color:#bc91d7!important;
+  box-shadow:0 6px 0 #e6d6f3!important;
+  color:#45245f!important;
+}
+.page-main.figurine-collection-page a.figurine-visit-link{
+  background:#623183!important;
+  border-color:#623183!important;
+  color:#fff!important;
+}
+.page-main.figurine-collection-page a.figurine-visit-link:focus-visible{
+  outline-color:#45245f!important;
+}

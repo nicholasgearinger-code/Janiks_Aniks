@@ -2720,3 +2720,65 @@ footer .footer-brand img{
     filter:none!important;
   }
 }
+
+
+/* Valentine's: true candy pink, not berry burgundy. Keep the shared cream stitching. */
+.page-main .seasonal-page .seasonal-grid .season-card.valentines{
+  --ja-deco:#fff3f9;
+  --ja-showcase-deep:#9e285b;
+  --ja-showcase-soft:#f3a4c8;
+  background:radial-gradient(circle at 87% 18%,rgba(255,255,255,.25),transparent 38%),linear-gradient(145deg,#ff9ac7,#ed62a3)!important;
+  border-color:#be3a79!important;
+  color:#652346!important;
+}
+.page-main .seasonal-page .seasonal-grid .season-card.valentines:hover,
+.page-main .seasonal-page .seasonal-grid .season-card.valentines:focus-visible{
+  border-color:#ad2e6c!important;
+}
+.page-main .seasonal-page .seasonal-grid .season-card.valentines small{
+  color:#63213e!important;
+  opacity:1!important;
+}
+.page-main .seasonal-page .seasonal-grid .season-card.valentines .ja-season-edition,
+.page-main .seasonal-page .seasonal-grid .season-card.valentines .ja-season-ornaments{
+  color:#70264d!important;
+}
+.page-main .seasonal-page .seasonal-grid .season-card.valentines strong{
+  color:#912653!important;
+  background:#fff2f9!important;
+}
+.page-main .home-shortcuts a#home-featured-season[data-featured-season="valentines"]{
+  --home-card-edge:#bf3a78;
+  --home-card-ink:#73214b;
+  background-color:#f279b2!important;
+  background-image:radial-gradient(circle at 89% 20%,rgba(255,255,255,.25),transparent 39%),linear-gradient(145deg,#ffa3cd,#ee69aa)!important;
+  border-color:#bf3a78!important;
+}
+.page-main .home-shortcuts a#home-featured-season[data-featured-season="valentines"] strong,
+.page-main .home-shortcuts a#home-featured-season[data-featured-season="valentines"] small{
+  color:#6c2348!important;
+  text-shadow:0 1px 0 rgba(255,255,255,.35)!important;
+  opacity:1!important;
+}
+.page-main .home-shortcuts a#home-featured-season[data-featured-season="valentines"]>span:not(.ja-home-bow):not(.ja-home-sparkle){
+  color:#912653!important;
+  background:#fff2f9!important;
+}
+#site-sidebar .main-nav a[data-nav="fall"][data-featured-season="valentines"]{
+  --mobile-nav-edge:#b73470;
+  --mobile-nav-fill:#f277b2;
+  --mobile-nav-ink:#67203f;
+  background-color:#f277b2!important;
+  background-image:linear-gradient(145deg,#ff9ac6,#e959a0)!important;
+  border-color:#b73470!important;
+  color:#67203f!important;
+}
+#site-sidebar .main-nav a[data-nav="fall"][data-featured-season="valentines"]>span{
+  color:#67203f!important;
+}
+#site-sidebar .main-nav a[data-nav="fall"][data-featured-season="valentines"]:hover,
+#site-sidebar .main-nav a[data-nav="fall"][data-featured-season="valentines"]:focus-visible{
+  background-color:#e85a9e!important;
+  background-image:linear-gradient(145deg,#fa85ba,#db4a91)!important;
+  color:#551831!important;
+}

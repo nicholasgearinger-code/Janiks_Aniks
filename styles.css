@@ -2423,3 +2423,83 @@ footer .footer-brand img{
   background-image:linear-gradient(145deg,#c66e31,#873715)!important;
   color:#fff!important;
 }
+
+
+/* Halloween — richer plum-purple with clearly defined cream stitching. */
+.page-main .seasonal-page .seasonal-grid .season-card.halloween{
+  --ja-deco:#f7defb;
+  --ja-showcase-deep:#62327e;
+  --ja-showcase-soft:#b790ce;
+  background:radial-gradient(circle at 86% 17%,rgba(250,218,255,.20),transparent 38%),linear-gradient(145deg,#9863b5,#67348d)!important;
+  border-color:#52266d!important;
+  color:#fff7ff!important;
+}
+.page-main .seasonal-page .seasonal-grid .season-card.halloween:hover,
+.page-main .seasonal-page .seasonal-grid .season-card.halloween:focus-visible{
+  border-color:#432057!important;
+}
+.page-main .seasonal-page .seasonal-grid .season-card.halloween::before{
+  border-color:#fff5fa!important;
+  border-width:2px!important;
+  opacity:1!important;
+  filter:drop-shadow(0 1px 1px rgba(53,22,77,.32));
+}
+.page-main .seasonal-page .seasonal-grid .season-card.halloween small{
+  color:#fff7ff!important;
+  opacity:1!important;
+}
+.page-main .seasonal-page .seasonal-grid .season-card.halloween .ja-season-edition,
+.page-main .seasonal-page .seasonal-grid .season-card.halloween .ja-season-ornaments{
+  color:#ffeaf9!important;
+}
+.page-main .seasonal-page .seasonal-grid .season-card.halloween strong{
+  color:#62327e!important;
+  background:#fff4fc!important;
+}
+.page-main .home-shortcuts a#home-featured-season[data-featured-season="halloween"]{
+  --home-card-ink:#fff7ff;
+  --home-card-edge:#52266d;
+  background-color:#78429b!important;
+  background-image:radial-gradient(circle at 88% 19%,rgba(255,226,250,.22),transparent 37%),linear-gradient(145deg,#9d66b9,#66328a)!important;
+  border-color:#52266d!important;
+}
+.page-main .home-shortcuts a#home-featured-season[data-featured-season="halloween"]::before{
+  border-color:#fff3fc!important;
+  border-width:2px!important;
+  filter:drop-shadow(0 1px 1px rgba(53,22,77,.26));
+}
+.page-main .home-shortcuts a#home-featured-season[data-featured-season="halloween"] strong,
+.page-main .home-shortcuts a#home-featured-season[data-featured-season="halloween"] small{
+  color:#fff7ff!important;
+  text-shadow:0 1px 1px rgba(47,20,70,.26)!important;
+  opacity:1!important;
+}
+.page-main .home-shortcuts a#home-featured-season[data-featured-season="halloween"]>span:not(.ja-home-bow):not(.ja-home-sparkle){
+  color:#62327e!important;
+  background:#fff0fa!important;
+}
+#site-sidebar .main-nav a[data-nav="fall"][data-featured-season="halloween"]{
+  --mobile-nav-edge:#52266d;
+  --mobile-nav-fill:#78439a;
+  --mobile-nav-ink:#fff7ff;
+  background-color:#78439a!important;
+  background-image:linear-gradient(145deg,#a46fba,#653087)!important;
+  border-color:#52266d!important;
+  color:#fff7ff!important;
+}
+#site-sidebar .main-nav a[data-nav="fall"][data-featured-season="halloween"]>span{
+  color:#fff7ff!important;
+}
+@media(max-width:850px){
+  #site-sidebar .main-nav a[data-nav="fall"][data-featured-season="halloween"]::before{
+    border-color:#fff5fb!important;
+    border-width:2px!important;
+    filter:drop-shadow(0 1px 1px rgba(53,22,77,.28));
+  }
+}
+#site-sidebar .main-nav a[data-nav="fall"][data-featured-season="halloween"]:hover,
+#site-sidebar .main-nav a[data-nav="fall"][data-featured-season="halloween"]:focus-visible{
+  background-color:#5e2d7f!important;
+  background-image:linear-gradient(145deg,#8450a0,#51236f)!important;
+  color:#fff!important;
+}

@@ -4258,3 +4258,110 @@ body[data-collection="christmas"] main.inner-page #empty-state :is(h2,p){
     padding:18px 14px!important;
   }
 }
+
+/* Plushies landing — visually paired with the Statement Mugs stitched category,
+   retaining the store's soft blush/pink collection identity. */
+body:has(>.gingham-strip + #site-sidebar + .plushie-collection-page) {
+  background:#fff4f8!important;
+}
+.page-main.plushie-collection-page{
+  --plush-ink:#713451;
+  --plush-edge:#cd83a4;
+  --plush-pink:#f3bad3;
+  min-height:65vh!important;
+  background:linear-gradient(180deg,#fff5f9 0%,#ffeff6 100%)!important;
+  padding:clamp(20px,3.8vw,44px) clamp(15px,3.8vw,42px) 66px!important;
+}
+.page-main.plushie-collection-page .plushie-collection-shell{
+  width:min(100%,1050px)!important;max-width:1050px!important;
+  margin:0 auto!important;display:flex!important;flex-direction:column!important;
+  gap:clamp(22px,3vw,30px)!important;
+}
+.page-main.plushie-collection-page .plushie-breadcrumb{
+  display:flex!important;align-items:center!important;gap:9px!important;
+  color:var(--plush-ink)!important;font-weight:700!important;font-size:15px!important;
+}
+.page-main.plushie-collection-page .plushie-breadcrumb a{
+  color:var(--plush-ink)!important;text-decoration:underline!important;
+  text-underline-offset:3px!important;
+}
+.page-main.plushie-collection-page .plushie-hero{
+  position:relative!important;isolation:isolate!important;
+  display:flex!important;flex-direction:column!important;align-items:center!important;
+  justify-content:center!important;text-align:center!important;
+  gap:14px!important;
+  padding:clamp(26px,4vw,46px) clamp(22px,4vw,50px)!important;
+  margin:0!important;
+  background:linear-gradient(145deg,#f8cddd 0%,#eda9c8 100%)!important;
+  border:3px solid var(--plush-edge)!important;border-radius:26px!important;
+  box-shadow:0 7px 0 #ebbed2,0 15px 25px rgba(128,49,84,.11)!important;
+  overflow:hidden!important;color:var(--plush-ink)!important;
+}
+.page-main.plushie-collection-page .plushie-hero::before{
+  content:""!important;position:absolute!important;inset:9px!important;
+  border:2px dashed rgba(255,255,255,.93)!important;border-radius:18px!important;
+  pointer-events:none!important;z-index:0!important;
+}
+.page-main.plushie-collection-page .plushie-hero > *{
+  position:relative!important;z-index:1!important;
+}
+.page-main.plushie-collection-page .plushie-eyebrow{
+  color:#8e4c6b!important;font:700 11px/1.4 'Quicksand',sans-serif!important;
+  letter-spacing:.18em!important;
+}
+.page-main.plushie-collection-page .plushie-hero h1{
+  font:800 clamp(34px,5vw,50px)/1.1 'Quicksand',sans-serif!important;
+  color:var(--plush-ink)!important;margin:0!important;
+}
+.page-main.plushie-collection-page .plushie-hero-sticker{
+  display:block!important;width:clamp(150px,24vw,225px)!important;
+  height:auto!important;max-width:80%!important;margin:0 auto!important;
+  object-fit:contain!important;
+  filter:drop-shadow(0 8px 10px rgba(111,54,79,.12))!important;
+}
+.page-main.plushie-collection-page .plushie-hero p{
+  max-width:49ch!important;margin:0 auto!important;
+  color:var(--plush-ink)!important;
+  font:600 clamp(15px,2vw,18px)/1.65 'Quicksand',sans-serif!important;
+}
+.page-main.plushie-collection-page .plushie-collection-panel{
+  display:flex!important;flex-direction:column!important;align-items:center!important;
+  text-align:center!important;gap:18px!important;
+  padding:clamp(24px,4vw,42px)!important;
+  margin:0!important;background:#fbe1eb!important;
+  color:var(--plush-ink)!important;border:2px solid #df9fbb!important;
+  border-radius:24px!important;
+  box-shadow:0 6px 0 #f1ccdc!important;
+}
+.page-main.plushie-collection-page .plushie-panel-intro h2{
+  font:800 clamp(24px,3.3vw,32px)/1.2 'Quicksand',sans-serif!important;
+  color:var(--plush-ink)!important;margin:0 0 12px!important;
+}
+.page-main.plushie-collection-page .plushie-panel-intro p{
+  color:var(--plush-ink)!important;
+  font:600 clamp(15px,2vw,17px)/1.7 'Quicksand',sans-serif!important;
+  max-width:56ch!important;margin:0 auto!important;
+}
+.page-main.plushie-collection-page a.plushie-visit-link{
+  display:inline-flex!important;align-items:center!important;justify-content:center!important;
+  min-height:48px!important;padding:12px 25px!important;
+  background:#a9234c!important;color:white!important;border:2px solid #a9234c!important;
+  border-radius:999px!important;font-weight:700!important;
+}
+.page-main.plushie-collection-page a.plushie-visit-link:focus-visible{
+  outline:3px solid #68304a!important;outline-offset:3px!important;
+}
+@media(max-width:640px){
+  .page-main.plushie-collection-page{
+    padding:18px 14px 55px!important;
+  }
+  .page-main.plushie-collection-page .plushie-hero{
+    padding:27px 20px 32px!important;gap:12px!important;
+  }
+  .page-main.plushie-collection-page .plushie-hero-sticker{
+    width:clamp(155px,48vw,205px)!important;
+  }
+  .page-main.plushie-collection-page .plushie-collection-panel{
+    padding:26px 19px!important;
+  }
+}

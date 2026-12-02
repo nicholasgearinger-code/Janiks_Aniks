@@ -3932,3 +3932,45 @@ body[data-collection="christmas"] main.inner-page:has(#catalog-grid) > header.pa
     margin-top:7px!important;
   }
 }
+
+/* Christmas header: the uploaded paired holly artwork fills BOTH bottom
+   corners; no longer use the small centered holly illustration. */
+body[data-collection="christmas"] main.inner-page:has(#catalog-grid) > header.page-heading{
+  padding-bottom:clamp(86px,13vw,138px)!important;
+}
+body[data-collection="christmas"] main.inner-page:has(#catalog-grid) > header.page-heading::after{
+  content:""!important;
+  position:absolute!important;
+  display:block!important;
+  top:auto!important;
+  bottom:7px!important;
+  left:9px!important;
+  right:9px!important;
+  width:calc(100% - 18px)!important;
+  height:clamp(74px,12vw,130px)!important;
+  min-height:0!important;
+  max-height:none!important;
+  aspect-ratio:auto!important;
+  padding:0!important;
+  margin:0!important;
+  background-image:url("images/Symmetrical%20Holly%20Corner%20Ornaments.png")!important;
+  background-position:center bottom!important;
+  background-repeat:no-repeat!important;
+  background-size:100% 100%!important;
+  filter:none!important;
+  pointer-events:none!important;
+  z-index:1!important;
+}
+@media(max-width:600px){
+  body[data-collection="christmas"] main.inner-page:has(#catalog-grid) > header.page-heading{
+    padding-bottom:85px!important;
+  }
+  body[data-collection="christmas"] main.inner-page:has(#catalog-grid) > header.page-heading::after{
+    left:7px!important;
+    right:7px!important;
+    width:calc(100% - 14px)!important;
+    height:76px!important;
+    bottom:6px!important;
+    margin:0!important;
+  }
+}

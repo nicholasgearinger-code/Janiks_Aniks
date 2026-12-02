@@ -3498,3 +3498,24 @@ body[data-collection="christmas"] main.inner-page #empty-state .page-links .btn{
   border-color:#fff3c5!important;
   color:#fff9e9!important;
 }
+
+/* Christmas collection: show the custom sticker above the collection title. */
+body[data-collection="christmas"] main.inner-page > header.page-heading .christmas-header-sticker{
+  display:block;
+  width:clamp(126px,17vw,184px);
+  height:auto;
+  aspect-ratio:1;
+  object-fit:contain;
+  margin:0 auto 16px;
+  filter:drop-shadow(0 6px 10px rgba(40,8,18,.24));
+}
+body[data-collection="christmas"] main.inner-page > header.page-heading::after{
+  content:none!important;
+  display:none!important;
+}
+@media(max-width:600px){
+  body[data-collection="christmas"] main.inner-page > header.page-heading .christmas-header-sticker{
+    width:140px;
+    margin-bottom:12px;
+  }
+}

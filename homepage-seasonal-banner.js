@@ -60,50 +60,73 @@
     }
   }
   function selectedSeason(month,day) {
-    // Christmas Nov 1-Dec 25; Valentine Dec 26-Feb 14; spring Feb 15-May;
-    // summer Jun-Aug; fall Sep; Halloween Oct. Previous cards stay browsable.
-    if ((month===12&&day>=26)||month===1||(month===2&&day<=14))return 'valentines';
-    if ((month===2&&day>=15)||(month>=3&&month<=5))return 'spring';
-    if (month>=6&&month<=8)return 'summer';
-    if (month===9)return 'fall';
-    if (month===10)return 'halloween';
-    return 'christmas';
+    // Exact annual merchandising calendar (all dates inclusive):
+    // Christmas Dec 1–Jan 14; Valentine's Jan 15–Feb 14;
+    // no featured promotion Feb 15–28/29; Spring Mar–May; Summer Jun–Aug;
+    // Fall Sep and Nov; Halloween Oct.
+    if (month===12 || (month===1 && day<=14)) return 'christmas';
+    if ((month===1 && day>=15) || (month===2 && day<=14)) return 'valentines';
+    if (month===2) return null;
+    if (month>=3 && month<=5) return 'spring';
+    if (month>=6 && month<=8) return 'summer';
+    if (month===9 || month===11) return 'fall';
+    if (month===10) return 'halloween';
+    return null;
   }
 
   function update() {
     const date=storeDate();
     const season=selectedSeason(date.month,date.day);
-    // Hide only the featured collection card, and bring it back as soon
-    // as its featured period is over (Christmas appears from December 26).
+    // Active seasonal promotion stays on the homepage and nav, not in the grid.
+    // During February's unassigned period, show every collection in the grid.
     document.querySelectorAll('.seasonal-page .season-card').forEach(card=>{
-      card.hidden=card.classList.contains(season);
+      card.hidden=Boolean(season && card.classList.contains(season));
     });
     document.querySelectorAll('#primary-nav a[data-nav="fall"]').forEach(nav=>{
+      if (!season) {
+        nav.style.setProperty('display','none','important');
+        nav.removeAttribute('data-featured-season');
+        return;
+      }
+      nav.style.removeProperty('display');
       const image=nav.querySelector('img.nav-sticker');
       const label=nav.querySelector('span');
       const details=cardDetails[season];
       nav.href=promotions[season].href;
       nav.dataset.featuredSeason=season;
-      if(image&&image.getAttribute('src')!==details.image)image.src=details.image;
+      if(image && image.getAttribute('src')!==details.image)image.src=details.image;
       if(label)label.textContent=details.title;
     });
-    const promotion = promotions[season];
     if (link && description && banner) {
-      link.href = promotion.href;
-      link.textContent = promotion.label;
-      description.textContent = promotion.description;
-      banner.dataset.featuredSeason = season;
+      if (season) {
+        const promotion=promotions[season];
+        link.href=promotion.href;
+        link.textContent=promotion.label;
+        description.textContent=promotion.description;
+        banner.dataset.featuredSeason=season;
+      } else {
+        link.href='seasonal.html';
+        link.textContent='Explore seasonal collections';
+        description.textContent='Explore every season’s sweet finds and colorful little surprises.';
+        delete banner.dataset.featuredSeason;
+      }
     }
     if (featuredCard) {
-      const card = cardDetails[season];
-      const image = featuredCard.querySelector('img.card-icon');
-      const heading = featuredCard.querySelector('strong');
-      const detail = featuredCard.querySelector('small');
-      featuredCard.href = promotion.href;
-      featuredCard.dataset.featuredSeason = season;
-      if (image && image.getAttribute('src') !== card.image) image.src = card.image;
-      if (heading) heading.textContent = card.title;
-      if (detail) detail.textContent = card.description;
+      if (!season) {
+        featuredCard.style.setProperty('display','none','important');
+        featuredCard.removeAttribute('data-featured-season');
+      } else {
+        featuredCard.style.removeProperty('display');
+        const card=cardDetails[season],promotion=promotions[season];
+        const image=featuredCard.querySelector('img.card-icon');
+        const heading=featuredCard.querySelector('strong');
+        const detail=featuredCard.querySelector('small');
+        featuredCard.href=promotion.href;
+        featuredCard.dataset.featuredSeason=season;
+        if(image && image.getAttribute('src')!==card.image)image.src=card.image;
+        if(heading)heading.textContent=card.title;
+        if(detail)detail.textContent=card.description;
+      }
     }
   }
 

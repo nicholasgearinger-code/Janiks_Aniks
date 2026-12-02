@@ -3474,3 +3474,27 @@ body[data-collection="christmas"] main.inner-page #empty-state .empty-icon.wreat
     margin-bottom:14px!important;
   }
 }
+
+/* Christmas collection: warm golden coming-soon panel */
+body[data-collection="christmas"] main.inner-page #empty-state{
+  background:radial-gradient(circle at 18% 8%,rgba(255,251,219,.72),transparent 47%),linear-gradient(145deg,#f9df8c 0%,#e8bc55 56%,#cc952e 100%)!important;
+  border:3px solid #245b40!important;
+  box-shadow:0 6px 0 #18442f,0 13px 27px rgba(36,8,18,.25)!important;
+  color:#284832!important;
+}
+body[data-collection="christmas"] main.inner-page #empty-state::before{
+  border-color:#fff6d7!important;
+}
+body[data-collection="christmas"] main.inner-page #empty-state h2{
+  color:#174832!important;
+  -webkit-text-fill-color:#174832!important;
+  text-shadow:0 1px 0 rgba(255,248,219,.65)!important;
+}
+body[data-collection="christmas"] main.inner-page #empty-state p{
+  color:#354b32!important;
+}
+body[data-collection="christmas"] main.inner-page #empty-state .page-links .btn{
+  background:#205941!important;
+  border-color:#fff3c5!important;
+  color:#fff9e9!important;
+}

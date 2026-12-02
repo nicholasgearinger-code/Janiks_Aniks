@@ -8,6 +8,7 @@ Deno.serve(async req=>{
  if(Deno.env.get('PAYMONGO_CHECKOUT_ENABLED')!=='true')return reply({error:'Payments are not activated yet.'},503);
  const secret=Deno.env.get('PAYMONGO_SECRET_KEY');
  if(!secret)return reply({error:'Checkout is not configured yet.'},503);
+ let createdOrderId:string|null=null;
  try{
   const body=await req.json(),items=body.items;
   if(!Array.isArray(items)||items.length<1||items.length>30)return reply({error:'Invalid bag'},400);
@@ -30,15 +31,24 @@ Deno.serve(async req=>{
   const orderNumber='JA-'+crypto.randomUUID();
   const {data:order,error:insertError}=await admin.from('orders').insert({order_number:orderNumber,customer_name:name,customer_email:email,customer_phone:phone,shipping_method:'pickup',shipping_fee:0,subtotal:subtotal/100,total:subtotal/100,payment_status:'unpaid',payment_provider:'paymongo'}).select('id').single();
   if(insertError)throw insertError;
+  createdOrderId=order.id;
   const {error:itemError}=await admin.from('order_items').insert(lines.map(({paymongo,...line})=>({...line,order_id:order.id})));
-  if(itemError)throw itemError;
+  if(itemError){await admin.from('orders').delete().eq('id',order.id);createdOrderId=null;return reply({error:'An item has just sold out. Please refresh your bag.'},409);}
+  const {data:held,error:heldError}=await admin.from('order_items').select('product_id,inventory_reserved').eq('order_id',order.id);
+  const trackedIds=new Set((products||[]).filter(p=>p.stock_quantity!==null).map(p=>String(p.id)));
+  if(heldError||(held||[]).length!==lines.length||(held||[]).some(x=>trackedIds.has(String(x.product_id))&&x.inventory_reserved!==true)){
+   await admin.from('orders').delete().eq('id',order.id);createdOrderId=null;
+   return reply({error:'Inventory checkout is being configured. No order was placed.'},503);
+  }
   const auth='Basic '+btoa(secret+':');
   const payment=await fetch('https://api.paymongo.com/v2/checkout_sessions',{method:'POST',headers:{Authorization:auth,'Content-Type':'application/json'},body:JSON.stringify({data:{attributes:{line_items:lines.map(x=>x.paymongo),payment_method_types:['gcash','qrph','card'],success_url:'https://nicholasgearinger-code.github.io/Janiks_Aniks/checkout-result.html?status=returned',cancel_url:'https://nicholasgearinger-code.github.io/Janiks_Aniks/cart.html',reference_number:orderNumber,description:'Janiks Aniks order '+orderNumber}}})});
   const result=await payment.json();
-  if(!payment.ok||!result?.data?.attributes?.checkout_url)return reply({error:'Payment session could not be created. Please try again.'},502);
+  if(!payment.ok||!result?.data?.attributes?.checkout_url){await admin.from('orders').delete().eq('id',order.id);createdOrderId=null;return reply({error:'Payment session could not be created. Please try again.'},502);}
   const url=result.data.attributes.checkout_url;
-  if(!/^https:\/\/checkout\.paymongo\.com\//.test(url))return reply({error:'Unexpected payment destination'},502);
-  await admin.from('orders').update({payment_status:'pending',provider_reference:result.data.id}).eq('id',order.id);
+  if(!/^https:\/\/checkout\.paymongo\.com\//.test(url)){await admin.from('orders').delete().eq('id',order.id);createdOrderId=null;return reply({error:'Unexpected payment destination'},502);}
+  const saved=await admin.from('orders').update({payment_status:'pending',provider_reference:result.data.id}).eq('id',order.id);
+  if(saved.error){console.error('Could not save PayMongo session',saved.error);return reply({error:'Order saved but payment verification is unavailable. Contact the store; do not pay twice.'},502);}
+  createdOrderId=null;
   return reply({checkout_url:url,order_number:orderNumber});
- }catch(e){console.error('Checkout error',e);return reply({error:'Unable to start checkout'},500);}
+ }catch(e){console.error('Checkout error',e);if(createdOrderId){try{const clean=createClient(Deno.env.get('SUPABASE_URL')!,Deno.env.get('SUPABASE_SERVICE_ROLE_KEY')!,{auth:{persistSession:false}});await clean.from('orders').delete().eq('id',createdOrderId);}catch(cleanError){console.error('Failed to release checkout stock',cleanError);}}return reply({error:'Unable to start checkout'},500);}
 });

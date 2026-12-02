@@ -3861,3 +3861,32 @@ body[data-collection="christmas"] main.inner-page:has(#catalog-grid) > header.pa
     margin:0!important;
   }
 }
+
+/* Seasonal hub: soft blush-and-cream palette instead of the green page/panel.
+   Keep the six individual season card palettes untouched. */
+.page-main:has(>.seasonal-page),
+.page-main:has(>.standalone-section.seasonal-page){
+  --theme-bg:#fff4f6!important;
+  --theme-strong:#f7d5df!important;
+  --theme-text:#783d56!important;
+  --theme-border:#e8aebb!important;
+  --m-bg:#fff4f6!important;
+  --m-panel:#f7d5df!important;
+  --m-edge:#e8aebb!important;
+  --m-ink:#783d56!important;
+  background:#fff4f6!important;
+}
+.page-main:has(>.standalone-section.seasonal-page)>.collection-page-header,
+.page-main>.standalone-section.seasonal-page{
+  background:#fff4f6!important;
+}
+.page-main .standalone-section.seasonal-page>.seasonal{
+  background:linear-gradient(155deg,#ffe5ec 0%,#f8d1de 100%)!important;
+  border:1px solid #e7a9bd!important;
+  color:#783d56!important;
+  box-shadow:0 8px 24px rgba(132,56,89,.09)!important;
+}
+.page-main .standalone-section.seasonal-page>.seasonal>h1,
+.page-main .standalone-section.seasonal-page>.seasonal>p{
+  color:#783d56!important;
+}

@@ -3276,3 +3276,90 @@ body[data-collection="christmas"] main.inner-page #empty-state h2{
     margin:18px 0 26px!important;
   }
 }
+
+
+/* Christmas collection v2 — deep berry-red page and evergreen accents.
+   Only the Christmas product listing receives this treatment. */
+body[data-collection="christmas"]{
+  background:#821d37!important;
+}
+body[data-collection="christmas"] main.inner-page{
+  background:
+    radial-gradient(ellipse at 0% 0%,rgba(212,82,112,.30),transparent 52%),
+    radial-gradient(ellipse at 100% 72%,rgba(40,92,67,.17),transparent 50%),
+    linear-gradient(155deg,#9c2946 0%,#821d37 55%,#6f1932 100%)!important;
+  color:#fff7f0!important;
+}
+body[data-collection="christmas"] main.inner-page .breadcrumb,
+body[data-collection="christmas"] main.inner-page .breadcrumb a,
+body[data-collection="christmas"] main.inner-page .breadcrumb span{
+  color:#fff5e9!important;
+}
+body[data-collection="christmas"] main.inner-page .breadcrumb a{
+  text-decoration-color:#f4cf88!important;
+  text-underline-offset:3px!important;
+}
+body[data-collection="christmas"] main.inner-page > .page-heading{
+  background:
+    radial-gradient(circle at 90% 15%,rgba(255,255,255,.13),transparent 40%),
+    linear-gradient(145deg,#b83b58,#8e1f3e)!important;
+  border-color:#276047!important;
+  box-shadow:0 6px 0 #27533f,0 15px 26px rgba(49,9,23,.22)!important;
+}
+body[data-collection="christmas"] main.inner-page > .page-heading::before{
+  border-color:#fff6e9!important;
+}
+body[data-collection="christmas"] main.inner-page .category-toolbar{
+  background:linear-gradient(145deg,#205941,#164633)!important;
+  border-color:#397b58!important;
+  box-shadow:0 5px 0 #123f2e,0 11px 22px rgba(35,8,20,.22)!important;
+}
+body[data-collection="christmas"] main.inner-page .category-toolbar::before{
+  border:2px dashed rgba(246,245,220,.91)!important;
+}
+body[data-collection="christmas"] main.inner-page .category-toolbar label{
+  color:#fff7eb!important;
+}
+body[data-collection="christmas"] main.inner-page .category-toolbar :is(select,input){
+  border:2px solid #9ec2a8!important;
+  background:#fffaf3!important;
+  color:#304f3c!important;
+}
+body[data-collection="christmas"] main.inner-page .category-toolbar :is(select,input):focus-visible{
+  outline:3px solid #f3d084!important;
+  outline-offset:2px!important;
+}
+body[data-collection="christmas"] main.inner-page .catalog-grid .catalog-card{
+  border-color:#397353!important;
+  background:linear-gradient(150deg,#fff9f3,#f2f8ed)!important;
+  box-shadow:0 5px 0 #22533c,0 12px 19px rgba(40,8,20,.20)!important;
+  color:#244735!important;
+}
+body[data-collection="christmas"] main.inner-page .catalog-grid .catalog-card :is(h2,p){
+  color:#244735!important;
+}
+body[data-collection="christmas"] main.inner-page .catalog-grid .catalog-card .btn{
+  background:#286b4d!important;
+  border-color:#e8f3e8!important;
+  color:#fff!important;
+}
+body[data-collection="christmas"] main.inner-page .catalog-grid .catalog-card .btn:hover{
+  background:#194a36!important;
+}
+body[data-collection="christmas"] main.inner-page #empty-state{
+  border-color:#3c7958!important;
+  background:linear-gradient(145deg,#fff8f0,#ecf4e8)!important;
+  box-shadow:0 6px 0 #22533c,0 13px 27px rgba(36,8,18,.25)!important;
+  color:#31503b!important;
+}
+body[data-collection="christmas"] main.inner-page #empty-state::before{
+  border-color:#5c9871!important;
+}
+body[data-collection="christmas"] main.inner-page #empty-state :is(h2,p){
+  color:#28513b!important;
+}
+body[data-collection="christmas"] main.inner-page #empty-state .page-links .btn{
+  background:#286b4d!important;
+  border-color:#e8f3e8!important;
+  color:#fff!important;
+}

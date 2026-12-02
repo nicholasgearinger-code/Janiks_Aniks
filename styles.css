@@ -4203,3 +4203,58 @@ body[data-collection="statement"] main.inner-page > header.page-heading{
    Shared category templates must not show this illustration on Christmas or other collections. */
 body:not([data-collection="statement"]) main.inner-page #statement-heading-sticker,
 main.inner-page #statement-heading-sticker[hidden]{display:none!important;}
+
+/* One cohesive Christmas hero replaces the old gingerbread banner and heading.
+   Artwork itself includes the title, description, wreath and stitched detailing. */
+body[data-collection="christmas"] main.inner-page .christmas-unified-hero{
+  display:block!important;
+  position:relative!important;
+  width:min(100%,850px)!important;
+  max-width:100%!important;
+  margin:4px auto clamp(22px,4vw,38px)!important;
+  padding:0!important;
+  border:0!important;
+  background:transparent!important;
+  box-shadow:none!important;
+  line-height:0!important;
+}
+body[data-collection="christmas"] main.inner-page .christmas-unified-hero img{
+  display:block!important;
+  width:100%!important;
+  height:auto!important;
+  aspect-ratio:868 / 950!important;
+  object-fit:contain!important;
+  margin:0 auto!important;
+  background:transparent!important;
+  border:0!important;
+  box-shadow:none!important;
+}
+body[data-collection="christmas"] main.inner-page #empty-state{
+  max-width:850px!important;
+  margin:14px auto 0!important;
+  padding:clamp(20px,3vw,28px)!important;
+  background:rgba(255,247,238,.86)!important;
+  border:1px solid #e7c7b5!important;
+  border-radius:20px!important;
+  box-shadow:0 5px 16px rgba(79,26,40,.07)!important;
+}
+body[data-collection="christmas"] main.inner-page #empty-state .empty-icon,
+body[data-collection="christmas"] main.inner-page #empty-state .wreath-icon{
+  display:none!important;
+}
+body[data-collection="christmas"] main.inner-page #empty-state::before,
+body[data-collection="christmas"] main.inner-page #empty-state::after{
+  content:none!important;
+  display:none!important;
+}
+body[data-collection="christmas"] main.inner-page #empty-state :is(h2,p){
+  color:#793d49!important;
+}
+@media(max-width:600px){
+  body[data-collection="christmas"] main.inner-page .christmas-unified-hero{
+    margin:0 auto 19px!important;
+  }
+  body[data-collection="christmas"] main.inner-page #empty-state{
+    padding:18px 14px!important;
+  }
+}

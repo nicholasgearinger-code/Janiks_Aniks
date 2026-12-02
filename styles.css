@@ -3497,3 +3497,29 @@ body[data-collection="christmas"] main.inner-page #empty-state .empty-icon.wreat
     margin-bottom:18px!important;
   }
 }
+
+
+/* Christmas collection: use the uploaded branded PNG wreath instead of CSS illustration. */
+body[data-collection="christmas"] main.inner-page #empty-state .empty-icon.wreath-icon{
+  display:block!important;
+  width:clamp(150px,22vw,190px)!important;
+  height:clamp(150px,22vw,190px)!important;
+  margin:0 auto 18px!important;
+  border:0!important;
+  border-radius:0!important;
+  background:transparent url("images/Glossy%20Christmas%20Wreath%20with%20Pink%20Bow.png") center/contain no-repeat!important;
+  box-shadow:none!important;
+  filter:drop-shadow(0 5px 8px rgba(42,12,24,.20))!important;
+}
+body[data-collection="christmas"] main.inner-page #empty-state .empty-icon.wreath-icon::before,
+body[data-collection="christmas"] main.inner-page #empty-state .empty-icon.wreath-icon::after{
+  content:none!important;
+  display:none!important;
+}
+@media(max-width:600px){
+  body[data-collection="christmas"] main.inner-page #empty-state .empty-icon.wreath-icon{
+    width:158px!important;
+    height:158px!important;
+    margin-bottom:14px!important;
+  }
+}

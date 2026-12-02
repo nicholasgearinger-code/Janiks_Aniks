@@ -3380,3 +3380,30 @@ body[data-collection="christmas"] main.inner-page > .page-heading h1{
 body[data-collection="christmas"] main.inner-page > .page-heading p{
   color:#fff4e6!important;
 }
+
+
+/* Christmas empty-collection panel: replace cream with festive red. */
+body[data-collection="christmas"] main.inner-page #empty-state{
+  background:radial-gradient(circle at 88% 17%,rgba(255,255,255,.12),transparent 42%),linear-gradient(145deg,#c32e47,#951b38)!important;
+  border:3px solid #286347!important;
+  box-shadow:0 6px 0 #245640,0 13px 27px rgba(36,8,18,.25)!important;
+  color:#fff8ed!important;
+}
+body[data-collection="christmas"] main.inner-page #empty-state::before{
+  border:2px dashed #fff4e6!important;
+}
+body[data-collection="christmas"] main.inner-page #empty-state :is(h2,p){
+  color:#fff7ef!important;
+}
+body[data-collection="christmas"] main.inner-page #empty-state h2{
+  color:#f8d67b!important;
+  text-shadow:0 2px 0 rgba(66,15,30,.28)!important;
+}
+body[data-collection="christmas"] main.inner-page #empty-state .empty-icon{
+  color:#f8d67b!important;
+}
+body[data-collection="christmas"] main.inner-page #empty-state .page-links .btn{
+  background:#205941!important;
+  color:#fff9ed!important;
+  border-color:#f3d084!important;
+}

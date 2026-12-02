@@ -4567,3 +4567,28 @@ body:has(>.gingham-strip + #site-sidebar + .figurine-collection-page) {
     padding:14px 10px!important;
   }
 }
+
+/* Seasonal hub: sage and mint framing. Each individual season card is untouched. */
+.page-main.seasonal-collection-page{
+  --seasonal-ink:#285c52!important;
+  --seasonal-edge:#82bbaa!important;
+  background:linear-gradient(180deg,#f1faf5 0%,#e4f4eb 100%)!important;
+}
+.page-main.seasonal-collection-page .seasonal-collection-hero{
+  background:linear-gradient(145deg,#d8f2e2 0%,#addfc9 100%)!important;
+  border-color:#82bbaa!important;
+  box-shadow:0 7px 0 #c5e8d6,0 15px 25px rgba(35,95,74,.11)!important;
+  color:#285c52!important;
+}
+.page-main.seasonal-collection-page .seasonal-collection-eyebrow{
+  color:#4a806f!important;
+}
+.page-main.seasonal-collection-page .seasonal-collection-hero-sticker{
+  filter:drop-shadow(0 8px 10px rgba(35,95,74,.12))!important;
+}
+.page-main.seasonal-collection-page .standalone-section.seasonal-page > .seasonal.cream{
+  background:#e5f6ec!important;
+  border-color:#9acdb5!important;
+  box-shadow:0 6px 0 #d0eadd!important;
+  color:#285c52!important;
+}

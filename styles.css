@@ -2503,3 +2503,190 @@ footer .footer-brand img{
   background-image:linear-gradient(145deg,#8450a0,#51236f)!important;
   color:#fff!important;
 }
+
+
+/* Rich seasonal cards: Valentines rose, Spring leafy green, Summer sunny gold.
+   Consistent visible cream stitching on all screen sizes. */
+
+.page-main .seasonal-page .seasonal-grid .season-card.valentines{
+  --ja-deco:#FFF3F9;
+  --ja-showcase-deep:#702043;
+  --ja-showcase-soft:#E5A5C0;
+  background:radial-gradient(circle at 85% 19%,rgba(255,255,255,.20),transparent 39%),linear-gradient(145deg,#D96B96,#A73465)!important;
+  border-color:#872A51!important;
+  color:#FFF4F9!important;
+}
+.page-main .seasonal-page .seasonal-grid .season-card.valentines:hover,
+.page-main .seasonal-page .seasonal-grid .season-card.valentines:focus-visible{border-color:#872A51!important;}
+.page-main .seasonal-page .seasonal-grid .season-card.valentines::before{
+  border-color:#FFF3F9!important;border-width:2px!important;opacity:1!important;
+  filter:drop-shadow(0 1px 1px rgba(47,33,30,.24));
+}
+.page-main .seasonal-page .seasonal-grid .season-card.valentines small{
+  color:#FFF4F9!important;opacity:1!important;
+}
+.page-main .seasonal-page .seasonal-grid .season-card.valentines .ja-season-edition,
+.page-main .seasonal-page .seasonal-grid .season-card.valentines .ja-season-ornaments{
+  color:#FFF4F9!important;
+}
+.page-main .seasonal-page .seasonal-grid .season-card.valentines strong{
+  color:#702043!important;background:#FFF4F9!important;
+}
+.page-main .home-shortcuts a#home-featured-season[data-featured-season="valentines"]{
+  --home-card-ink:#FFF4F9;--home-card-edge:#872A51;
+  background-color:#A73465!important;
+  background-image:radial-gradient(circle at 88% 20%,rgba(255,255,255,.18),transparent 38%),linear-gradient(145deg,#D96B96,#A73465)!important;
+  border-color:#872A51!important;
+}
+.page-main .home-shortcuts a#home-featured-season[data-featured-season="valentines"]::before{
+  border-color:#FFF3F9!important;border-width:2px!important;
+  filter:drop-shadow(0 1px 1px rgba(47,33,30,.25));
+}
+.page-main .home-shortcuts a#home-featured-season[data-featured-season="valentines"] strong,
+.page-main .home-shortcuts a#home-featured-season[data-featured-season="valentines"] small{
+  color:#FFF4F9!important;text-shadow:0 1px 1px rgba(47,33,30,.24)!important;opacity:1!important;
+}
+.page-main .home-shortcuts a#home-featured-season[data-featured-season="valentines"]>span:not(.ja-home-bow):not(.ja-home-sparkle){
+  color:#702043!important;background:#FFF4F9!important;
+}
+#site-sidebar .main-nav a[data-nav="fall"][data-featured-season="valentines"]{
+  --mobile-nav-edge:#872A51;--mobile-nav-fill:#A73465;--mobile-nav-ink:#FFF4F9;
+  background-color:#A73465!important;
+  background-image:linear-gradient(145deg,#D77CA0,#9F315E)!important;
+  border-color:#872A51!important;color:#FFF4F9!important;
+}
+#site-sidebar .main-nav a[data-nav="fall"][data-featured-season="valentines"]>span{
+  color:#FFF4F9!important;
+}
+@media(max-width:850px){
+  #site-sidebar .main-nav a[data-nav="fall"][data-featured-season="valentines"]::before{
+    border-color:#FFF3F9!important;border-width:2px!important;
+    filter:drop-shadow(0 1px 1px rgba(47,33,30,.25));
+  }
+}
+#site-sidebar .main-nav a[data-nav="fall"][data-featured-season="valentines"]:hover,
+#site-sidebar .main-nav a[data-nav="fall"][data-featured-season="valentines"]:focus-visible{
+  background-color:#A73465!important;color:#FFF4F9!important;
+}
+
+.page-main .seasonal-page .seasonal-grid .season-card.spring{
+  --ja-deco:#F1FFF1;
+  --ja-showcase-deep:#24573F;
+  --ja-showcase-soft:#A1D2AC;
+  background:radial-gradient(circle at 85% 19%,rgba(255,255,255,.20),transparent 39%),linear-gradient(145deg,#65A876,#347B59)!important;
+  border-color:#285D46!important;
+  color:#F4FFF6!important;
+}
+.page-main .seasonal-page .seasonal-grid .season-card.spring:hover,
+.page-main .seasonal-page .seasonal-grid .season-card.spring:focus-visible{border-color:#285D46!important;}
+.page-main .seasonal-page .seasonal-grid .season-card.spring::before{
+  border-color:#F1FFF1!important;border-width:2px!important;opacity:1!important;
+  filter:drop-shadow(0 1px 1px rgba(47,33,30,.24));
+}
+.page-main .seasonal-page .seasonal-grid .season-card.spring small{
+  color:#F4FFF6!important;opacity:1!important;
+}
+.page-main .seasonal-page .seasonal-grid .season-card.spring .ja-season-edition,
+.page-main .seasonal-page .seasonal-grid .season-card.spring .ja-season-ornaments{
+  color:#F4FFF6!important;
+}
+.page-main .seasonal-page .seasonal-grid .season-card.spring strong{
+  color:#24573F!important;background:#F4FFF6!important;
+}
+.page-main .home-shortcuts a#home-featured-season[data-featured-season="spring"]{
+  --home-card-ink:#F4FFF6;--home-card-edge:#285D46;
+  background-color:#347B59!important;
+  background-image:radial-gradient(circle at 88% 20%,rgba(255,255,255,.18),transparent 38%),linear-gradient(145deg,#65A876,#347B59)!important;
+  border-color:#285D46!important;
+}
+.page-main .home-shortcuts a#home-featured-season[data-featured-season="spring"]::before{
+  border-color:#F1FFF1!important;border-width:2px!important;
+  filter:drop-shadow(0 1px 1px rgba(47,33,30,.25));
+}
+.page-main .home-shortcuts a#home-featured-season[data-featured-season="spring"] strong,
+.page-main .home-shortcuts a#home-featured-season[data-featured-season="spring"] small{
+  color:#F4FFF6!important;text-shadow:0 1px 1px rgba(47,33,30,.24)!important;opacity:1!important;
+}
+.page-main .home-shortcuts a#home-featured-season[data-featured-season="spring"]>span:not(.ja-home-bow):not(.ja-home-sparkle){
+  color:#24573F!important;background:#F4FFF6!important;
+}
+#site-sidebar .main-nav a[data-nav="fall"][data-featured-season="spring"]{
+  --mobile-nav-edge:#285D46;--mobile-nav-fill:#347B59;--mobile-nav-ink:#F4FFF6;
+  background-color:#347B59!important;
+  background-image:linear-gradient(145deg,#74B787,#387D5A)!important;
+  border-color:#285D46!important;color:#F4FFF6!important;
+}
+#site-sidebar .main-nav a[data-nav="fall"][data-featured-season="spring"]>span{
+  color:#F4FFF6!important;
+}
+@media(max-width:850px){
+  #site-sidebar .main-nav a[data-nav="fall"][data-featured-season="spring"]::before{
+    border-color:#F1FFF1!important;border-width:2px!important;
+    filter:drop-shadow(0 1px 1px rgba(47,33,30,.25));
+  }
+}
+#site-sidebar .main-nav a[data-nav="fall"][data-featured-season="spring"]:hover,
+#site-sidebar .main-nav a[data-nav="fall"][data-featured-season="spring"]:focus-visible{
+  background-color:#347B59!important;color:#F4FFF6!important;
+}
+
+.page-main .seasonal-page .seasonal-grid .season-card.summer{
+  --ja-deco:#FFF9E8;
+  --ja-showcase-deep:#694211;
+  --ja-showcase-soft:#F3D58A;
+  background:radial-gradient(circle at 85% 19%,rgba(255,255,255,.20),transparent 39%),linear-gradient(145deg,#EAB64B,#C58A22)!important;
+  border-color:#8B5B18!important;
+  color:#FFF9EB!important;
+}
+.page-main .seasonal-page .seasonal-grid .season-card.summer:hover,
+.page-main .seasonal-page .seasonal-grid .season-card.summer:focus-visible{border-color:#8B5B18!important;}
+.page-main .seasonal-page .seasonal-grid .season-card.summer::before{
+  border-color:#FFF9E8!important;border-width:2px!important;opacity:1!important;
+  filter:drop-shadow(0 1px 1px rgba(47,33,30,.24));
+}
+.page-main .seasonal-page .seasonal-grid .season-card.summer small{
+  color:#FFF9EB!important;opacity:1!important;
+}
+.page-main .seasonal-page .seasonal-grid .season-card.summer .ja-season-edition,
+.page-main .seasonal-page .seasonal-grid .season-card.summer .ja-season-ornaments{
+  color:#FFF9EB!important;
+}
+.page-main .seasonal-page .seasonal-grid .season-card.summer strong{
+  color:#694211!important;background:#FFF9EB!important;
+}
+.page-main .home-shortcuts a#home-featured-season[data-featured-season="summer"]{
+  --home-card-ink:#FFF9EB;--home-card-edge:#8B5B18;
+  background-color:#C58A22!important;
+  background-image:radial-gradient(circle at 88% 20%,rgba(255,255,255,.18),transparent 38%),linear-gradient(145deg,#EAB64B,#C58A22)!important;
+  border-color:#8B5B18!important;
+}
+.page-main .home-shortcuts a#home-featured-season[data-featured-season="summer"]::before{
+  border-color:#FFF9E8!important;border-width:2px!important;
+  filter:drop-shadow(0 1px 1px rgba(47,33,30,.25));
+}
+.page-main .home-shortcuts a#home-featured-season[data-featured-season="summer"] strong,
+.page-main .home-shortcuts a#home-featured-season[data-featured-season="summer"] small{
+  color:#FFF9EB!important;text-shadow:0 1px 1px rgba(47,33,30,.24)!important;opacity:1!important;
+}
+.page-main .home-shortcuts a#home-featured-season[data-featured-season="summer"]>span:not(.ja-home-bow):not(.ja-home-sparkle){
+  color:#694211!important;background:#FFF9EB!important;
+}
+#site-sidebar .main-nav a[data-nav="fall"][data-featured-season="summer"]{
+  --mobile-nav-edge:#8B5B18;--mobile-nav-fill:#C58A22;--mobile-nav-ink:#FFF9EB;
+  background-color:#C58A22!important;
+  background-image:linear-gradient(145deg,#E9BA55,#AE7623)!important;
+  border-color:#8B5B18!important;color:#FFF9EB!important;
+}
+#site-sidebar .main-nav a[data-nav="fall"][data-featured-season="summer"]>span{
+  color:#FFF9EB!important;
+}
+@media(max-width:850px){
+  #site-sidebar .main-nav a[data-nav="fall"][data-featured-season="summer"]::before{
+    border-color:#FFF9E8!important;border-width:2px!important;
+    filter:drop-shadow(0 1px 1px rgba(47,33,30,.25));
+  }
+}
+#site-sidebar .main-nav a[data-nav="fall"][data-featured-season="summer"]:hover,
+#site-sidebar .main-nav a[data-nav="fall"][data-featured-season="summer"]:focus-visible{
+  background-color:#C58A22!important;color:#FFF9EB!important;
+}

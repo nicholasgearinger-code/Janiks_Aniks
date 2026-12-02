@@ -4592,3 +4592,10 @@ body:has(>.gingham-strip + #site-sidebar + .figurine-collection-page) {
   box-shadow:0 6px 0 #d0eadd!important;
   color:#285c52!important;
 }
+
+/* Seasonal collection card backdrop: clean white instead of mint.
+   Keeps the six individual seasonal cards and their themed colors intact. */
+.page-main.seasonal-collection-page .standalone-section.seasonal-page > .seasonal.cream{
+  background:#fff!important;
+  background-image:none!important;
+}

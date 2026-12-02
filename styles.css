@@ -3363,3 +3363,20 @@ body[data-collection="christmas"] main.inner-page #empty-state .page-links .btn{
   border-color:#e8f3e8!important;
   color:#fff!important;
 }
+
+
+/* Christmas collection heading — saturated festive red with golden lettering. */
+body[data-collection="christmas"] main.inner-page > .page-heading{
+  background:
+    radial-gradient(circle at 88% 17%,rgba(255,255,255,.10),transparent 42%),
+    linear-gradient(145deg,#c32e47 0%,#ac1837 55%,#90132c 100%)!important;
+  border-color:#286347!important;
+}
+body[data-collection="christmas"] main.inner-page > .page-heading h1{
+  color:#f8d67b!important;
+  -webkit-text-fill-color:#f8d67b!important;
+  text-shadow:0 2px 0 #71311e,0 4px 8px rgba(40,8,18,.28)!important;
+}
+body[data-collection="christmas"] main.inner-page > .page-heading p{
+  color:#fff4e6!important;
+}

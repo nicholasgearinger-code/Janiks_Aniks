@@ -4011,3 +4011,31 @@ body[data-collection="statement"] main.inner-page .empty-state h2,
 body[data-collection="statement"] main.inner-page .empty-state p{
   color:#233d80!important;
 }
+
+/* Custom transparent Statement Mugs sticker in its own collection header. */
+body[data-collection="statement"] main.inner-page > .page-heading{
+  position:relative!important;isolation:isolate!important;
+  min-height:205px!important;
+  padding-right:clamp(195px,24vw,260px)!important;
+}
+body[data-collection="statement"] main.inner-page > .page-heading #statement-heading-sticker{
+  display:block!important;position:absolute!important;
+  right:clamp(14px,4vw,40px)!important;top:50%!important;
+  transform:translateY(-50%)!important;
+  width:clamp(148px,18vw,205px)!important;height:auto!important;
+  object-fit:contain!important;
+  filter:drop-shadow(0 8px 10px rgba(35,61,128,.15))!important;
+  pointer-events:none!important;
+}
+body[data-collection="statement"] main.inner-page > .page-heading #statement-heading-sticker[hidden]{display:none!important}
+@media(max-width:630px){
+  body[data-collection="statement"] main.inner-page > .page-heading{
+    padding:27px 18px 156px!important;
+    text-align:center!important;
+  }
+  body[data-collection="statement"] main.inner-page > .page-heading #statement-heading-sticker{
+    width:140px!important;height:140px!important;
+    top:auto!important;bottom:9px!important;right:50%!important;
+    transform:translateX(50%)!important;
+  }
+}

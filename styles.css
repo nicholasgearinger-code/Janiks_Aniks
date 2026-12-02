@@ -4883,3 +4883,150 @@ body:has(>.gingham-strip + #site-sidebar + .figurine-collection-page) {
     grid-template-columns:1fr!important;gap:13px!important;
   }
 }
+
+/* About Us: consistent stitched Janiks Aniks layout, with fresh coral and cream.
+   Legacy visit.html URL is retained for inbound links and store pickup instructions. */
+.page-main.about-collection-page{
+  --about-ink:#79434d;--about-edge:#e5abb1;
+  min-height:65vh!important;
+  background:linear-gradient(180deg,#fff8f5 0%,#fff0ee 100%)!important;
+  padding:clamp(20px,3.8vw,44px) clamp(15px,3.8vw,42px) 66px!important;
+}
+.page-main.about-collection-page .about-collection-shell{
+  display:flex!important;flex-direction:column!important;
+  gap:clamp(22px,3vw,30px)!important;width:min(100%,1050px)!important;
+  margin:0 auto!important;
+}
+.page-main.about-collection-page .about-breadcrumb{
+  display:flex!important;align-items:center!important;gap:9px!important;
+  color:var(--about-ink)!important;font-weight:700!important;font-size:15px!important;
+}
+.page-main.about-collection-page .about-breadcrumb a{
+  color:var(--about-ink)!important;text-decoration:underline!important;text-underline-offset:3px!important;
+}
+.page-main.about-collection-page .about-collection-hero{
+  position:relative!important;isolation:isolate!important;
+  display:flex!important;flex-direction:column!important;align-items:center!important;
+  justify-content:center!important;gap:14px!important;text-align:center!important;
+  padding:clamp(26px,4vw,46px) clamp(22px,4vw,50px)!important;margin:0!important;
+  background:linear-gradient(145deg,#ffe6db 0%,#f5c6c3 100%)!important;
+  border:3px solid var(--about-edge)!important;border-radius:26px!important;
+  box-shadow:0 7px 0 #f1d4d3,0 15px 25px rgba(120,60,75,.11)!important;
+  overflow:hidden!important;color:var(--about-ink)!important;
+}
+.page-main.about-collection-page .about-collection-hero::before{
+  content:""!important;position:absolute!important;inset:9px!important;
+  border:2px dashed rgba(255,255,255,.94)!important;border-radius:18px!important;
+  pointer-events:none!important;z-index:0!important;
+}
+.page-main.about-collection-page .about-collection-hero > *{position:relative!important;z-index:1!important;}
+.page-main.about-collection-page .about-collection-eyebrow{
+  color:#9d6472!important;
+  font:700 11px/1.4 'Quicksand',sans-serif!important;letter-spacing:.18em!important;
+}
+.page-main.about-collection-page .about-collection-hero h1{
+  color:var(--about-ink)!important;
+  font:800 clamp(34px,5vw,50px)/1.15 'Quicksand',sans-serif!important;
+  margin:0!important;
+}
+.page-main.about-collection-page .about-collection-hero-sticker{
+  display:block!important;width:clamp(150px,24vw,220px)!important;
+  max-width:80%!important;height:auto!important;margin:0 auto!important;
+  object-fit:contain!important;
+  filter:drop-shadow(0 8px 10px rgba(120,60,75,.13))!important;
+}
+.page-main.about-collection-page .about-collection-hero p{
+  color:var(--about-ink)!important;max-width:49ch!important;
+  margin:0 auto!important;
+  font:600 clamp(15px,2vw,18px)/1.65 'Quicksand',sans-serif!important;
+}
+.page-main.about-collection-page .about-content{
+  display:flex!important;flex-direction:column!important;gap:22px!important;
+  padding:clamp(16px,2.6vw,28px)!important;margin:0!important;
+  background:#fff!important;border:2px solid #e9c5c6!important;
+  border-radius:24px!important;box-shadow:0 6px 0 #f4dede!important;
+  color:var(--about-ink)!important;
+}
+.page-main.about-collection-page .about-story{
+  display:grid!important;grid-template-columns:minmax(0,1fr) minmax(220px,.82fr)!important;
+  align-items:center!important;gap:clamp(20px,4vw,45px)!important;
+  padding:clamp(18px,3vw,32px)!important;
+  background:#fff6f3!important;border:2px solid #f0d4cc!important;
+  border-radius:22px!important;min-width:0!important;
+}
+.page-main.about-collection-page .about-section-kicker{
+  display:block!important;color:#a46e72!important;
+  font:800 11px/1.4 'Quicksand',sans-serif!important;letter-spacing:.16em!important;
+  margin:0 0 8px!important;
+}
+.page-main.about-collection-page .about-story h2,
+.page-main.about-collection-page .about-visit-panel h2,
+.page-main.about-collection-page .about-pickup-note h2{
+  color:var(--about-ink)!important;
+  font:800 clamp(24px,3.4vw,34px)/1.22 'Quicksand',sans-serif!important;
+  margin:0 0 14px!important;
+}
+.page-main.about-collection-page .about-story p,
+.page-main.about-collection-page .about-visit-panel p,
+.page-main.about-collection-page .about-pickup-note p{
+  color:#76515c!important;font:600 15px/1.75 'Quicksand',sans-serif!important;
+  margin:0 0 12px!important;
+}
+.page-main.about-collection-page .about-story-photo{
+  overflow:hidden!important;border:5px solid white!important;
+  border-radius:20px!important;box-shadow:0 7px 20px rgba(110,61,70,.13)!important;
+}
+.page-main.about-collection-page .about-story-photo img{
+  display:block!important;width:100%!important;height:auto!important;
+  max-height:460px!important;object-fit:cover!important;
+}
+.page-main.about-collection-page .about-visit-panel{
+  display:flex!important;flex-direction:column!important;align-items:center!important;
+  text-align:center!important;gap:8px!important;
+  padding:clamp(22px,3.5vw,36px)!important;
+  background:#f9e1e1!important;border:2px solid #edb9c2!important;
+  border-radius:21px!important;
+}
+.page-main.about-collection-page .about-visit-panel p{
+  max-width:58ch!important;margin:0 auto 14px!important;
+}
+.page-main.about-collection-page .about-visit-actions{
+  display:flex!important;flex-wrap:wrap!important;justify-content:center!important;gap:12px!important;
+}
+.page-main.about-collection-page .about-visit-actions a.btn{
+  display:inline-flex!important;align-items:center!important;justify-content:center!important;
+  min-height:46px!important;padding:10px 24px!important;margin:0!important;
+  border:2px solid #a94c67!important;border-radius:999px!important;
+  background:#a94c67!important;color:white!important;font-weight:700!important;
+}
+.page-main.about-collection-page .about-visit-actions a.about-secondary-button{
+  background:white!important;color:#85435d!important;
+}
+.page-main.about-collection-page .about-pickup-note{
+  padding:clamp(18px,3vw,28px)!important;border-radius:21px!important;
+  background:#fffaf8!important;border:1.5px solid #ead2d2!important;
+}
+.page-main.about-collection-page .about-pickup-note h2{
+  font-size:clamp(20px,2.6vw,27px)!important;
+}
+.page-main.about-collection-page .about-pickup-note > a,
+.page-main.about-collection-page .about-pickup-note p a{
+  color:#914660!important;text-decoration:underline!important;text-underline-offset:3px!important;
+  font-weight:800!important;
+}
+@media(max-width:700px){
+  .page-main.about-collection-page{padding:18px 14px 55px!important;}
+  .page-main.about-collection-page .about-collection-hero{
+    padding:27px 20px 32px!important;gap:12px!important;
+  }
+  .page-main.about-collection-page .about-collection-hero-sticker{
+    width:clamp(155px,48vw,205px)!important;
+  }
+  .page-main.about-collection-page .about-content{
+    padding:14px 11px!important;gap:16px!important;
+  }
+  .page-main.about-collection-page .about-story{
+    grid-template-columns:1fr!important;padding:18px 16px!important;
+  }
+  .page-main.about-collection-page .about-story-photo{max-width:430px!important;width:100%!important;margin:0 auto!important;}
+}

@@ -4473,3 +4473,97 @@ body:has(>.gingham-strip + #site-sidebar + .figurine-collection-page) {
     padding:26px 19px!important;
   }
 }
+
+/* Seasonal landing refresh: only the framing and collection introduction
+   change. Individual .season-card collections and their palette remain untouched. */
+.page-main.seasonal-collection-page{
+  --seasonal-ink:#803f5b;
+  --seasonal-edge:#df9cb5;
+  min-height:65vh!important;
+  background:linear-gradient(180deg,#fff5f8 0%,#fff0f5 100%)!important;
+  padding:clamp(20px,3.8vw,44px) clamp(15px,3.8vw,42px) 66px!important;
+}
+.page-main.seasonal-collection-page .seasonal-collection-shell{
+  width:min(100%,1050px)!important;
+  max-width:1050px!important;
+  margin:0 auto!important;
+  display:flex!important;flex-direction:column!important;
+  gap:clamp(22px,3vw,30px)!important;
+}
+.page-main.seasonal-collection-page .seasonal-breadcrumb{
+  display:flex!important;align-items:center!important;gap:9px!important;
+  color:var(--seasonal-ink)!important;font-weight:700!important;font-size:15px!important;
+}
+.page-main.seasonal-collection-page .seasonal-breadcrumb a{
+  color:var(--seasonal-ink)!important;text-decoration:underline!important;
+  text-underline-offset:3px!important;
+}
+.page-main.seasonal-collection-page .seasonal-collection-hero{
+  position:relative!important;isolation:isolate!important;
+  display:flex!important;flex-direction:column!important;align-items:center!important;
+  justify-content:center!important;gap:14px!important;text-align:center!important;
+  padding:clamp(26px,4vw,46px) clamp(22px,4vw,50px)!important;
+  margin:0!important;
+  background:linear-gradient(145deg,#ffe1ea 0%,#f3b9d0 100%)!important;
+  border:3px solid var(--seasonal-edge)!important;border-radius:26px!important;
+  box-shadow:0 7px 0 #f3cadb,0 15px 25px rgba(128,49,84,.11)!important;
+  overflow:hidden!important;color:var(--seasonal-ink)!important;
+}
+.page-main.seasonal-collection-page .seasonal-collection-hero::before{
+  content:""!important;position:absolute!important;inset:9px!important;
+  border:2px dashed rgba(255,255,255,.93)!important;border-radius:18px!important;
+  pointer-events:none!important;z-index:0!important;
+}
+.page-main.seasonal-collection-page .seasonal-collection-hero > *{
+  position:relative!important;z-index:1!important;
+}
+.page-main.seasonal-collection-page .seasonal-collection-eyebrow{
+  color:#995b74!important;font:700 11px/1.4 'Quicksand',sans-serif!important;
+  letter-spacing:.18em!important;
+}
+.page-main.seasonal-collection-page .seasonal-collection-hero h1{
+  font:800 clamp(32px,5vw,50px)/1.15 'Quicksand',sans-serif!important;
+  color:var(--seasonal-ink)!important;margin:0!important;
+}
+.page-main.seasonal-collection-page .seasonal-collection-hero-sticker{
+  display:block!important;width:clamp(150px,24vw,225px)!important;
+  height:auto!important;max-width:80%!important;margin:0 auto!important;
+  object-fit:contain!important;
+  filter:drop-shadow(0 8px 10px rgba(125,54,79,.12))!important;
+}
+.page-main.seasonal-collection-page .seasonal-collection-hero p{
+  max-width:49ch!important;margin:0 auto!important;
+  color:var(--seasonal-ink)!important;
+  font:600 clamp(15px,2vw,18px)/1.65 'Quicksand',sans-serif!important;
+}
+/* A light shared surface beneath the new hero; collection cards retain
+   their original styling, badges, and seasonal colors. */
+.page-main.seasonal-collection-page .standalone-section.seasonal-page{
+  width:100%!important;max-width:100%!important;
+  margin:0!important;padding:0!important;
+  background:transparent!important;
+}
+.page-main.seasonal-collection-page .standalone-section.seasonal-page > .seasonal.cream{
+  width:100%!important;max-width:100%!important;
+  margin:0!important;
+  padding:clamp(16px,2.6vw,28px)!important;
+  background:#fbe3ec!important;
+  border:2px solid #e9b1c6!important;
+  border-radius:24px!important;
+  box-shadow:0 6px 0 #f2d3df!important;
+  color:var(--seasonal-ink)!important;
+}
+@media(max-width:640px){
+  .page-main.seasonal-collection-page{
+    padding:18px 14px 55px!important;
+  }
+  .page-main.seasonal-collection-page .seasonal-collection-hero{
+    padding:27px 20px 32px!important;gap:12px!important;
+  }
+  .page-main.seasonal-collection-page .seasonal-collection-hero-sticker{
+    width:clamp(155px,48vw,205px)!important;
+  }
+  .page-main.seasonal-collection-page .standalone-section.seasonal-page > .seasonal.cream{
+    padding:14px 10px!important;
+  }
+}

@@ -2361,3 +2361,65 @@ footer .footer-brand img{
   background-image:linear-gradient(145deg,#b83d59,#881d3b)!important;
   color:#fff!important;
 }
+
+
+/* Fall collection — rich burnt orange, complementing the peach pumpkin sticker. */
+.page-main .seasonal-page .seasonal-grid .season-card.fall{
+  --ja-deco:#ffe7c6;
+  --ja-showcase-deep:#873d19;
+  --ja-showcase-soft:#d68a52;
+  background:radial-gradient(circle at 87% 17%,rgba(255,234,198,.24),transparent 38%),linear-gradient(145deg,#d8813e,#ad511f)!important;
+  border-color:#90431f!important;
+  color:#fff8ec!important;
+}
+.page-main .seasonal-page .seasonal-grid .season-card.fall:hover,
+.page-main .seasonal-page .seasonal-grid .season-card.fall:focus-visible{
+  border-color:#713315!important;
+}
+.page-main .seasonal-page .seasonal-grid .season-card.fall small{
+  color:#fff8ec!important;
+  opacity:1!important;
+}
+.page-main .seasonal-page .seasonal-grid .season-card.fall .ja-season-edition,
+.page-main .seasonal-page .seasonal-grid .season-card.fall .ja-season-ornaments{
+  color:#fff2d8!important;
+}
+.page-main .seasonal-page .seasonal-grid .season-card.fall strong{
+  color:#873d19!important;
+  background:#fff4e5!important;
+}
+.page-main .home-shortcuts a#home-featured-season[data-featured-season="fall"]{
+  --home-card-ink:#fff8ec;
+  --home-card-edge:#90431f;
+  background-color:#bd6128!important;
+  background-image:radial-gradient(circle at 89% 19%,rgba(255,239,211,.22),transparent 36%),linear-gradient(145deg,#df8b46,#ac4c1b)!important;
+  border-color:#90431f!important;
+}
+.page-main .home-shortcuts a#home-featured-season[data-featured-season="fall"] strong,
+.page-main .home-shortcuts a#home-featured-season[data-featured-season="fall"] small{
+  color:#fff8ec!important;
+  text-shadow:0 1px 1px rgba(92,38,13,.26)!important;
+  opacity:1!important;
+}
+.page-main .home-shortcuts a#home-featured-season[data-featured-season="fall"]>span:not(.ja-home-bow):not(.ja-home-sparkle){
+  color:#873d19!important;
+  background:#fff1dd!important;
+}
+#site-sidebar .main-nav a[data-nav="fall"][data-featured-season="fall"]{
+  --mobile-nav-edge:#90431f;
+  --mobile-nav-fill:#bf622d;
+  --mobile-nav-ink:#fff8ec;
+  background-color:#bf622d!important;
+  background-image:linear-gradient(145deg,#da8341,#a94b20)!important;
+  border-color:#90431f!important;
+  color:#fff8ec!important;
+}
+#site-sidebar .main-nav a[data-nav="fall"][data-featured-season="fall"]>span{
+  color:#fff8ec!important;
+}
+#site-sidebar .main-nav a[data-nav="fall"][data-featured-season="fall"]:hover,
+#site-sidebar .main-nav a[data-nav="fall"][data-featured-season="fall"]:focus-visible{
+  background-color:#9c461d!important;
+  background-image:linear-gradient(145deg,#c66e31,#873715)!important;
+  color:#fff!important;
+}

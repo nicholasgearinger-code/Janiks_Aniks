@@ -3499,23 +3499,48 @@ body[data-collection="christmas"] main.inner-page #empty-state .page-links .btn{
   color:#fff9e9!important;
 }
 
-/* Christmas collection: show the custom sticker above the collection title. */
-body[data-collection="christmas"] main.inner-page > header.page-heading .christmas-header-sticker{
+/* Christmas collection: the nav sticker sits in its own blush-pink intro,
+   like the Shop mugs page, above and OUTSIDE the red title panel. */
+body[data-collection="christmas"] main.inner-page .christmas-sticker-banner{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  text-align:center;
+  gap:14px;
+  padding:28px 20px 30px;
+  margin:10px auto 20px;
+  width:100%;
+  background:linear-gradient(180deg,#fff2f5 0%,#ffe7ef 100%);
+  border-radius:24px;
+}
+body[data-collection="christmas"] main.inner-page .christmas-sticker-kicker{
+  margin:0;
+  color:#af697d;
+  font-size:clamp(11px,1.8vw,15px);
+  font-weight:700;
+  letter-spacing:.22em;
+  line-height:1.6;
+}
+body[data-collection="christmas"] main.inner-page .christmas-sticker-banner .christmas-header-sticker{
   display:block;
-  width:clamp(126px,17vw,184px);
+  width:clamp(170px,25vw,242px);
   height:auto;
   aspect-ratio:1;
   object-fit:contain;
-  margin:0 auto 16px;
-  filter:drop-shadow(0 6px 10px rgba(40,8,18,.24));
+  filter:drop-shadow(0 5px 8px rgba(75,20,40,.12));
 }
 body[data-collection="christmas"] main.inner-page > header.page-heading::after{
   content:none!important;
   display:none!important;
 }
 @media(max-width:600px){
-  body[data-collection="christmas"] main.inner-page > header.page-heading .christmas-header-sticker{
-    width:140px;
-    margin-bottom:12px;
+  body[data-collection="christmas"] main.inner-page .christmas-sticker-banner{
+    padding:22px 12px 24px;
+    gap:12px;
+    margin:8px auto 16px;
+    border-radius:20px;
+  }
+  body[data-collection="christmas"] main.inner-page .christmas-sticker-banner .christmas-header-sticker{
+    width:min(66vw,224px);
   }
 }

@@ -3433,3 +3433,67 @@ body[data-collection="christmas"] main.inner-page:has(#catalog-grid) > header.pa
     border-radius:23px!important;
   }
 }
+
+
+/* Christmas collection: evergreen wreath replaces the snowflake (with a coquette pink bow).
+   Keeps other category empty-state icons untouched. */
+body[data-collection="christmas"] main.inner-page #empty-state .empty-icon.wreath-icon{
+  position:relative!important;
+  display:block!important;
+  width:82px!important;
+  height:82px!important;
+  margin:0 auto 21px!important;
+  border:0!important;
+  border-radius:50%!important;
+  background:
+    radial-gradient(circle at center,#9b2542 0 35%,transparent 36%),
+    radial-gradient(circle at center,transparent 0 43%,#245b3f 44% 57%,#4b9864 58% 65%,#205037 66% 73%,transparent 74%)!important;
+  box-shadow:0 4px 10px rgba(35,8,19,.20)!important;
+  overflow:visible!important;
+}
+body[data-collection="christmas"] main.inner-page #empty-state .empty-icon.wreath-icon::before{
+  content:""!important;
+  position:absolute!important;
+  inset:2px!important;
+  border-radius:50%!important;
+  background:
+    radial-gradient(circle at 16% 27%,#70af78 0 7%,transparent 8%),
+    radial-gradient(circle at 46% 7%,#70af78 0 7%,transparent 8%),
+    radial-gradient(circle at 83% 26%,#70af78 0 7%,transparent 8%),
+    radial-gradient(circle at 94% 60%,#70af78 0 7%,transparent 8%),
+    radial-gradient(circle at 69% 92%,#70af78 0 7%,transparent 8%),
+    radial-gradient(circle at 22% 84%,#70af78 0 7%,transparent 8%),
+    radial-gradient(circle at 7% 55%,#70af78 0 7%,transparent 8%),
+    radial-gradient(circle at 13% 39%,#d44b61 0 4%,transparent 5%),
+    radial-gradient(circle at 23% 34%,#e85b6a 0 4%,transparent 5%),
+    radial-gradient(circle at 73% 17%,#d44b61 0 4%,transparent 5%),
+    radial-gradient(circle at 82% 25%,#e85b6a 0 4%,transparent 5%),
+    radial-gradient(circle at 72% 83%,#d44b61 0 4%,transparent 5%),
+    radial-gradient(circle at 63% 88%,#e85b6a 0 4%,transparent 5%),
+    radial-gradient(circle at 24% 70%,#d44b61 0 4%,transparent 5%);
+  pointer-events:none!important;
+}
+body[data-collection="christmas"] main.inner-page #empty-state .empty-icon.wreath-icon::after{
+  content:""!important;
+  position:absolute!important;
+  left:50%!important;
+  bottom:-6px!important;
+  width:42px!important;
+  height:32px!important;
+  transform:translateX(-50%)!important;
+  background:
+    radial-gradient(ellipse at 27% 34%,#f598bc 0 32%,#bb416e 33% 38%,transparent 40%),
+    radial-gradient(ellipse at 73% 34%,#f598bc 0 32%,#bb416e 33% 38%,transparent 40%),
+    linear-gradient(65deg,transparent 22%,#e675a3 23% 43%,transparent 44%) left bottom/48% 56% no-repeat,
+    linear-gradient(-65deg,transparent 22%,#e675a3 23% 43%,transparent 44%) right bottom/48% 56% no-repeat,
+    radial-gradient(ellipse at 50% 36%,#f9b3cf 0 17%,#b84170 18% 23%,transparent 24%);
+  filter:drop-shadow(0 2px 2px rgba(69,15,40,.20));
+  pointer-events:none!important;
+}
+@media(max-width:600px){
+  body[data-collection="christmas"] main.inner-page #empty-state .empty-icon.wreath-icon{
+    width:72px!important;
+    height:72px!important;
+    margin-bottom:18px!important;
+  }
+}

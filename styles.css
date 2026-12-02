@@ -3603,3 +3603,23 @@ body[data-collection="christmas"] main.inner-page .christmas-sticker-banner::aft
     margin:-12px auto -15px;
   }
 }
+
+/* Christmas collection: eliminate inherited page-top padding and unused
+   breadcrumb space so the custom garland starts right below the header. */
+body[data-collection="christmas"] main.inner-page{
+  padding-top:0!important;
+}
+body[data-collection="christmas"] main.inner-page > .breadcrumb{
+  display:none!important;
+}
+body[data-collection="christmas"] main.inner-page .christmas-sticker-banner{
+  margin-top:0!important;
+}
+@media(max-width:600px){
+  body[data-collection="christmas"] main.inner-page{
+    padding-top:0!important;
+  }
+  body[data-collection="christmas"] main.inner-page .christmas-sticker-banner{
+    margin-top:0!important;
+  }
+}

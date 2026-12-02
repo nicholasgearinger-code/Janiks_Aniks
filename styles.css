@@ -4186,22 +4186,15 @@ body[data-collection="statement"] main.inner-page .empty-state{
   }
 }
 
-/* Statement Mugs: the stitched heading panel is periwinkle, NOT the page.
-   :has(#catalog-grid) is intentionally included to override the generic
-   catalog heading rule with its more specific ID selector. */
+/* Statement Mugs: use matching periwinkle instead of the cream
+   collection canvas while preserving contrasting header and language cards. */
 body[data-collection="statement"] main.inner-page,
 body[data-collection="statement"] main.inner-page.cream,
 body[data-collection="statement"]:has(#catalog-grid) main.inner-page{
-  background:#fff5ed!important;
-  background-image:none!important;
+  background-color:#dfe9ff!important;
+  background-image:linear-gradient(180deg,#e7efff 0%,#dbe7ff 62%,#e8efff 100%)!important;
 }
-body[data-collection="statement"] main.inner-page:has(#catalog-grid) > header.page-heading,
 body[data-collection="statement"] main.inner-page > header.page-heading{
-  background-color:#acc9ff!important;
-  background-image:linear-gradient(150deg,#c5d9ff 0%,#9ebcff 100%)!important;
-  border:3px solid #6487d3!important;
-  box-shadow:0 7px 0 #b7cafa,0 14px 24px rgba(38,61,123,.12)!important;
-}
-body[data-collection="statement"] main.inner-page:has(#catalog-grid) > header.page-heading::before{
-  border-color:rgba(255,255,255,.9)!important;
+  background:linear-gradient(150deg,#d0e0ff 0%,#9dbbf7 100%)!important;
+  border-color:#6487d3!important;
 }

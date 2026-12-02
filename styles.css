@@ -5163,3 +5163,121 @@ body.contact-theme .page-main.contact-collection-page #contact-status{
     padding:20px 16px!important;
   }
 }
+
+/* 2026: deliberately contrasting category identities.
+   These are page-scoped surface overrides: no changes to product cards,
+   payment instructions, store photography, navigation, or interactivity. */
+
+/* Shop Mugs — airy sky blue hero with a crisp white collection surface. */
+.page-main.mug-collection-page{
+  --mug-ink:#204d72!important;
+  --mug-edge:#68a8d6!important;
+  background:linear-gradient(180deg,#f2faff 0%,#e4f3ff 100%)!important;
+}
+.page-main.mug-collection-page .mug-collection-hero{
+  background:linear-gradient(145deg,#bfeaff 0%,#79c4ee 100%)!important;
+  border-color:#68a8d6!important;
+  box-shadow:0 7px 0 #c9e7f8,0 15px 25px rgba(32,77,114,.12)!important;
+}
+.page-main.mug-collection-page .mug-collection-eyebrow{color:#2e6286!important;}
+.page-main.mug-collection-page .mug-collection-hero-sticker{
+  filter:drop-shadow(0 8px 10px rgba(32,77,114,.14))!important;
+}
+.page-main.mug-collection-page > .mug-collection-shell > .standalone-section.shop-page{
+  background:#fff!important;border-color:#a7d4eb!important;
+  box-shadow:0 6px 0 #d7eefa!important;
+}
+.page-main.mug-collection-page .shop-page .mug-style-intro .mug-style-kicker{
+  color:#37739b!important;
+}
+.page-main.mug-collection-page .shop-page .mug-style-intro #mug-style-heading,
+.page-main.mug-collection-page .shop-page > .mug-style-section > h2{
+  color:#204d72!important;
+}
+.page-main.mug-collection-page .shop-page .mug-style-intro > p,
+.page-main.mug-collection-page .shop-page > .mug-style-section > p{
+  color:#456c85!important;
+}
+.page-main.mug-collection-page .shop-page .mug-style-intro .mug-style-rule{
+  color:#5299c1!important;
+}
+.page-main.mug-collection-page .shop-page .mug-style-intro .mug-style-rule::before,
+.page-main.mug-collection-page .shop-page .mug-style-intro .mug-style-rule::after{
+  background:#add6ec!important;
+}
+
+/* Payments — cheerful gold / amber, distinct from Figurines lavender. */
+.page-main.payment-collection-page{
+  --payment-ink:#68471c!important;--payment-edge:#d7a447!important;
+  background:linear-gradient(180deg,#fffbef 0%,#fff0cd 100%)!important;
+}
+.page-main.payment-collection-page .payment-collection-hero{
+  background:linear-gradient(145deg,#ffe4a0 0%,#f4bd55 100%)!important;
+  border-color:#d7a447!important;
+  box-shadow:0 7px 0 #ffe1a4,0 15px 25px rgba(118,76,24,.12)!important;
+}
+.page-main.payment-collection-page .payment-collection-eyebrow{color:#845920!important;}
+.page-main.payment-collection-page .payment-collection-hero-sticker{
+  filter:drop-shadow(0 8px 10px rgba(118,76,24,.14))!important;
+}
+.page-main.payment-collection-page > .payment-collection-shell > .payments-page{
+  background:#fff!important;border-color:#e6c78b!important;
+  box-shadow:0 6px 0 #f9e7be!important;
+}
+.page-main.payment-collection-page .payments-page > .pay.pink{
+  background:#fff6dc!important;border-color:#ebd19b!important;
+  color:#68471c!important;
+}
+.page-main.payment-collection-page .payments-page > .pay h2{color:#68471c!important;}
+.page-main.payment-collection-page .payments-page .pay-list li{
+  border-color:#e9d4a9!important;box-shadow:0 4px 0 #fae9cb!important;
+}
+.page-main.payment-collection-page .payments-page .pay-list h3{
+  color:#6c4b21!important;
+}
+.page-main.payment-collection-page .payments-page .pay-list p,
+.page-main.payment-collection-page .payments-page .pay .fine{
+  color:#695740!important;
+}
+.page-main.payment-collection-page .payments-page .pay .fine{
+  background:#fffdf7!important;border-color:#ead9b7!important;
+}
+.page-main.payment-collection-page .payments-page > .section-lead a{
+  color:#856018!important;
+}
+.page-main.payment-collection-page .payments-page > a.btn{
+  background:#80591f!important;border-color:#80591f!important;color:#fff!important;
+}
+
+/* About Us — warm terracotta and ivory, with the existing booth photograph. */
+.page-main.about-collection-page{
+  --about-ink:#6d382e!important;--about-edge:#cb806c!important;
+  background:linear-gradient(180deg,#fff7f1 0%,#fbe7de 100%)!important;
+}
+.page-main.about-collection-page .about-collection-hero{
+  background:linear-gradient(145deg,#f4b8a1 0%,#da8b74 100%)!important;
+  border-color:#cb806c!important;
+  box-shadow:0 7px 0 #f0c1b1,0 15px 25px rgba(119,52,41,.13)!important;
+}
+.page-main.about-collection-page .about-collection-eyebrow{
+  color:#773c30!important;
+}
+.page-main.about-collection-page .about-content{
+  background:#fff!important;border-color:#e9bbaa!important;
+  box-shadow:0 6px 0 #f3d6ca!important;
+}
+.page-main.about-collection-page .about-story{
+  background:#fff6ef!important;border-color:#efd2c4!important;
+}
+.page-main.about-collection-page .about-visit-panel{
+  background:#f9e0d5!important;border-color:#e7ad98!important;
+}
+.page-main.about-collection-page .about-visit-actions a.btn{
+  background:#9d4938!important;border-color:#9d4938!important;color:#fff!important;
+}
+.page-main.about-collection-page .about-visit-actions a.about-secondary-button{
+  background:#fff!important;color:#7c4136!important;
+}
+.page-main.about-collection-page .about-pickup-note{
+  background:#fffaf5!important;border-color:#efd4c5!important;
+}

@@ -3890,3 +3890,6 @@ body[data-collection="christmas"] main.inner-page:has(#catalog-grid) > header.pa
 .page-main .standalone-section.seasonal-page>.seasonal>p{
   color:#783d56!important;
 }
+
+/* Christmas Collection: show the complete catalog without filter/sort/search controls. */
+body[data-collection="christmas"] main.inner-page > .category-toolbar{display:none!important;}

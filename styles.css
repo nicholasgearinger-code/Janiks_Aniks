@@ -3661,3 +3661,177 @@ body[data-collection="christmas"] main.inner-page .christmas-sticker-banner .chr
     margin-bottom:12px!important;
   }
 }
+
+/* Christmas 2026: cohesive collection sections beneath the illustrated banner.
+   Scoped to Christmas only; shopping controls and catalog remain unchanged. */
+body[data-collection="christmas"] main.inner-page:has(#catalog-grid) > header.page-heading{
+  position:relative!important;
+  margin:4px 0 25px!important;
+  padding:34px clamp(24px,4vw,52px) 32px!important;
+  background:
+    radial-gradient(circle at 13% 12%,rgba(252,211,120,.15),transparent 27%),
+    radial-gradient(circle at 89% 80%,rgba(255,232,190,.1),transparent 36%),
+    linear-gradient(125deg,#b31635,#9f1230 60%,#7f1029)!important;
+  border:3px solid #285e43!important;
+  border-radius:28px!important;
+  box-shadow:0 7px 0 #194d36,0 15px 27px rgba(48,8,21,.22)!important;
+  text-align:center!important;
+}
+body[data-collection="christmas"] main.inner-page:has(#catalog-grid) > header.page-heading::before{
+  inset:10px!important;
+  border:2px dashed rgba(255,239,197,.91)!important;
+  border-radius:19px!important;
+}
+body[data-collection="christmas"] main.inner-page:has(#catalog-grid) > header.page-heading::after{
+  content:"✦  ❄  ✦"!important;
+  display:block!important;
+  position:relative!important;
+  inset:auto!important;
+  width:auto!important;
+  height:auto!important;
+  margin:15px auto 0!important;
+  background:none!important;
+  color:#f5cf73!important;
+  font:700 20px/1.1 Georgia,serif!important;
+  letter-spacing:.65em!important;
+  text-align:center!important;
+  pointer-events:none!important;
+}
+body[data-collection="christmas"] main.inner-page:has(#catalog-grid) > header.page-heading h1#category-title{
+  font-family:Georgia,serif!important;
+  font-size:clamp(35px,5vw,67px)!important;
+  line-height:1.12!important;
+  letter-spacing:-.025em!important;
+  text-wrap:balance;
+  color:#ffe18a!important;
+  -webkit-text-fill-color:#ffe18a!important;
+  text-shadow:0 3px 0 #6b1f24,0 7px 14px rgba(39,7,17,.2)!important;
+}
+body[data-collection="christmas"] main.inner-page:has(#catalog-grid) > header.page-heading p#category-description{
+  max-width:46ch!important;
+  margin:18px auto 0!important;
+  font-size:clamp(15px,1.9vw,19px)!important;
+  line-height:1.65!important;
+  color:#fff5e4!important;
+  text-wrap:pretty;
+}
+body[data-collection="christmas"] main.inner-page .category-toolbar{
+  gap:15px!important;
+  padding:26px clamp(20px,3vw,32px)!important;
+  margin:0 0 29px!important;
+  border:3px solid #d9ac63!important;
+  border-radius:25px!important;
+  background:
+    radial-gradient(circle at 90% 10%,rgba(255,255,255,.08),transparent 40%),
+    linear-gradient(145deg,#245d45,#194c38 70%,#113b2d)!important;
+  box-shadow:0 6px 0 #9e7134,0 15px 25px rgba(33,8,17,.18)!important;
+}
+body[data-collection="christmas"] main.inner-page .category-toolbar::before{
+  inset:8px!important;
+  border:2px dashed rgba(255,234,188,.85)!important;
+  border-radius:17px!important;
+}
+body[data-collection="christmas"] main.inner-page .category-toolbar label{
+  color:#ffe4a4!important;
+  font-weight:700!important;
+  letter-spacing:.025em;
+}
+body[data-collection="christmas"] main.inner-page .category-toolbar :is(select,input){
+  min-height:46px!important;
+  border:2px solid #e2c590!important;
+  border-radius:13px!important;
+  background:#fff9ee!important;
+  color:#244a37!important;
+  box-shadow:0 2px 0 rgba(7,38,24,.18)!important;
+}
+body[data-collection="christmas"] main.inner-page .category-toolbar :is(select,input):focus-visible{
+  outline:3px solid #ffe08d!important;
+  outline-offset:3px!important;
+}
+body[data-collection="christmas"] main.inner-page .catalog-grid .catalog-card{
+  border:2px solid #e2c58a!important;
+  border-radius:23px!important;
+  background:linear-gradient(160deg,#fffaf0,#f8ece5)!important;
+  box-shadow:0 5px 0 #b7884d,0 13px 24px rgba(43,10,21,.17)!important;
+}
+body[data-collection="christmas"] main.inner-page #empty-state{
+  padding:clamp(28px,5vw,58px) clamp(20px,5vw,62px)!important;
+  border:3px solid #34644c!important;
+  border-radius:27px!important;
+  background:
+    radial-gradient(circle at 8% 9%,rgba(255,252,214,.8),transparent 39%),
+    radial-gradient(circle at 91% 79%,rgba(255,239,178,.5),transparent 37%),
+    linear-gradient(140deg,#ffe49b 0%,#e9bf66 58%,#d9a648 100%)!important;
+  box-shadow:0 7px 0 #21523c,0 16px 28px rgba(41,11,18,.22)!important;
+  text-align:center!important;
+}
+body[data-collection="christmas"] main.inner-page #empty-state::before{
+  inset:10px!important;
+  border:2px dashed #fff8dd!important;
+  border-radius:18px!important;
+}
+body[data-collection="christmas"] main.inner-page #empty-state h2{
+  max-width:19ch;
+  margin:0 auto 17px!important;
+  color:#1d4d38!important;
+  -webkit-text-fill-color:#1d4d38!important;
+  font-family:Georgia,serif!important;
+  font-size:clamp(30px,4.2vw,53px)!important;
+  line-height:1.15!important;
+  text-shadow:0 1px 0 rgba(255,247,218,.65)!important;
+  text-wrap:balance;
+}
+body[data-collection="christmas"] main.inner-page #empty-state p{
+  max-width:54ch!important;
+  margin:0 auto 13px!important;
+  color:#35533b!important;
+  line-height:1.7!important;
+}
+body[data-collection="christmas"] main.inner-page #empty-state .page-links{
+  display:flex!important;
+  flex-wrap:wrap!important;
+  justify-content:center!important;
+  gap:12px!important;
+  margin-top:22px!important;
+}
+body[data-collection="christmas"] main.inner-page #empty-state .page-links .btn{
+  background:#205640!important;
+  border:2px solid #fff3ca!important;
+  border-radius:999px!important;
+  color:#fff9e9!important;
+  box-shadow:0 4px 0 #143b2d!important;
+  transition:transform .18s ease,box-shadow .18s ease!important;
+}
+body[data-collection="christmas"] main.inner-page #empty-state .page-links .btn:hover{
+  background:#16422f!important;
+  transform:translateY(-2px);
+  box-shadow:0 6px 0 #143b2d!important;
+}
+@media(max-width:600px){
+  body[data-collection="christmas"] main.inner-page:has(#catalog-grid) > header.page-heading{
+    padding:29px 18px 25px!important;
+    margin:0 0 20px!important;
+    border-radius:23px!important;
+  }
+  body[data-collection="christmas"] main.inner-page:has(#catalog-grid) > header.page-heading::before{
+    inset:7px!important;
+    border-radius:15px!important;
+  }
+  body[data-collection="christmas"] main.inner-page .category-toolbar{
+    padding:23px 17px!important;
+    border-radius:22px!important;
+  }
+  body[data-collection="christmas"] main.inner-page #empty-state{
+    padding:35px 20px!important;
+    border-radius:23px!important;
+  }
+  body[data-collection="christmas"] main.inner-page #empty-state .page-links .btn{
+    width:100%!important;
+    text-align:center!important;
+  }
+}
+@media(prefers-reduced-motion:reduce){
+  body[data-collection="christmas"] main.inner-page #empty-state .page-links .btn{
+    transition:none!important;
+  }
+}

@@ -4185,3 +4185,20 @@ body[data-collection="statement"] main.inner-page .empty-state{
     min-height:54px!important;font-size:15px!important;
   }
 }
+
+/* Statement Mugs: replace the old cream page canvas with coordinated periwinkle. */
+body[data-collection="statement"]{
+  background:#e5edff!important;
+}
+body[data-collection="statement"] main.inner-page,
+body[data-collection="statement"] main.inner-page.cream,
+body[data-collection="statement"]:has(#catalog-grid) main.inner-page{
+  background-color:#e5edff!important;
+  background-image:linear-gradient(180deg,#e4edff 0%,#d6e4ff 58%,#e8f0ff 100%)!important;
+}
+body[data-collection="statement"] main.inner-page .breadcrumb{
+  color:#294780!important;
+}
+body[data-collection="statement"] main.inner-page .breadcrumb a{
+  color:#294780!important;
+}

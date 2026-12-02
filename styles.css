@@ -5534,3 +5534,45 @@ body .cart-collection-page #cart-empty .btn{
     grid-column:2!important;justify-self:start!important;
   }
 }
+
+/* Plushies — mint and pistachio contrast refresh.
+   Retains the original bunny art, stitched framing, responsive layout and links. */
+body:has(>.gingham-strip + #site-sidebar + .plushie-collection-page){
+  background:#EEF9F1!important;
+}
+.page-main.plushie-collection-page{
+  --plush-ink:#2F5C45!important;
+  --plush-edge:#73B08C!important;
+  --plush-pink:#9ED8B8!important;
+  background:linear-gradient(180deg,#EEF9F1 0%,#E1F4E8 100%)!important;
+}
+.page-main.plushie-collection-page .plushie-hero{
+  background:linear-gradient(145deg,#CFEEDB 0%,#9ED8B8 100%)!important;
+  border-color:#73B08C!important;
+  box-shadow:0 7px 0 #D4ECDD,0 15px 25px rgba(47,92,69,.11)!important;
+  color:#2F5C45!important;
+}
+.page-main.plushie-collection-page .plushie-eyebrow{
+  color:#4F7C66!important;
+}
+.page-main.plushie-collection-page .plushie-hero-sticker{
+  filter:drop-shadow(0 8px 10px rgba(47,92,69,.12))!important;
+}
+.page-main.plushie-collection-page .plushie-collection-panel{
+  background:#FFFFFF!important;
+  border:2px solid #B8DEC7!important;
+  box-shadow:0 6px 0 #DCEFE3!important;
+  color:#2F5C45!important;
+}
+.page-main.plushie-collection-page .plushie-panel-intro h2,
+.page-main.plushie-collection-page .plushie-panel-intro p{
+  color:#2F5C45!important;
+}
+.page-main.plushie-collection-page a.plushie-visit-link{
+  background:#4D8A67!important;
+  border-color:#4D8A67!important;
+  color:#FFFFFF!important;
+}
+.page-main.plushie-collection-page a.plushie-visit-link:focus-visible{
+  outline-color:#2F5C45!important;
+}

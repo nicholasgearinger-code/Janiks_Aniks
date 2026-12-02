@@ -2885,10 +2885,10 @@ footer .footer-brand img{
   --mug-light:#bda1ed;--mug-deep:#8a65bf;--mug-border:#65438f;--mug-ink:#573378;
 }
 .page-main .shop-page .mug-style-grid .mug-style-card.character{
-  --mug-light:#84c9a3;--mug-deep:#448d72;--mug-border:#2e6d56;--mug-ink:#265c49;
+  --mug-light:#ffd477;--mug-deep:#d99c36;--mug-border:#966324;--mug-ink:#714917;
 }
 .page-main .shop-page .mug-style-grid .mug-style-card.dimensional{
-  --mug-light:#ffd477;--mug-deep:#d99c36;--mug-border:#966324;--mug-ink:#714917;
+  --mug-light:#84c9a3;--mug-deep:#448d72;--mug-border:#2e6d56;--mug-ink:#265c49;
 }
 @media(min-width:900px){
   .page-main .shop-page .mug-style-grid{grid-template-columns:repeat(3,minmax(0,1fr))!important;}

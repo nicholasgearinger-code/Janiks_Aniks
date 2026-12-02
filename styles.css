@@ -3623,3 +3623,41 @@ body[data-collection="christmas"] main.inner-page .christmas-sticker-banner{
     margin-top:0!important;
   }
 }
+
+/* Christmas listing: replace separate garland and gingerbread sticker
+   with the new complete artwork, preserving its full aspect ratio. */
+body[data-collection="christmas"] main.inner-page .christmas-sticker-banner{
+  display:block!important;
+  width:100%!important;
+  max-width:none!important;
+  height:auto!important;
+  margin:0 auto 18px!important;
+  padding:0!important;
+  background:transparent!important;
+  box-shadow:none!important;
+  overflow:visible!important;
+  border:0!important;
+  border-radius:0!important;
+}
+body[data-collection="christmas"] main.inner-page .christmas-sticker-banner::before,
+body[data-collection="christmas"] main.inner-page .christmas-sticker-banner::after{
+  content:none!important;
+  display:none!important;
+}
+body[data-collection="christmas"] main.inner-page .christmas-sticker-banner .christmas-full-banner{
+  display:block!important;
+  width:100%!important;
+  max-width:100%!important;
+  height:auto!important;
+  aspect-ratio:auto!important;
+  object-fit:contain!important;
+  margin:0 auto!important;
+  padding:0!important;
+  border:0!important;
+  background:transparent!important;
+}
+@media(max-width:600px){
+  body[data-collection="christmas"] main.inner-page .christmas-sticker-banner{
+    margin-bottom:12px!important;
+  }
+}

@@ -4744,3 +4744,142 @@ body:has(>.gingham-strip + #site-sidebar + .figurine-collection-page) {
 .page-main.mug-collection-page .shop-page .mug-style-intro .mug-style-rule{
   height:13px!important;
 }
+
+/* Payments & Pickup: unified stitched header and accessible information panels.
+   Existing GCash/store-pickup wording and outgoing links stay unchanged. */
+.page-main.payment-collection-page{
+  --payment-ink:#5a3b67;
+  --payment-edge:#baa0d7;
+  min-height:65vh!important;
+  padding:clamp(20px,3.8vw,44px) clamp(15px,3.8vw,42px) 66px!important;
+  background:linear-gradient(180deg,#f8f5ff 0%,#f3edff 100%)!important;
+}
+.page-main.payment-collection-page .payment-collection-shell{
+  display:flex!important;flex-direction:column!important;
+  gap:clamp(22px,3vw,30px)!important;
+  width:min(100%,1050px)!important;max-width:1050px!important;margin:0 auto!important;
+}
+.page-main.payment-collection-page .payment-breadcrumb{
+  display:flex!important;align-items:center!important;gap:9px!important;
+  color:var(--payment-ink)!important;font-weight:700!important;font-size:15px!important;
+}
+.page-main.payment-collection-page .payment-breadcrumb a{
+  color:var(--payment-ink)!important;text-decoration:underline!important;text-underline-offset:3px!important;
+}
+.page-main.payment-collection-page .payment-collection-hero{
+  position:relative!important;isolation:isolate!important;
+  display:flex!important;flex-direction:column!important;align-items:center!important;
+  justify-content:center!important;gap:14px!important;text-align:center!important;
+  padding:clamp(26px,4vw,46px) clamp(22px,4vw,50px)!important;
+  background:linear-gradient(145deg,#e8dbfa 0%,#d7c1ef 100%)!important;
+  border:3px solid var(--payment-edge)!important;border-radius:26px!important;
+  box-shadow:0 7px 0 #e1d7f1,0 15px 25px rgba(77,51,94,.11)!important;
+  overflow:hidden!important;color:var(--payment-ink)!important;
+  margin:0!important;
+}
+.page-main.payment-collection-page .payment-collection-hero::before{
+  content:""!important;position:absolute!important;inset:9px!important;
+  border:2px dashed rgba(255,255,255,.94)!important;border-radius:18px!important;
+  pointer-events:none!important;z-index:0!important;
+}
+.page-main.payment-collection-page .payment-collection-hero > *{
+  position:relative!important;z-index:1!important;
+}
+.page-main.payment-collection-page .payment-collection-eyebrow{
+  color:#795e8d!important;
+  font:700 11px/1.4 'Quicksand',sans-serif!important;letter-spacing:.18em!important;
+}
+.page-main.payment-collection-page .payment-collection-hero h1{
+  color:var(--payment-ink)!important;
+  font:800 clamp(32px,5vw,48px)/1.15 'Quicksand',sans-serif!important;
+  margin:0!important;
+}
+.page-main.payment-collection-page .payment-collection-hero-sticker{
+  display:block!important;width:clamp(150px,24vw,220px)!important;
+  max-width:80%!important;height:auto!important;margin:0 auto!important;
+  object-fit:contain!important;
+  filter:drop-shadow(0 8px 10px rgba(84,52,108,.13))!important;
+}
+.page-main.payment-collection-page .payment-collection-hero p{
+  color:var(--payment-ink)!important;max-width:49ch!important;
+  margin:0 auto!important;
+  font:600 clamp(15px,2vw,18px)/1.65 'Quicksand',sans-serif!important;
+}
+.page-main.payment-collection-page > .payment-collection-shell > .payments-page{
+  display:flex!important;flex-direction:column!important;align-items:center!important;
+  gap:22px!important;
+  margin:0!important;padding:clamp(16px,2.6vw,28px)!important;
+  width:100%!important;max-width:100%!important;
+  background:white!important;border:2px solid #d5c3e8!important;
+  border-radius:24px!important;box-shadow:0 6px 0 #e9e0f4!important;
+  color:var(--payment-ink)!important;
+}
+.page-main.payment-collection-page .payments-page > .pay.pink{
+  width:100%!important;max-width:100%!important;
+  margin:0!important;padding:clamp(20px,3vw,32px)!important;
+  background:#f5efff!important;
+  border:2px solid #d7c2ed!important;border-radius:21px!important;
+  box-shadow:none!important;color:var(--payment-ink)!important;
+}
+.page-main.payment-collection-page .payments-page > .pay h2{
+  color:var(--payment-ink)!important;
+  font:800 clamp(25px,3.5vw,35px)/1.2 'Quicksand',sans-serif!important;
+  text-align:center!important;margin:0 auto 17px!important;
+}
+.page-main.payment-collection-page .payments-page .pay-list{
+  max-width:850px!important;margin:0 auto 20px!important;
+  padding:0!important;list-style:none!important;
+  display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;
+  gap:16px!important;
+}
+.page-main.payment-collection-page .payments-page .pay-list li{
+  margin:0!important;padding:clamp(18px,2.4vw,24px)!important;
+  background:white!important;border:1.5px solid #d8c5ea!important;
+  border-radius:18px!important;box-shadow:0 4px 0 #e8dcf3!important;
+  min-width:0!important;
+}
+.page-main.payment-collection-page .payments-page .pay-list h3{
+  color:#65467a!important;font:800 clamp(17px,2.2vw,20px)/1.35 'Quicksand',sans-serif!important;
+  margin:0 0 10px!important;
+}
+.page-main.payment-collection-page .payments-page .pay-list p,
+.page-main.payment-collection-page .payments-page .pay .fine{
+  color:#5a4968!important;font:600 15px/1.7 'Quicksand',sans-serif!important;
+}
+.page-main.payment-collection-page .payments-page .pay .fine{
+  max-width:850px!important;margin:0 auto!important;
+  padding:16px 18px!important;background:#fffafd!important;
+  border:1px solid #e8d6eb!important;border-radius:14px!important;
+}
+.page-main.payment-collection-page .payments-page > .section-lead{
+  color:var(--payment-ink)!important;font:600 15px/1.7 'Quicksand',sans-serif!important;
+  max-width:760px!important;margin:0!important;text-align:center!important;
+}
+.page-main.payment-collection-page .payments-page > .section-lead a{
+  color:#704e9e!important;text-decoration:underline!important;text-underline-offset:3px!important;
+}
+.page-main.payment-collection-page .payments-page > a.btn{
+  display:inline-flex!important;align-items:center!important;justify-content:center!important;
+  min-height:48px!important;padding:11px 25px!important;
+  background:#7751a2!important;color:white!important;
+  border:2px solid #7751a2!important;border-radius:999px!important;
+  font-weight:700!important;margin:0!important;
+}
+@media(max-width:700px){
+  .page-main.payment-collection-page{padding:18px 14px 55px!important;}
+  .page-main.payment-collection-page .payment-collection-hero{
+    padding:27px 20px 32px!important;gap:12px!important;
+  }
+  .page-main.payment-collection-page .payment-collection-hero-sticker{
+    width:clamp(155px,48vw,205px)!important;
+  }
+  .page-main.payment-collection-page > .payment-collection-shell > .payments-page{
+    padding:14px 11px!important;gap:18px!important;
+  }
+  .page-main.payment-collection-page .payments-page > .pay.pink{
+    padding:22px 15px!important;
+  }
+  .page-main.payment-collection-page .payments-page .pay-list{
+    grid-template-columns:1fr!important;gap:13px!important;
+  }
+}

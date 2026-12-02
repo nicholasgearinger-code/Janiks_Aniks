@@ -231,3 +231,16 @@ body.customer-body .account-collection-page #account-recovery #customer-recovery
     flex-wrap:wrap!important;
   }
 }
+
+/* Pickup-only accounts: show the two meaningful summary metrics without address data. */
+body.customer-body .account-collection-page .account-summary{
+  grid-template-columns:repeat(2,minmax(0,1fr))!important;
+}
+@media(max-width:680px){
+  body.customer-body .account-collection-page .account-summary{
+    grid-template-columns:1fr!important;
+  }
+  body.customer-body .account-collection-page .account-summary > div:first-child{
+    grid-column:auto!important;
+  }
+}

@@ -49,3 +49,185 @@
 .customer-body .ja-pickup-agreement:focus-within{
  outline:2px solid #a34d73;outline-offset:3px;
 }
+
+/* My Account — stitched cornflower-indigo presentation.
+   Only account.html opts in; checkout and other customer pages remain untouched.
+   Auth, profile, favorites, addresses and order-history IDs/JS stay as-is. */
+body.customer-body:has(.account-collection-page){
+  --account-ink:#273e73;
+  --account-edge:#7797d2;
+  background:linear-gradient(180deg,#f2f6ff 0%,#e9efff 100%)!important;
+  color:var(--account-ink)!important;
+}
+body.customer-body main.customer-main.account-collection-page{
+  width:min(100%,1130px)!important;max-width:1130px!important;
+  margin:0 auto!important;padding:clamp(20px,3.8vw,44px) clamp(15px,3.8vw,42px) 70px!important;
+  display:flex!important;flex-direction:column!important;
+  gap:clamp(20px,2.8vw,28px)!important;
+}
+body.customer-body .account-collection-page .account-breadcrumb{
+  display:flex!important;align-items:center!important;gap:9px!important;
+  color:#273e73!important;font:700 15px/1.4 'Quicksand',sans-serif!important;
+}
+body.customer-body .account-collection-page .account-breadcrumb a{
+  color:#273e73!important;text-decoration:underline!important;text-underline-offset:3px!important;
+}
+body.customer-body .account-collection-page .account-collection-hero{
+  position:relative!important;isolation:isolate!important;
+  display:flex!important;flex-direction:column!important;
+  align-items:center!important;justify-content:center!important;
+  gap:12px!important;text-align:center!important;
+  margin:0!important;padding:clamp(25px,3.9vw,45px) clamp(22px,4vw,50px)!important;
+  background:linear-gradient(145deg,#bcd1fa 0%,#819fe4 100%)!important;
+  border:3px solid #7797d2!important;border-radius:26px!important;
+  box-shadow:0 7px 0 #d4e0fa,0 15px 25px rgba(37,59,114,.12)!important;
+  overflow:hidden!important;color:#273e73!important;
+}
+body.customer-body .account-collection-page .account-collection-hero::before{
+  content:""!important;position:absolute!important;inset:9px!important;
+  border:2px dashed rgba(255,255,255,.96)!important;border-radius:18px!important;
+  pointer-events:none!important;z-index:0!important;
+}
+body.customer-body .account-collection-page .account-collection-hero > *{
+  position:relative!important;z-index:1!important;
+}
+body.customer-body .account-collection-page .account-hero-eyebrow{
+  color:#3a5088!important;
+  font:800 11px/1.4 'Quicksand',sans-serif!important;letter-spacing:.18em!important;
+}
+body.customer-body .account-collection-page .account-collection-hero h1{
+  margin:0!important;color:#273e73!important;
+  font:800 clamp(34px,5vw,50px)/1.15 'Quicksand',sans-serif!important;
+}
+body.customer-body .account-collection-page .account-hero-sticker{
+  display:block!important;width:clamp(150px,24vw,210px)!important;
+  max-width:80%!important;height:auto!important;margin:0 auto!important;object-fit:contain!important;
+  filter:drop-shadow(0 8px 10px rgba(36,62,110,.17))!important;
+}
+body.customer-body .account-collection-page .account-collection-hero p{
+  max-width:50ch!important;margin:0 auto!important;color:#273e73!important;
+  font:600 clamp(15px,2vw,18px)/1.6 'Quicksand',sans-serif!important;
+}
+body.customer-body .account-collection-page .account-content{
+  width:100%!important;min-width:0!important;margin:0!important;
+  padding:clamp(16px,2.7vw,28px)!important;
+  background:#fff!important;border:2px solid #bdd0ed!important;
+  border-radius:24px!important;box-shadow:0 6px 0 #dce6f8!important;
+}
+body.customer-body .account-collection-page .customer-card{
+  background:#f9fbff!important;border:1.5px solid #c4d3ed!important;
+  border-radius:21px!important;
+  box-shadow:0 4px 0 #e7edfa!important;
+  color:#283d69!important;
+}
+body.customer-body .account-collection-page .customer-card h2{
+  color:#283f76!important;font:800 clamp(21px,3vw,27px)/1.24 'Quicksand',sans-serif!important;
+}
+body.customer-body .account-collection-page .customer-card p,
+body.customer-body .account-collection-page .customer-card label{
+  color:#40547b!important;
+}
+body.customer-body .account-collection-page .customer-card :is(input,select,textarea){
+  max-width:100%!important;min-width:0!important;
+  border:1.5px solid #b5c8e6!important;border-radius:12px!important;
+  background:#fff!important;color:#263d6c!important;
+}
+body.customer-body .account-collection-page .customer-card :is(input,select,textarea):focus-visible{
+  outline:3px solid #7f9dd7!important;outline-offset:2px!important;
+}
+body.customer-body .account-collection-page .customer-card button:not(.customer-link),
+body.customer-body .account-collection-page .customer-actions button,
+body.customer-body .account-collection-page .favorite-row button{
+  background:#425f9f!important;border:1.5px solid #425f9f!important;
+  border-radius:999px!important;color:#fff!important;
+}
+body.customer-body .account-collection-page .customer-tabs button:not(.active){
+  background:#e4edff!important;border-color:#b9caec!important;color:#324b82!important;
+}
+body.customer-body .account-collection-page :is(.customer-link,.customer-shop-link,.customer-footer a){
+  color:#385f9b!important;
+}
+body.customer-body .account-collection-page .customer-actions{
+  background:#eff4ff!important;border:1.5px solid #c5d5f0!important;
+  border-radius:17px!important;padding:14px 17px!important;
+}
+body.customer-body .account-collection-page #customer-welcome{
+  color:#304575!important;font-weight:700!important;margin:0!important;overflow-wrap:anywhere!important;
+}
+body.customer-body .account-collection-page .account-section-nav a{
+  background:#edf3ff!important;border-color:#aebfe4!important;
+  color:#314e88!important;border-radius:999px!important;
+}
+body.customer-body .account-collection-page .account-section-nav a:hover,
+body.customer-body .account-collection-page .account-section-nav a:focus-visible{
+  outline-color:#425f9f!important;background:#e2ebff!important;
+}
+body.customer-body .account-collection-page .account-summary > div{
+  background:linear-gradient(145deg,#eff5ff,#dfeaff)!important;
+  border:1.5px solid #b8cbed!important;border-radius:19px!important;
+  box-shadow:0 4px 0 #e5edfb!important;
+}
+body.customer-body .account-collection-page .account-summary span{
+  color:#48618b!important;
+}
+body.customer-body .account-collection-page .account-summary strong{
+  color:#263f75!important;
+}
+body.customer-body .account-collection-page .account-anchor:target{
+  border-color:#718fca!important;box-shadow:0 0 0 3px #dce7fc!important;
+}
+body.customer-body .account-collection-page .customer-note,
+body.customer-body .account-collection-page .customer-order-note{
+  color:#576789!important;
+}
+body.customer-body .account-collection-page .customer-orders-refresh{
+  background:#e9f0ff!important;color:#344f8c!important;
+  border-color:#aebfe5!important;
+}
+body.customer-body .account-collection-page .customer-order-card{
+  background:#fff!important;border-color:#c9d5ed!important;
+  box-shadow:0 4px 0 #e7edfa!important;
+}
+body.customer-body .account-collection-page .customer-order-header strong{
+  color:#2a477e!important;
+}
+body.customer-body .account-collection-page .customer-order-pill:not(.pickup-pill){
+  background:#e9f0ff!important;border-color:#b9cae9!important;color:#35578f!important;
+}
+body.customer-body .account-collection-page .favorite-row{
+  border-color:#cfdbef!important;
+}
+body.customer-body .account-collection-page .favorite-row a{
+  color:#2d4b82!important;
+}
+body.customer-body .account-collection-page #account-auth{
+  max-width:620px!important;margin:0 auto 16px!important;
+}
+body.customer-body .account-collection-page #account-loading,
+body.customer-body .account-collection-page #account-recovery{
+  max-width:620px!important;margin:0 auto 16px!important;
+}
+body.customer-body .account-collection-page #account-auth #customer-auth-form,
+body.customer-body .account-collection-page #account-recovery #customer-recovery-form{
+  max-width:100%!important;
+}
+@media(max-width:680px){
+  body.customer-body main.customer-main.account-collection-page{
+    padding:18px 14px 55px!important;gap:19px!important;
+  }
+  body.customer-body .account-collection-page .account-collection-hero{
+    padding:27px 20px 32px!important;gap:11px!important;
+  }
+  body.customer-body .account-collection-page .account-hero-sticker{
+    width:clamp(150px,48vw,200px)!important;
+  }
+  body.customer-body .account-collection-page .account-content{
+    padding:14px 11px!important;
+  }
+  body.customer-body .account-collection-page .customer-card{
+    padding:19px 16px!important;
+  }
+  body.customer-body .account-collection-page .customer-actions{
+    flex-wrap:wrap!important;
+  }
+}

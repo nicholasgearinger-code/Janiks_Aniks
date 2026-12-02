@@ -3407,3 +3407,29 @@ body[data-collection="christmas"] main.inner-page #empty-state .page-links .btn{
   color:#fff9ed!important;
   border-color:#f3d084!important;
 }
+
+
+/* Christmas category header: override the generic #catalog-grid peach heading rule.
+   The ID inside :has() gives this selector precedence on desktop and iPhone. */
+body[data-collection="christmas"] main.inner-page:has(#catalog-grid) > header.page-heading{
+  background:#ac1837!important;
+  background-image:linear-gradient(145deg,#c32e47 0%,#ac1837 55%,#90132c 100%)!important;
+  background-color:#ac1837!important;
+  border:3px solid #286347!important;
+  color:#fff4e6!important;
+  padding:78px clamp(18px,4vw,45px) 30px!important;
+}
+body[data-collection="christmas"] main.inner-page:has(#catalog-grid) > header.page-heading h1#category-title{
+  color:#f8d67b!important;
+  -webkit-text-fill-color:#f8d67b!important;
+  text-shadow:0 2px 0 #71311e,0 4px 8px rgba(40,8,18,.28)!important;
+}
+body[data-collection="christmas"] main.inner-page:has(#catalog-grid) > header.page-heading p#category-description{
+  color:#fff4e6!important;
+}
+@media(max-width:600px){
+  body[data-collection="christmas"] main.inner-page:has(#catalog-grid) > header.page-heading{
+    padding:65px 19px 27px!important;
+    border-radius:23px!important;
+  }
+}

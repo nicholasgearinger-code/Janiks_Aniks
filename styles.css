@@ -4198,3 +4198,8 @@ body[data-collection="statement"] main.inner-page > header.page-heading{
   background:linear-gradient(150deg,#d0e0ff 0%,#9dbbf7 100%)!important;
   border-color:#6487d3!important;
 }
+
+/* Only the Statement Mugs category can show its feature sticker in the page heading.
+   Shared category templates must not show this illustration on Christmas or other collections. */
+body:not([data-collection="statement"]) main.inner-page #statement-heading-sticker,
+main.inner-page #statement-heading-sticker[hidden]{display:none!important;}

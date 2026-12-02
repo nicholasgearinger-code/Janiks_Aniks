@@ -3954,3 +3954,60 @@ body[data-collection="christmas"] main.inner-page > .category-toolbar{display:no
     width:60px!important;height:55px!important;font-size:13px!important;
   }
 }
+
+/* Statement Mugs: exclusive vivid periwinkle/denim-blue palette.
+   Keep its own colors independent of the other mug and seasonal themes. */
+.page-main .home-shortcuts a[href="category.html?category=statement"]{
+  --home-card-base:#acc9ff!important;
+  --home-card-hover:#91b6f6!important;
+  --home-card-edge:#668bdf!important;
+  --home-card-ink:#233d80!important;
+  --shortcut-hover:#91b6f6!important;
+  --shortcut-edge:#668bdf!important;
+  --shortcut-ink:#233d80!important;
+}
+@media(min-width:851px){
+  #site-sidebar .main-nav a[data-nav="statement"]{
+    --nav-fill:#acc9ff!important;
+    --nav-edge:#668bdf!important;
+    --nav-ink:#233d80!important;
+  }
+}
+@media(max-width:850px){
+  #site-sidebar .main-nav a[data-nav="statement"]{
+    --mobile-nav-fill:#acc9ff!important;
+    --mobile-nav-edge:#668bdf!important;
+    --mobile-nav-ink:#233d80!important;
+  }
+}
+body[data-collection="statement"] main.inner-page{
+  background:linear-gradient(180deg,#f0f5ff 0%,#e4edff 100%)!important;
+}
+body[data-collection="statement"] main.inner-page > .page-heading{
+  background:linear-gradient(145deg,#bed4ff,#87aaed)!important;
+  border:2px solid #668bdf!important;
+  color:#233d80!important;
+  border-radius:24px!important;
+  box-shadow:0 7px 0 #c1d4fa,0 14px 25px rgba(58,83,151,.12)!important;
+}
+body[data-collection="statement"] main.inner-page > .page-heading h1,
+body[data-collection="statement"] main.inner-page > .page-heading p,
+body[data-collection="statement"] main.inner-page .breadcrumb,
+body[data-collection="statement"] main.inner-page .breadcrumb a{
+  color:#233d80!important;
+}
+body[data-collection="statement"] main.inner-page .category-toolbar{
+  background:#dae7ff!important;
+  border-color:#92aff0!important;
+  color:#233d80!important;
+}
+body[data-collection="statement"] main.inner-page .empty-state{
+  background:#dce8ff!important;
+  border:2px solid #91b0ec!important;
+  color:#233d80!important;
+  border-radius:24px!important;
+}
+body[data-collection="statement"] main.inner-page .empty-state h2,
+body[data-collection="statement"] main.inner-page .empty-state p{
+  color:#233d80!important;
+}

@@ -5,11 +5,9 @@
   'use strict';
 
   const banner = document.querySelector('.home-shortcut-banner.ja-stitched-banner');
-  if (!banner) return;
-
-  const link = banner.querySelector('a.btn-primary');
-  const description = banner.querySelector('.ja-banner-inner > p:not(.ja-banner-kicker)');
-  if (!link || !description) return;
+  const link = banner?.querySelector('a.btn-primary');
+  const description = banner?.querySelector('.ja-banner-inner > p:not(.ja-banner-kicker)');
+  const featuredCard = document.getElementById('home-featured-season');
 
   const promotions = {
     valentines: {
@@ -44,6 +42,15 @@
     }
   };
 
+  const cardDetails = {
+    valentines: { title: "Valentine's Collection", description: 'Sweetheart gifts and lovely little surprises', image: 'images/Kawaii%20Valentine%20Heart%20Sticker.png' },
+    spring: { title: 'Spring Collection', description: 'Fresh colors and cheerful favorites', image: 'images/Janiks_Aniks_Spring_Bunny_Sticker.png' },
+    summer: { title: 'Summer Collection', description: 'Sunny treats and playful treasures', image: 'images/Janiks_Aniks_Summer_Sun_Sticker.png' },
+    fall: { title: 'Fall Collection', description: 'Cozy autumn favorites', image: 'images/Kawaii%20Pumpkin%20with%20Pink%20Bow%20and%20Scarf.png' },
+    halloween: { title: 'Halloween Collection', description: 'Spooky-cute surprises and little treats', image: 'images/IMG_5050.png' },
+    christmas: { title: 'Christmas Collection', description: 'Festive gifts and holiday favorites', image: 'images/IMG_6043.png' }
+  };
+
   function monthInManila() {
     try {
       return Number(new Intl.DateTimeFormat('en-US', {
@@ -67,10 +74,23 @@
   function update() {
     const season = selectedSeason(monthInManila());
     const promotion = promotions[season];
-    link.href = promotion.href;
-    link.textContent = promotion.label;
-    description.textContent = promotion.description;
-    banner.dataset.featuredSeason = season;
+    if (link && description && banner) {
+      link.href = promotion.href;
+      link.textContent = promotion.label;
+      description.textContent = promotion.description;
+      banner.dataset.featuredSeason = season;
+    }
+    if (featuredCard) {
+      const card = cardDetails[season];
+      const image = featuredCard.querySelector('img.card-icon');
+      const heading = featuredCard.querySelector('strong');
+      const detail = featuredCard.querySelector('small');
+      featuredCard.href = promotion.href;
+      featuredCard.dataset.featuredSeason = season;
+      if (image && image.getAttribute('src') !== card.image) image.src = card.image;
+      if (heading) heading.textContent = card.title;
+      if (detail) detail.textContent = card.description;
+    }
   }
 
   update();

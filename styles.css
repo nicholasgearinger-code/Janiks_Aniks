@@ -4599,3 +4599,93 @@ body:has(>.gingham-strip + #site-sidebar + .figurine-collection-page) {
   background:#fff!important;
   background-image:none!important;
 }
+
+/* Shop Mugs landing: same stitched collection framing as Seasonal,
+   with its own warm peach palette. Original mug style and featured cards remain unchanged. */
+.page-main.mug-collection-page{
+  --mug-ink:#784633;
+  --mug-edge:#e2a989;
+  min-height:65vh!important;
+  background:linear-gradient(180deg,#fff7ee 0%,#fff0e6 100%)!important;
+  padding:clamp(20px,3.8vw,44px) clamp(15px,3.8vw,42px) 66px!important;
+}
+.page-main.mug-collection-page .mug-collection-shell{
+  width:min(100%,1050px)!important;max-width:1050px!important;
+  margin:0 auto!important;display:flex!important;flex-direction:column!important;
+  gap:clamp(22px,3vw,30px)!important;
+}
+.page-main.mug-collection-page .mug-breadcrumb{
+  display:flex!important;align-items:center!important;gap:9px!important;
+  color:var(--mug-ink)!important;font-weight:700!important;font-size:15px!important;
+}
+.page-main.mug-collection-page .mug-breadcrumb a{
+  color:var(--mug-ink)!important;text-decoration:underline!important;text-underline-offset:3px!important;
+}
+.page-main.mug-collection-page .mug-collection-hero{
+  position:relative!important;isolation:isolate!important;
+  display:flex!important;flex-direction:column!important;align-items:center!important;
+  justify-content:center!important;gap:14px!important;text-align:center!important;
+  padding:clamp(26px,4vw,46px) clamp(22px,4vw,50px)!important;
+  margin:0!important;
+  background:linear-gradient(145deg,#ffe3cf 0%,#f6bd9e 100%)!important;
+  border:3px solid var(--mug-edge)!important;border-radius:26px!important;
+  box-shadow:0 7px 0 #f4d6bf,0 15px 25px rgba(120,70,51,.11)!important;
+  overflow:hidden!important;color:var(--mug-ink)!important;
+}
+.page-main.mug-collection-page .mug-collection-hero::before{
+  content:""!important;position:absolute!important;inset:9px!important;
+  border:2px dashed rgba(255,255,255,.94)!important;border-radius:18px!important;
+  pointer-events:none!important;z-index:0!important;
+}
+.page-main.mug-collection-page .mug-collection-hero > *{
+  position:relative!important;z-index:1!important;
+}
+.page-main.mug-collection-page .mug-collection-eyebrow{
+  color:#925b43!important;font:700 11px/1.4 'Quicksand',sans-serif!important;
+  letter-spacing:.18em!important;
+}
+.page-main.mug-collection-page .mug-collection-hero h1{
+  font:800 clamp(34px,5vw,50px)/1.1 'Quicksand',sans-serif!important;
+  color:var(--mug-ink)!important;margin:0!important;
+}
+.page-main.mug-collection-page .mug-collection-hero-sticker{
+  display:block!important;width:clamp(150px,24vw,225px)!important;
+  height:auto!important;max-width:80%!important;margin:0 auto!important;
+  object-fit:contain!important;
+  filter:drop-shadow(0 8px 10px rgba(120,70,51,.12))!important;
+}
+.page-main.mug-collection-page .mug-collection-hero p{
+  max-width:49ch!important;margin:0 auto!important;
+  color:var(--mug-ink)!important;
+  font:600 clamp(15px,2vw,18px)/1.65 'Quicksand',sans-serif!important;
+}
+/* White surrounding surface only; retain each mug card's own color, stitching and link. */
+.page-main.mug-collection-page > .mug-collection-shell > .standalone-section.shop-page{
+  width:100%!important;max-width:100%!important;
+  margin:0!important;padding:clamp(16px,2.6vw,28px)!important;
+  background:#fff!important;
+  border:2px solid #e8bea6!important;border-radius:24px!important;
+  box-shadow:0 6px 0 #f4ded0!important;
+  color:var(--mug-ink)!important;
+}
+.page-main.mug-collection-page .shop-page > .mug-style-section{
+  margin:0 auto clamp(24px,4vw,38px)!important;
+}
+.page-main.mug-collection-page .shop-page > .mug-style-section > h2{
+  color:var(--mug-ink)!important;
+}
+.page-main.mug-collection-page .shop-page > .mug-style-section > p{
+  color:#875b48!important;
+}
+@media(max-width:640px){
+  .page-main.mug-collection-page{padding:18px 14px 55px!important;}
+  .page-main.mug-collection-page .mug-collection-hero{
+    padding:27px 20px 32px!important;gap:12px!important;
+  }
+  .page-main.mug-collection-page .mug-collection-hero-sticker{
+    width:clamp(155px,48vw,205px)!important;
+  }
+  .page-main.mug-collection-page > .mug-collection-shell > .standalone-section.shop-page{
+    padding:14px 10px!important;
+  }
+}

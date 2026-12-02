@@ -4689,3 +4689,49 @@ body:has(>.gingham-strip + #site-sidebar + .figurine-collection-page) {
     padding:14px 10px!important;
   }
 }
+
+/* Shop by Style: editorial introduction above unchanged mug collection cards. */
+.page-main.mug-collection-page .shop-page > .mug-style-section > .mug-style-intro{
+  display:flex!important;flex-direction:column!important;align-items:center!important;
+  gap:9px!important;
+  max-width:720px!important;
+  margin:0 auto clamp(21px,3vw,32px)!important;
+  padding:clamp(13px,2vw,23px) 12px 0!important;
+  text-align:center!important;
+}
+.page-main.mug-collection-page .mug-style-intro .mug-style-kicker{
+  color:#ac755c!important;
+  font:800 11px/1.3 'Quicksand',sans-serif!important;
+  letter-spacing:.2em!important;
+}
+.page-main.mug-collection-page .shop-page .mug-style-intro #mug-style-heading{
+  color:#74402f!important;
+  font:800 clamp(26px,4.3vw,38px)/1.18 'Quicksand',sans-serif!important;
+  letter-spacing:-.025em!important;
+  margin:0!important;
+}
+.page-main.mug-collection-page .shop-page .mug-style-intro > p{
+  max-width:49ch!important;margin:0!important;
+  color:#815644!important;
+  font:600 clamp(14px,2vw,17px)/1.65 'Quicksand',sans-serif!important;
+}
+.page-main.mug-collection-page .mug-style-intro .mug-style-rule{
+  width:min(100%,210px)!important;
+  height:18px!important;
+  display:flex!important;align-items:center!important;justify-content:center!important;
+  gap:11px!important;
+  margin:5px auto 0!important;
+  color:#b87d65!important;
+  font:700 18px/1 'Quicksand',sans-serif!important;
+}
+.page-main.mug-collection-page .mug-style-intro .mug-style-rule::before,
+.page-main.mug-collection-page .mug-style-intro .mug-style-rule::after{
+  content:""!important;display:block!important;height:1px!important;
+  background:#e9bea5!important;flex:1!important;
+}
+@media(max-width:640px){
+  .page-main.mug-collection-page .shop-page > .mug-style-section > .mug-style-intro{
+    padding:12px 5px 0!important;
+    margin-bottom:20px!important;
+  }
+}

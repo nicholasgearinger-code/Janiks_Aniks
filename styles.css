@@ -9309,3 +9309,114 @@ body[data-collection="halloween"] main.halloween-collection-page .halloween-hero
 @media(prefers-reduced-motion:reduce) and (min-width:851px){
   #site-sidebar .main-nav a[data-nav]{transition:none!important;}
 }
+
+/* Desktop identity row matches mobile: cherry Home tile + original wordmark.
+   Uses existing mobile artwork and preserves the two-row navigation below. */
+@media(min-width:851px){
+  body:not(.admin-body) #site-sidebar.top{
+    position:relative!important;
+    gap:10px!important;
+    padding-top:12px!important;
+  }
+  body #site-sidebar>a.brand,
+  body #site-sidebar>a.brand:hover,
+  body #site-sidebar>a.brand:focus-visible{
+    box-sizing:border-box!important;
+    position:absolute!important;
+    top:12px!important;
+    left:clamp(12px,2vw,30px)!important;
+    right:auto!important;
+    align-self:auto!important;
+    display:flex!important;
+    align-items:center!important;
+    justify-content:center!important;
+    flex:0 0 auto!important;
+    width:68px!important;
+    height:68px!important;
+    min-height:68px!important;
+    margin:0!important;
+    padding:5px!important;
+    border:2px solid #d9a0b6!important;
+    border-radius:20px!important;
+    background:#fce8ef!important;
+    background-image:none!important;
+    box-shadow:0 5px 0 #e1b8c7,0 8px 14px rgba(110,46,76,.13)!important;
+    overflow:hidden!important;
+    filter:none!important;
+    transition:transform .2s ease,box-shadow .2s ease!important;
+    z-index:3!important;
+  }
+  body #site-sidebar>a.brand::before,
+  body #site-sidebar>a.brand::after{
+    content:none!important;
+    display:none!important;
+    background:none!important;
+  }
+  body #site-sidebar>a.brand>img{
+    display:block!important;
+    position:static!important;
+    width:100%!important;
+    height:100%!important;
+    max-width:100%!important;
+    max-height:100%!important;
+    object-fit:contain!important;
+    filter:none!important;
+    opacity:1!important;
+  }
+  body #site-sidebar>a.brand:hover,
+  body #site-sidebar>a.brand:focus-visible{
+    transform:translateY(-2px)!important;
+    background:#fce8ef!important;
+    border-color:#ca89a4!important;
+    box-shadow:0 7px 0 #e1b8c7,0 11px 18px rgba(110,46,76,.17)!important;
+  }
+  #site-sidebar>.header-wordmark{
+    box-sizing:border-box!important;
+    display:flex!important;
+    position:relative!important;
+    top:auto!important;
+    left:auto!important;
+    right:auto!important;
+    transform:none!important;
+    align-self:center!important;
+    align-items:center!important;
+    justify-content:center!important;
+    flex:0 0 auto!important;
+    width:clamp(265px,37vw,430px)!important;
+    height:80px!important;
+    min-height:80px!important;
+    max-width:calc(100% - 190px)!important;
+    margin:0 auto!important;
+    padding:0!important;
+    background:none!important;
+    border:0!important;
+    box-shadow:none!important;
+    opacity:1!important;
+    z-index:1!important;
+  }
+  #site-sidebar>.header-wordmark img{
+    display:block!important;
+    width:100%!important;
+    height:100%!important;
+    max-height:80px!important;
+    max-width:100%!important;
+    object-fit:contain!important;
+    opacity:1!important;
+  }
+}
+@media(min-width:851px) and (max-width:1050px){
+  body #site-sidebar>a.brand,
+  body #site-sidebar>a.brand:hover,
+  body #site-sidebar>a.brand:focus-visible{
+    width:60px!important;height:60px!important;min-height:60px!important;
+  }
+  #site-sidebar>.header-wordmark{
+    width:clamp(250px,37vw,350px)!important;
+    height:68px!important;min-height:68px!important;
+    max-width:calc(100% - 155px)!important;
+  }
+  #site-sidebar>.header-wordmark img{max-height:68px!important;}
+}
+@media(prefers-reduced-motion:reduce) and (min-width:851px){
+  body #site-sidebar>a.brand{transition:none!important;}
+}

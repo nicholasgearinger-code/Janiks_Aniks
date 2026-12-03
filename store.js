@@ -55,7 +55,7 @@
     cart.href='cart.html';
     cart.className='desktop-quick-cart';
     cart.setAttribute('aria-label','Cart');
-    cart.innerHTML='<span aria-hidden="true" class="quick-icon">🛍</span><span class="quick-cart-count" data-cart-count>0</span>';
+    cart.innerHTML='<span aria-hidden="true" class="quick-icon quick-cart-icon"><svg viewBox="0 0 32 32" width="28" height="28" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M6 11h20l-1.6 16H7.6L6 11Z" fill="#f7e5f1" stroke="#2e5073" stroke-width="2" stroke-linejoin="round"/><path d="M11 13V9a5 5 0 0 1 10 0v4" stroke="#2e5073" stroke-width="2" stroke-linecap="round"/><path d="M10 18h12" stroke="#89acd0" stroke-width="1.5" stroke-linecap="round"/></svg></span><span class="quick-cart-count" data-cart-count>0</span>';
     var account=document.createElement('a');
     account.href='account.html';
     account.className='desktop-quick-account';

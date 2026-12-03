@@ -8602,3 +8602,177 @@ body.contact-theme .page-main.contact-collection-page #contact-submit:not(:disab
   background:#773a4b!important;
   border-color:#773a4b!important;
 }
+
+
+/* Shop by Style: Cute, Coquette, Whimsy, Character and 3D mug catalogs now
+   follow the same stitched hero + white catalog panel design as Seasonal. */
+body[data-collection="cute"]{--mug-style-primary:#f49abb;--mug-style-edge:#d5719a;--mug-style-ink:#75304e;--mug-style-wash:#fce7ef;--mug-style-soft:#f7d6e4;}
+body[data-collection="coquette"]{--mug-style-primary:#d9a5ce;--mug-style-edge:#ad77aa;--mug-style-ink:#623859;--mug-style-wash:#f4e5f2;--mug-style-soft:#efd5ea;}
+body[data-collection="whimsy"]{--mug-style-primary:#b9a0e4;--mug-style-edge:#9175c5;--mug-style-ink:#49336d;--mug-style-wash:#eee7fa;--mug-style-soft:#e0d4f3;}
+body[data-collection="character"]{--mug-style-primary:#f4ce82;--mug-style-edge:#d2a55c;--mug-style-ink:#684922;--mug-style-wash:#fdf1d8;--mug-style-soft:#f7e4bb;}
+body[data-collection="3d"]{--mug-style-primary:#a8d7bf;--mug-style-edge:#75ae92;--mug-style-ink:#2d604f;--mug-style-wash:#e5f4eb;--mug-style-soft:#d4ebde;}
+body:has(> main.mug-style-collection-page){background:#fffafc!important;}
+body[data-collection] main.inner-page.mug-style-collection-page{
+  width:100%!important;max-width:none!important;min-height:65vh!important;
+  margin:0!important;padding:clamp(20px,3.8vw,44px) clamp(15px,3.8vw,42px) 66px!important;
+  background:linear-gradient(180deg,#fffdfc 0%,var(--mug-style-wash) 58%,#fffaf9 100%)!important;
+  color:var(--mug-style-ink)!important;
+}
+body[data-collection] main.mug-style-collection-page .mug-style-collection-shell{
+  display:flex!important;flex-direction:column!important;gap:clamp(22px,3vw,30px)!important;
+  width:min(100%,1050px)!important;max-width:1050px!important;margin:0 auto!important;
+}
+body[data-collection] main.mug-style-collection-page .breadcrumb{
+  display:flex!important;align-items:center!important;gap:9px!important;
+  width:auto!important;margin:0!important;padding:0!important;
+  font:700 15px/1.4 "Quicksand",sans-serif!important;color:var(--mug-style-ink)!important;
+}
+body[data-collection] main.mug-style-collection-page .breadcrumb a{
+  color:inherit!important;text-decoration:underline!important;text-underline-offset:3px!important;
+}
+body[data-collection] main.mug-style-collection-page .mug-style-collection-hero{
+  display:flex!important;position:relative!important;isolation:isolate!important;
+  flex-direction:column!important;align-items:center!important;justify-content:center!important;
+  gap:14px!important;text-align:center!important;width:100%!important;height:auto!important;
+  min-height:0!important;margin:0!important;
+  padding:clamp(26px,4vw,46px) clamp(22px,4vw,50px)!important;
+  overflow:hidden!important;
+  background:linear-gradient(140deg,
+    color-mix(in srgb,var(--mug-style-primary) 80%,white) 0%,
+    var(--mug-style-primary) 54%,
+    color-mix(in srgb,var(--mug-style-primary) 94%,black) 100%)!important;
+  border:3px solid var(--mug-style-edge)!important;border-radius:26px!important;
+  box-shadow:0 7px 0 var(--mug-style-soft),0 15px 25px rgba(91,54,76,.12)!important;
+  color:var(--mug-style-ink)!important;
+}
+body[data-collection] main.mug-style-collection-page .mug-style-collection-hero::before{
+  content:""!important;display:block!important;position:absolute!important;
+  inset:9px!important;border:2px dashed rgba(255,255,255,.94)!important;
+  border-radius:18px!important;z-index:0!important;pointer-events:none!important;
+  background:none!important;
+}
+body[data-collection] main.mug-style-collection-page .mug-style-collection-hero::after{content:none!important;display:none!important;}
+body[data-collection] main.mug-style-collection-page .mug-style-collection-hero > *{position:relative!important;z-index:1!important;}
+body[data-collection] main.mug-style-collection-page .mug-style-collection-eyebrow{
+  color:var(--mug-style-ink)!important;
+  font:700 11px/1.4 "Quicksand",sans-serif!important;letter-spacing:.16em!important;
+}
+body[data-collection] main.mug-style-collection-page .mug-style-collection-hero #category-title{
+  margin:0!important;color:var(--mug-style-ink)!important;
+  -webkit-text-fill-color:var(--mug-style-ink)!important;
+  text-shadow:none!important;
+  font:700 clamp(34px,5vw,50px)/1.13 "Quicksand",sans-serif!important;
+  letter-spacing:-.035em!important;text-wrap:balance;
+}
+body[data-collection] main.mug-style-collection-page .mug-style-hero-sticker{
+  display:block!important;width:clamp(150px,24vw,225px)!important;max-width:80%!important;
+  height:auto!important;margin:0 auto!important;padding:0!important;
+  object-fit:contain!important;background:none!important;border:0!important;
+  filter:drop-shadow(0 8px 10px rgba(73,48,67,.15))!important;
+}
+body[data-collection] main.mug-style-collection-page .mug-style-collection-hero #category-description{
+  max-width:49ch!important;margin:0 auto!important;
+  font:600 clamp(15px,2vw,18px)/1.65 "Quicksand",sans-serif!important;
+  color:var(--mug-style-ink)!important;text-shadow:none!important;
+}
+body[data-collection] main.mug-style-collection-page .mug-style-collection-panel{
+  display:flex!important;flex-direction:column!important;gap:18px!important;
+  width:100%!important;margin:0!important;padding:clamp(24px,4vw,42px)!important;
+  background:#fffefe!important;border:2px solid var(--mug-style-soft)!important;
+  border-radius:24px!important;box-shadow:0 6px 0 var(--mug-style-soft)!important;
+  color:var(--mug-style-ink)!important;
+}
+body[data-collection] main.mug-style-collection-page .mug-style-panel-intro{
+  text-align:center!important;max-width:60ch!important;margin:0 auto!important;
+}
+body[data-collection] main.mug-style-collection-page .mug-style-panel-intro h2{
+  margin:0 0 10px!important;
+  font:700 clamp(24px,3.3vw,32px)/1.2 "Quicksand",sans-serif!important;
+  color:var(--mug-style-ink)!important;
+}
+body[data-collection] main.mug-style-collection-page .mug-style-panel-intro p{
+  margin:0 auto!important;
+  font:500 clamp(14px,1.8vw,17px)/1.6 "Quicksand",sans-serif!important;
+  color:var(--mug-style-ink)!important;
+}
+body[data-collection] main.mug-style-collection-page .mug-style-collection-panel .catalog-grid{
+  width:100%!important;margin:0!important;
+}
+body[data-collection] main.mug-style-collection-page .mug-style-collection-panel .catalog-card{
+  border:2px solid var(--mug-style-soft)!important;
+  background:color-mix(in srgb,var(--mug-style-wash) 35%,white)!important;
+  border-radius:20px!important;
+  box-shadow:0 5px 0 var(--mug-style-soft),0 12px 20px rgba(91,54,76,.08)!important;
+}
+body[data-collection] main.mug-style-collection-page .mug-style-collection-panel #empty-state{
+  width:100%!important;max-width:750px!important;
+  margin:0 auto!important;padding:clamp(20px,3vw,32px)!important;
+  background:color-mix(in srgb,var(--mug-style-wash) 40%,white)!important;
+  border:1px solid var(--mug-style-soft)!important;
+  border-radius:20px!important;box-shadow:none!important;text-align:center!important;
+}
+body[data-collection] main.mug-style-collection-page .mug-style-collection-panel #empty-state[hidden]{display:none!important;}
+body[data-collection] main.mug-style-collection-page .mug-style-collection-panel #empty-state::before,
+body[data-collection] main.mug-style-collection-page .mug-style-collection-panel #empty-state::after{
+  content:none!important;display:none!important;
+}
+body[data-collection] main.mug-style-collection-page .mug-style-collection-panel #empty-state :is(h2,p){
+  color:var(--mug-style-ink)!important;-webkit-text-fill-color:var(--mug-style-ink)!important;
+  font-family:"Quicksand",sans-serif!important;text-shadow:none!important;
+}
+body[data-collection] main.mug-style-collection-page .mug-style-collection-panel #empty-state h2{
+  font-size:clamp(21px,2.7vw,29px)!important;margin:0 auto 12px!important;
+}
+body[data-collection] main.mug-style-collection-page .mug-style-collection-panel #empty-state p{
+  font-size:clamp(14px,1.8vw,16px)!important;line-height:1.6!important;margin:0 auto 12px!important;
+}
+body[data-collection] main.mug-style-collection-page .mug-style-collection-panel :is(.page-links .btn,.catalog-card-actions .btn,.catalog-card-actions button){
+  background:var(--mug-style-ink)!important;border-color:var(--mug-style-ink)!important;
+  color:#fff!important;border-radius:999px!important;
+  box-shadow:0 4px 0 var(--mug-style-soft)!important;
+}
+body[data-collection] main.mug-style-collection-page .mug-style-collection-panel .catalog-add-button:disabled{
+  background:#e2dce2!important;border-color:#e2dce2!important;
+  color:#6b626b!important;box-shadow:none!important;cursor:not-allowed!important;
+}
+@media(max-width:640px){
+  body[data-collection] main.inner-page.mug-style-collection-page{padding:18px 14px 55px!important;}
+  body[data-collection] main.mug-style-collection-page .mug-style-collection-hero{padding:27px 20px 32px!important;gap:12px!important;}
+  body[data-collection] main.mug-style-collection-page .mug-style-hero-sticker{width:clamp(155px,48vw,205px)!important;}
+  body[data-collection] main.mug-style-collection-page .mug-style-collection-panel{padding:26px 19px!important;}
+}
+/* Shop Mugs style links share the exact corresponding collection mid-colors. */
+.page-main .shop-page .mug-style-grid .mug-style-card{
+  --mug-text:var(--mug-ink)!important;
+  background-color:var(--mug-light)!important;
+  background-image:linear-gradient(140deg,
+    color-mix(in srgb,var(--mug-light) 80%,white),
+    var(--mug-light) 54%,
+    color-mix(in srgb,var(--mug-light) 94%,black))!important;
+  border-color:var(--mug-border)!important;
+  box-shadow:0 6px 0 color-mix(in srgb,var(--mug-border) 35%,white),0 12px 22px rgba(81,37,61,.10)!important;
+}
+.page-main .shop-page .mug-style-grid .mug-style-card.cute{
+  --mug-light:#f49abb;--mug-border:#d5719a;--mug-ink:#75304e;
+}
+.page-main .shop-page .mug-style-grid .mug-style-card.coquette{
+  --mug-light:#d9a5ce;--mug-border:#ad77aa;--mug-ink:#623859;
+}
+.page-main .shop-page .mug-style-grid .mug-style-card.whimsy{
+  --mug-light:#b9a0e4;--mug-border:#9175c5;--mug-ink:#49336d;
+}
+.page-main .shop-page .mug-style-grid .mug-style-card.character{
+  --mug-light:#f4ce82;--mug-border:#d2a55c;--mug-ink:#684922;
+}
+.page-main .shop-page .mug-style-grid .mug-style-card.dimensional{
+  --mug-light:#a8d7bf;--mug-border:#75ae92;--mug-ink:#2d604f;
+}
+.page-main .shop-page .mug-style-grid .mug-style-card small{
+  color:var(--mug-ink)!important;
+}
+.page-main .shop-page .mug-style-grid .mug-style-card strong{
+  color:var(--mug-ink)!important;background:rgba(255,255,255,.76)!important;
+}
+.page-main .shop-page .mug-style-grid .mug-style-card .text-link{
+  background:var(--mug-ink)!important;color:#fff!important;
+}

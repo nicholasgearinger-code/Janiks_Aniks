@@ -6363,3 +6363,80 @@ body.customer-body .account-collection-page .account-collection-hero{
     border-color:var(--nav-page-edge)!important;
   }
 }
+
+
+/* Tonal gradients: one dominant hue per collection, subtle light-to-dark
+   shading instead of combining different colors in a single stitched hero. */
+.page-main:is(.mug-collection-page,.plushie-collection-page,.figurine-collection-page,
+ .seasonal-collection-page,.payment-collection-page,.about-collection-page,
+ .contact-collection-page){
+  --ja-hero-a:color-mix(in srgb,var(--ja-hero-b) 80%,white);
+  --ja-hero-c:color-mix(in srgb,var(--ja-hero-b) 94%,black);
+}
+/* Contact carries the body selector used by its existing hero theme. */
+body.contact-theme .page-main.contact-collection-page{
+  --ja-hero-a:color-mix(in srgb,var(--ja-hero-b) 80%,white);
+  --ja-hero-c:color-mix(in srgb,var(--ja-hero-b) 94%,black);
+}
+/* The nav uses exactly its destination hero's mid-color, with only tonal
+   variations around it. This also works for automatically rotating seasons. */
+#site-sidebar .main-nav a[data-nav]{
+  --nav-hero-start:color-mix(in srgb,var(--nav-hero-mid) 80%,white);
+  --nav-hero-end:color-mix(in srgb,var(--nav-hero-mid) 94%,black);
+  background-color:var(--nav-hero-mid)!important;
+  background-image:linear-gradient(140deg,
+    color-mix(in srgb,var(--nav-hero-mid) 80%,white) 0%,
+    var(--nav-hero-mid) 54%,
+    color-mix(in srgb,var(--nav-hero-mid) 94%,black) 100%)!important;
+}
+#site-sidebar .main-nav a[data-nav]:is(:hover,:focus-visible,[aria-current="page"]),
+#site-sidebar .main-nav a[data-nav="fall"][data-featured-season],
+#site-sidebar .main-nav a[data-nav="fall"][data-featured-season]:is(:hover,:focus-visible,[aria-current="page"]){
+  background-color:var(--nav-hero-mid)!important;
+  background-image:linear-gradient(140deg,
+    color-mix(in srgb,var(--nav-hero-mid) 80%,white) 0%,
+    var(--nav-hero-mid) 54%,
+    color-mix(in srgb,var(--nav-hero-mid) 94%,black) 100%)!important;
+}
+@media(max-width:850px){
+  #site-sidebar .main-nav a[data-nav],
+  #site-sidebar .main-nav a[data-nav="fall"][data-featured-season]{
+    background-color:var(--nav-hero-mid)!important;
+    background-image:linear-gradient(140deg,
+      color-mix(in srgb,var(--nav-hero-mid) 80%,white) 0%,
+      var(--nav-hero-mid) 54%,
+      color-mix(in srgb,var(--nav-hero-mid) 94%,black) 100%)!important;
+  }
+}
+/* Cart and account hero gradient hues stay in their own color families. */
+body .cart-collection-page .cart-collection-hero{
+  background:linear-gradient(140deg,
+    color-mix(in srgb,#e78cab 80%,white),#e78cab 54%,
+    color-mix(in srgb,#e78cab 94%,black))!important;
+}
+body.customer-body .account-collection-page .account-collection-hero{
+  background:linear-gradient(140deg,
+    color-mix(in srgb,#e7c8dc 80%,white),#e7c8dc 54%,
+    color-mix(in srgb,#e7c8dc 94%,black))!important;
+}
+/* Keep homepage section color identities but replace multihue fades with
+   tonal shadows so the page feels calmer and the stickers do the talking. */
+.page-main > .ja-story.ja-unified-intro{
+  background-image:linear-gradient(140deg,#fff6f8,#f9e1e9 58%,#f2d8e3)!important;
+}
+.page-main > .home-welcome{
+  background-image:linear-gradient(145deg,#fff5ed,#ffe8e1 55%,#f6dad1)!important;
+}
+.page-main > .home-reviews.ja-stitched-reviews:not(.ja-sellers-section){
+  background-image:linear-gradient(145deg,#fdf6ff,#f3e4f7 55%,#e9d7ef)!important;
+}
+.page-main > .home-reviews.ja-sellers-section{
+  background-image:linear-gradient(145deg,#fff9ed,#fcebdc 55%,#f4ddc6)!important;
+}
+.page-main > .home-shortcut-banner.ja-stitched-banner{
+  background-image:linear-gradient(145deg,#fff6f9,#f9e1e9 55%,#f1d3e0)!important;
+}
+.page-main > .color-page .color-browser,
+.page-main > .color-page .ja-color-discovery{
+  background-image:linear-gradient(145deg,#f9f6ff,#eee8ff 55%,#e0d9f6)!important;
+}

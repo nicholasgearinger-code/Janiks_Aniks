@@ -6502,3 +6502,58 @@ body:has(>.gingham-strip + #site-sidebar + .plushie-collection-page){
   --sticker-ink:#684054;
 }
 /* Preserve the matching single-hue tonal nav gradient on desktop/mobile. */
+
+
+/* Homepage collection cards + sidebar nav share the same destination palette.
+   Keep the stitched cards' tonal treatment, sticker art and responsive layout.
+   The featured-season card retains its separate automatic season styling. */
+.page-main .home-shortcuts a[href="shop.html"]{
+  --home-card-base:#f7c5ab;--home-card-hover:#efb89b;
+  --home-card-edge:#d99a9b;--home-card-ink:#6c3e43;
+}
+.page-main .home-shortcuts a[href="category.html?category=statement"]{
+  --home-card-base:#9dbbf7!important;--home-card-hover:#89adf1!important;
+  --home-card-edge:#6487d3!important;--home-card-ink:#253c78!important;
+}
+.page-main .home-shortcuts a[href="seasonal.html"]{
+  --home-card-base:#a9d8bd;--home-card-hover:#97cba9;
+  --home-card-edge:#78ad91;--home-card-ink:#295a4b;
+}
+.page-main .home-shortcuts a[href="plushies.html"]{
+  --home-card-base:#f2abc8;--home-card-hover:#e99fbd;
+  --home-card-edge:#d688a8;--home-card-ink:#684054;
+}
+.page-main .home-shortcuts a[href="figurines.html"]{
+  --home-card-base:#d8b9ef;--home-card-hover:#cfa8e9;
+  --home-card-edge:#c998cf;--home-card-ink:#633f57;
+}
+/* Match nav and homepage fills exactly on the same collection links. */
+#site-sidebar .main-nav a[data-nav="shop"]{--nav-hero-mid:#f7c5ab;}
+#site-sidebar .main-nav a[data-nav="statement"]{--nav-hero-mid:#9dbbf7;}
+#site-sidebar .main-nav a[data-nav="seasonal"]{--nav-hero-mid:#a9d8bd;}
+#site-sidebar .main-nav a[data-nav="plushies"]{--nav-hero-mid:#f2abc8;}
+#site-sidebar .main-nav a[data-nav="figurines"]{--nav-hero-mid:#d8b9ef;}
+/* Apply the same gentle single-hue gradient to the home tiles as the nav. */
+.page-main .home-shortcuts a[href="shop.html"],
+.page-main .home-shortcuts a[href="category.html?category=statement"],
+.page-main .home-shortcuts a[href="seasonal.html"],
+.page-main .home-shortcuts a[href="plushies.html"],
+.page-main .home-shortcuts a[href="figurines.html"]{
+  background-color:var(--home-card-base)!important;
+  background-image:linear-gradient(140deg,
+    color-mix(in srgb,var(--home-card-base) 80%,white),
+    var(--home-card-base) 54%,
+    color-mix(in srgb,var(--home-card-base) 94%,black))!important;
+  border-color:var(--home-card-edge)!important;
+}
+/* Featured tile changes with the active season; use its current palette for
+   both the home tile and the navigation button without forcing Christmas. */
+.page-main .home-shortcuts a#home-featured-season[data-featured-season="christmas"],
+.page-main .home-shortcuts a#home-featured-season:not([data-featured-season]){
+  --home-card-base:#c54e61;
+  --home-card-edge:#982b41;
+  --home-card-ink:#fff9ed;
+  background-color:#c54e61!important;
+  background-image:linear-gradient(140deg,#d27786 0%,#c54e61 54%,#b8495b 100%)!important;
+  border-color:#982b41!important;
+}

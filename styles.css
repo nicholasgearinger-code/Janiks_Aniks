@@ -11223,3 +11223,79 @@ body:not(.admin-body) #site-sidebar .ja-search-view-all{
     grid-template-columns:repeat(2,minmax(0,1fr))!important;
   }
 }
+
+/* Statement Mugs — Christmas Collection desktop spacing parity.
+   Keep the page-specific periwinkle palette and language selectors, but match
+   the 1050px centered reading width, stitched hero rhythm and section alignment. */
+@media(min-width:851px){
+  body[data-collection="statement"] main.inner-page{
+    box-sizing:border-box!important;
+    padding:clamp(20px,3.8vw,44px) clamp(18px,3.8vw,42px) 66px!important;
+  }
+  body[data-collection="statement"] main.inner-page>.breadcrumb,
+  body[data-collection="statement"] main.inner-page>header.page-heading,
+  body[data-collection="statement"] main.inner-page>.statement-language-bar,
+  body[data-collection="statement"] main.inner-page>.category-toolbar,
+  body[data-collection="statement"] main.inner-page>#catalog-grid,
+  body[data-collection="statement"] main.inner-page>#empty-state{
+    box-sizing:border-box!important;
+    width:min(100%,1050px)!important;
+    max-width:1050px!important;
+    margin-left:auto!important;
+    margin-right:auto!important;
+  }
+  body[data-collection="statement"] main.inner-page>.breadcrumb{
+    margin-top:0!important;
+    margin-bottom:clamp(22px,3vw,30px)!important;
+    font:700 15px/1.4 'Quicksand',sans-serif!important;
+  }
+  body[data-collection="statement"] main.inner-page>header.page-heading{
+    position:relative!important;
+    display:flex!important;flex-direction:column!important;
+    align-items:center!important;justify-content:center!important;
+    text-align:center!important;
+    min-height:0!important;height:auto!important;
+    padding:clamp(26px,4vw,46px) clamp(22px,4vw,50px)!important;
+    padding-right:clamp(22px,4vw,50px)!important;
+    gap:14px!important;
+    margin-top:0!important;
+    margin-bottom:clamp(22px,3vw,30px)!important;
+  }
+  body[data-collection="statement"] main.inner-page>header.page-heading #category-title{
+    font-size:clamp(34px,5vw,50px)!important;
+    line-height:1.13!important;
+  }
+  body[data-collection="statement"] main.inner-page>header.page-heading #statement-heading-sticker{
+    display:block!important;
+    position:relative!important;
+    inset:auto!important;transform:none!important;
+    width:clamp(150px,24vw,225px)!important;
+    max-width:80%!important;
+    height:auto!important;
+    margin:0 auto!important;
+  }
+  body[data-collection="statement"] main.inner-page>header.page-heading #category-description{
+    max-width:49ch!important;
+    margin:0 auto!important;
+    font-size:clamp(15px,2vw,18px)!important;
+    line-height:1.65!important;
+  }
+  body[data-collection="statement"] main.inner-page>.statement-language-bar{
+    margin-top:0!important;
+    margin-bottom:clamp(22px,3vw,30px)!important;
+    padding:clamp(24px,4vw,42px)!important;
+  }
+  body[data-collection="statement"] main.inner-page>.category-toolbar{
+    margin-top:0!important;
+    margin-bottom:18px!important;
+  }
+  body[data-collection="statement"] main.inner-page>#catalog-grid{
+    margin-top:0!important;
+    margin-bottom:22px!important;
+    gap:18px!important;
+  }
+  body[data-collection="statement"] main.inner-page>#empty-state{
+    margin-top:0!important;
+    padding:clamp(24px,4vw,42px)!important;
+  }
+}

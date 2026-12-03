@@ -9199,71 +9199,109 @@ body[data-collection="halloween"] main.halloween-collection-page .halloween-hero
   #site-sidebar .main-nav a[data-nav]{transition:none!important;}
 }
 
-/* Eleven-item desktop navigation: account is appended at runtime.
-   Keep every button in one continuous, evenly balanced row. */
-@media (min-width:851px) and (max-width:1399px){
+/* Option 3: centered logo and two balanced rows of stitched desktop navigation.
+   Six shopping collections above five utility links. The account link is
+   appended by store.js, so CSS positions it in the fifth slot of row two.
+   Mobile navigation stays entirely unchanged. */
+@media (min-width:851px){
   #site-sidebar.top{
-    flex-wrap:wrap!important;
+    display:flex!important;
+    flex-direction:column!important;
+    flex-wrap:nowrap!important;
+    align-items:center!important;
     justify-content:center!important;
-    gap:5px!important;
-    padding:9px clamp(9px,1.3vw,18px) 12px!important;
+    gap:10px!important;
+    width:100%!important;
+    padding:12px clamp(14px,2.2vw,36px) 17px!important;
+    overflow:visible!important;
+  }
+  body #site-sidebar>a.brand,
+  body #site-sidebar>a.brand:hover,
+  body #site-sidebar>a.brand:focus-visible{
+    display:flex!important;
+    flex:0 0 auto!important;
+    align-self:center!important;
+    width:clamp(215px,23vw,300px)!important;
+    height:65px!important;
+    min-height:65px!important;
+    margin:0 auto!important;
   }
   #site-sidebar>.main-nav{
+    box-sizing:border-box!important;
     display:grid!important;
-    grid-template-columns:repeat(11,minmax(0,1fr))!important;
-    flex:0 0 100%!important;
-    width:100%!important;
+    grid-template-columns:repeat(12,minmax(0,1fr))!important;
+    grid-auto-flow:row!important;
+    grid-auto-rows:minmax(48px,auto)!important;
+    flex:none!important;
+    width:min(1140px,100%)!important;
     min-width:0!important;
-    justify-content:stretch!important;
-    align-content:center!important;
-    align-items:stretch!important;
-    gap:clamp(2px,.45vw,6px)!important;
-    margin:0!important;
+    max-width:100%!important;
+    margin:0 auto!important;
     padding:0!important;
+    gap:10px 10px!important;
+    align-items:stretch!important;
+    justify-content:stretch!important;
     overflow:visible!important;
   }
   #site-sidebar .main-nav a[data-nav]{
     box-sizing:border-box!important;
     display:flex!important;
+    flex:none!important;
     width:100%!important;
     min-width:0!important;
-    min-height:43px!important;
-    padding:7px 3px!important;
-    gap:2px!important;
-    font-size:clamp(10px,1.08vw,14px)!important;
-    line-height:1.1!important;
+    min-height:48px!important;
+    padding:9px clamp(6px,.85vw,12px)!important;
+    gap:4px!important;
+    align-items:center!important;
+    justify-content:center!important;
+    text-align:center!important;
     white-space:normal!important;
     overflow-wrap:normal!important;
-    text-align:center!important;
-    align-self:stretch!important;
-    justify-content:center!important;
+    font-family:Georgia,'Times New Roman',serif!important;
+    font-weight:700!important;
+    font-size:clamp(13px,1.15vw,17px)!important;
+    line-height:1.15!important;
   }
+  /* Six full-width collection buttons on the first row. */
+  #site-sidebar .main-nav a[data-nav]:nth-child(-n+6){
+    grid-row:1!important;
+    grid-column:span 2!important;
+  }
+  /* Five evenly spaced links centered below the six collections. */
+  #site-sidebar .main-nav a[data-nav]:nth-child(7){grid-row:2!important;grid-column:2 / span 2!important;}
+  #site-sidebar .main-nav a[data-nav]:nth-child(8){grid-row:2!important;grid-column:4 / span 2!important;}
+  #site-sidebar .main-nav a[data-nav]:nth-child(9){grid-row:2!important;grid-column:6 / span 2!important;}
+  #site-sidebar .main-nav a[data-nav]:nth-child(10){grid-row:2!important;grid-column:8 / span 2!important;}
+  #site-sidebar .main-nav a[data-nav]:nth-child(11){grid-row:2!important;grid-column:10 / span 2!important;}
   #site-sidebar .main-nav a[data-nav] > span:not(.cart-count){
     min-width:0!important;
+    flex:0 1 auto!important;
     text-wrap:balance;
   }
-  #site-sidebar .main-nav a[data-nav="cart"]{
-    gap:1px!important;
+  #site-sidebar .main-nav a[data-nav] img.nav-sticker,
+  #site-sidebar .main-nav a[data-nav] img.figurines-nav-sticker{
+    display:none!important;
   }
   #site-sidebar .main-nav .cart-count{
-    min-width:14px!important;
-    margin-left:0!important;
-    padding:1px 2px!important;
-    font-size:10px!important;
+    flex:0 0 auto!important;
+    margin-left:2px!important;
+    min-width:17px!important;
+    padding:2px 3px!important;
   }
 }
-@media(min-width:1400px){
-  #site-sidebar.top{flex-wrap:nowrap!important;}
-  #site-sidebar>.main-nav{
-    display:flex!important;
-    flex-wrap:nowrap!important;
-    justify-content:space-between!important;
-    gap:clamp(4px,.5vw,9px)!important;
-  }
+@media (min-width:851px) and (max-width:1050px){
+  #site-sidebar.top{padding:10px 12px 15px!important;gap:8px!important;}
+  #site-sidebar>.main-nav{gap:8px 6px!important;grid-auto-rows:minmax(46px,auto)!important;}
   #site-sidebar .main-nav a[data-nav]{
-    flex:0 1 auto!important;
-    padding:9px clamp(7px,.75vw,13px)!important;
-    font-size:clamp(12px,.95vw,16px)!important;
-    white-space:nowrap!important;
+    min-height:46px!important;
+    padding:7px 5px!important;
+    font-size:clamp(12px,1.35vw,14px)!important;
+  }
+  body #site-sidebar>a.brand,
+  body #site-sidebar>a.brand:hover,
+  body #site-sidebar>a.brand:focus-visible{
+    width:clamp(205px,28vw,245px)!important;
+    height:57px!important;
+    min-height:57px!important;
   }
 }

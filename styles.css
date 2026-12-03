@@ -5938,3 +5938,105 @@ body:has(>.gingham-strip + #site-sidebar + .figurine-collection-page){
   --sticker-edge:#d7aed9;
   --sticker-ink:#633f57;
 }
+
+
+/* Page-dominant navigation colors — matches the actual collection headers,
+   instead of washing every sticker tile out to nearly white.
+   Preserves sticker assets, responsive geometry and seasonal auto-switching. */
+#site-sidebar .main-nav a[data-nav]{
+  --nav-page-fill:#f4c6d7;
+  --nav-page-edge:#d99bb3;
+  --nav-page-ink:#65364d;
+  --nav-page-light:color-mix(in srgb,var(--nav-page-fill) 75%,white);
+  --sticker-bg:var(--nav-page-fill);
+  --sticker-edge:var(--nav-page-edge);
+  --sticker-ink:var(--nav-page-ink);
+  background:linear-gradient(145deg,var(--nav-page-light),var(--nav-page-fill))!important;
+  background-color:var(--nav-page-fill)!important;
+  border:2px solid var(--nav-page-edge)!important;
+  color:var(--nav-page-ink)!important;
+  box-shadow:0 3px 0 color-mix(in srgb,var(--nav-page-edge) 62%,white),
+    0 7px 12px rgba(86,53,73,.10)!important;
+}
+#site-sidebar .main-nav a[data-nav="shop"]{
+  --nav-page-fill:#f5b8b1;--nav-page-edge:#d99a9b;--nav-page-ink:#6c3e43;
+}
+#site-sidebar .main-nav a[data-nav="statement"]{
+  --nav-page-fill:#a9c4f7;--nav-page-edge:#6487d3;--nav-page-ink:#253c78;
+}
+#site-sidebar .main-nav a[data-nav="seasonal"]{
+  --nav-page-fill:#a9d8bd;--nav-page-edge:#78ad91;--nav-page-ink:#295a4b;
+}
+#site-sidebar .main-nav a[data-nav="plushies"]{
+  --nav-page-fill:#efb9ca;--nav-page-edge:#d5a2b3;--nav-page-ink:#684556;
+}
+#site-sidebar .main-nav a[data-nav="figurines"]{
+  --nav-page-fill:#d8b9ef;--nav-page-edge:#c998cf;--nav-page-ink:#633f57;
+}
+#site-sidebar .main-nav a[data-nav="payments"]{
+  --nav-page-fill:#edacc7;--nav-page-edge:#d690ad;--nav-page-ink:#67394e;
+}
+#site-sidebar .main-nav a[data-nav="visit"]{
+  --nav-page-fill:#f2b4c5;--nav-page-edge:#d99ba9;--nav-page-ink:#713d52;
+}
+#site-sidebar .main-nav a[data-nav="contact"]{
+  --nav-page-fill:#ddb5db;--nav-page-edge:#c998b8;--nav-page-ink:#65405d;
+}
+#site-sidebar .main-nav a[data-nav="cart"]{
+  --nav-page-fill:#e78cab;--nav-page-edge:#bd6787;--nav-page-ink:#612d42;
+}
+#site-sidebar .main-nav a[data-nav="account"]{
+  --nav-page-fill:#edb4ce;--nav-page-edge:#c983a5;--nav-page-ink:#673b55;
+}
+/* The featured-season tile changes with the selected/current season. */
+#site-sidebar .main-nav a[data-nav="fall"]{
+  --nav-page-fill:#c54e61;--nav-page-edge:#982b41;--nav-page-ink:#fff9ed;
+}
+#site-sidebar .main-nav a[data-nav="fall"][data-featured-season="christmas"]{
+  --nav-page-fill:#c54e61;--nav-page-edge:#982b41;--nav-page-ink:#fff9ed;
+}
+#site-sidebar .main-nav a[data-nav="fall"][data-featured-season="fall"]{
+  --nav-page-fill:#f1b279;--nav-page-edge:#cb8956;--nav-page-ink:#75462f;
+}
+#site-sidebar .main-nav a[data-nav="fall"][data-featured-season="halloween"]{
+  --nav-page-fill:#b58cd7;--nav-page-edge:#8355ad;--nav-page-ink:#43265b;
+}
+#site-sidebar .main-nav a[data-nav="fall"][data-featured-season="valentines"]{
+  --nav-page-fill:#f29bbe;--nav-page-edge:#d56796;--nav-page-ink:#702d4c;
+}
+#site-sidebar .main-nav a[data-nav="fall"][data-featured-season="spring"]{
+  --nav-page-fill:#badf9e;--nav-page-edge:#8bb972;--nav-page-ink:#3b5e35;
+}
+#site-sidebar .main-nav a[data-nav="fall"][data-featured-season="summer"]{
+  --nav-page-fill:#f5c67e;--nav-page-edge:#dc9e53;--nav-page-ink:#744d2a;
+}
+#site-sidebar .main-nav a[data-nav]:is(:hover,:focus-visible,[aria-current="page"]){
+  background:linear-gradient(145deg,
+    color-mix(in srgb,var(--nav-page-fill) 62%,white),var(--nav-page-fill))!important;
+  border-color:var(--nav-page-edge)!important;
+  color:var(--nav-page-ink)!important;
+}
+#site-sidebar .main-nav a[data-nav]:focus-visible{
+  outline:3px solid var(--nav-page-ink)!important;
+  outline-offset:3px!important;
+}
+@media(max-width:850px){
+  #site-sidebar .main-nav a[data-nav]{
+    background:linear-gradient(135deg,
+      color-mix(in srgb,var(--nav-page-fill) 75%,white),var(--nav-page-fill))!important;
+    background-color:var(--nav-page-fill)!important;
+    border-color:var(--nav-page-edge)!important;
+    box-shadow:0 5px 0 color-mix(in srgb,var(--nav-page-edge) 68%,white),
+      0 9px 14px rgba(86,53,73,.10)!important;
+  }
+  #site-sidebar .main-nav a[data-nav] img.nav-sticker{
+    outline-color:var(--nav-page-edge)!important;
+  }
+}
+/* Preserve visibility of light text on the deep red featured Christmas tile. */
+#site-sidebar .main-nav a[data-nav="fall"][data-featured-season="christmas"]>span{
+  color:#fff9ed!important;
+}
+@media(prefers-reduced-motion:reduce){
+  #site-sidebar .main-nav a[data-nav]{transition:none!important;}
+}

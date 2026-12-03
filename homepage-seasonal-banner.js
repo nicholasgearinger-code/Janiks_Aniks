@@ -36,7 +36,7 @@
     },
     christmas: {
       href: 'category.html?category=christmas',
-      label: 'Explore the Christmas collection',
+      label: 'Explore the Christmas Collection',
       description: 'Festive favorites, thoughtful gifts, and a little holiday magic.'
     }
   };

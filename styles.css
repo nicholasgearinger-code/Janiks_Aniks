@@ -7964,3 +7964,156 @@ body[data-collection="halloween"] main.halloween-collection-page .halloween-coll
 }
 
 
+
+
+/* Seasonal collection links now use their destination pages' exact hero
+   mid-colors. Stitches, original stickers and responsive arrangement stay.
+   Tonal gradients replace the older heavily saturated, mismatched finishes. */
+.page-main .seasonal-page .seasonal-grid .season-card:is(.christmas,.valentines,.spring,.summer,.fall,.halloween){
+  background-color:var(--season-page-color)!important;
+  background-image:linear-gradient(140deg,
+    color-mix(in srgb,var(--season-page-color) 80%,white) 0%,
+    var(--season-page-color) 54%,
+    color-mix(in srgb,var(--season-page-color) 94%,black) 100%)!important;
+  border-color:var(--season-page-edge)!important;
+  color:var(--season-page-ink)!important;
+  --ja-deco:var(--season-page-ink);
+  --ja-showcase-deep:var(--season-page-ink);
+  --ja-showcase-soft:var(--season-page-shadow);
+  box-shadow:0 6px 0 var(--season-page-shadow),0 12px 22px rgba(83,49,63,.12)!important;
+}
+.page-main .seasonal-page .seasonal-grid .season-card:is(.christmas,.valentines,.spring,.summer,.fall,.halloween):is(:hover,:focus-visible){
+  border-color:var(--season-page-edge)!important;
+  box-shadow:0 8px 0 var(--season-page-shadow),0 16px 26px rgba(83,49,63,.16)!important;
+}
+.page-main .seasonal-page .seasonal-grid .season-card:is(.christmas,.valentines,.spring,.summer,.fall,.halloween)::before{
+  border:2px dashed rgba(255,255,255,.90)!important;
+  filter:none!important;
+}
+.page-main .seasonal-page .seasonal-grid .season-card:is(.christmas,.valentines,.spring,.summer,.fall,.halloween) :is(small,.ja-season-edition,.ja-season-ornaments){
+  color:var(--season-page-ink)!important;
+  opacity:1!important;
+}
+.page-main .seasonal-page .seasonal-grid .season-card:is(.christmas,.valentines,.spring,.summer,.fall,.halloween) strong{
+  color:var(--season-page-ink)!important;
+  background:var(--season-title-bg)!important;
+  border-color:rgba(255,255,255,.85)!important;
+  box-shadow:0 3px 0 var(--season-page-shadow)!important;
+}
+.page-main .seasonal-page .seasonal-grid .season-card:is(.christmas,.valentines,.spring,.summer,.fall,.halloween) .text-link{
+  color:var(--season-button-ink)!important;
+  background:var(--season-button-bg)!important;
+  border-color:var(--season-page-edge)!important;
+  box-shadow:0 3px 0 var(--season-page-shadow)!important;
+}
+.page-main .seasonal-page .seasonal-grid .season-card:is(.christmas,.valentines,.spring,.summer,.fall,.halloween) .text-link:is(:hover,:focus-visible){
+  background:var(--season-button-hover)!important;
+}
+.page-main .seasonal-page .seasonal-grid .season-card.christmas{
+  --season-page-color:#c54e61;
+  --season-page-edge:#982b41;
+  --season-page-ink:#fff9ed;
+  --season-page-shadow:#f4cbd2;
+  --season-title-bg:#8d2a40;
+  --season-button-bg:#fff6ef;
+  --season-button-ink:#982b41;
+  --season-button-hover:#ffe8dc;
+}
+.page-main .seasonal-page .seasonal-grid .season-card.valentines{
+  --season-page-color:#f29bbe;
+  --season-page-edge:#d56796;
+  --season-page-ink:#702d4c;
+  --season-page-shadow:#f8d9e6;
+  --season-title-bg:rgba(255,255,255,.77);
+  --season-button-bg:#702d4c;
+  --season-button-ink:#ffffff;
+  --season-button-hover:#d56796;
+}
+.page-main .seasonal-page .seasonal-grid .season-card.spring{
+  --season-page-color:#badf9e;
+  --season-page-edge:#8bb972;
+  --season-page-ink:#3b5e35;
+  --season-page-shadow:#dfefcf;
+  --season-title-bg:rgba(255,255,255,.77);
+  --season-button-bg:#3b5e35;
+  --season-button-ink:#ffffff;
+  --season-button-hover:#8bb972;
+}
+.page-main .seasonal-page .seasonal-grid .season-card.summer{
+  --season-page-color:#f5c67e;
+  --season-page-edge:#dc9e53;
+  --season-page-ink:#744d2a;
+  --season-page-shadow:#f9e2bd;
+  --season-title-bg:rgba(255,255,255,.77);
+  --season-button-bg:#744d2a;
+  --season-button-ink:#ffffff;
+  --season-button-hover:#dc9e53;
+}
+.page-main .seasonal-page .seasonal-grid .season-card.fall{
+  --season-page-color:#f1b279;
+  --season-page-edge:#cb8956;
+  --season-page-ink:#75462f;
+  --season-page-shadow:#f6dec8;
+  --season-title-bg:rgba(255,255,255,.77);
+  --season-button-bg:#75462f;
+  --season-button-ink:#ffffff;
+  --season-button-hover:#cb8956;
+}
+.page-main .seasonal-page .seasonal-grid .season-card.halloween{
+  --season-page-color:#b58cd7;
+  --season-page-edge:#8355ad;
+  --season-page-ink:#43265b;
+  --season-page-shadow:#ead7f5;
+  --season-title-bg:rgba(255,255,255,.77);
+  --season-button-bg:#43265b;
+  --season-button-ink:#ffffff;
+  --season-button-hover:#8355ad;
+}
+
+/* The automatically featured home collection tile follows the same page hero
+   color when the seasonal calendar changes. Existing dynamic artwork remains. */
+.page-main .home-shortcuts a#home-featured-season[data-featured-season]{
+  background-color:var(--season-feature-color)!important;
+  background-image:linear-gradient(140deg,
+    color-mix(in srgb,var(--season-feature-color) 80%,white),
+    var(--season-feature-color) 54%,
+    color-mix(in srgb,var(--season-feature-color) 94%,black))!important;
+  border-color:var(--season-feature-edge)!important;
+  --home-card-ink:var(--season-feature-ink);
+  --home-card-edge:var(--season-feature-edge);
+}
+.page-main .home-shortcuts a#home-featured-season[data-featured-season] > :is(strong,small){
+  color:var(--season-feature-ink)!important;
+  text-shadow:none!important;
+  opacity:1!important;
+}
+.page-main .home-shortcuts a#home-featured-season[data-featured-season="christmas"]{
+  --season-feature-color:#c54e61;
+  --season-feature-edge:#982b41;
+  --season-feature-ink:#fff9ed;
+}
+.page-main .home-shortcuts a#home-featured-season[data-featured-season="valentines"]{
+  --season-feature-color:#f29bbe;
+  --season-feature-edge:#d56796;
+  --season-feature-ink:#702d4c;
+}
+.page-main .home-shortcuts a#home-featured-season[data-featured-season="spring"]{
+  --season-feature-color:#badf9e;
+  --season-feature-edge:#8bb972;
+  --season-feature-ink:#3b5e35;
+}
+.page-main .home-shortcuts a#home-featured-season[data-featured-season="summer"]{
+  --season-feature-color:#f5c67e;
+  --season-feature-edge:#dc9e53;
+  --season-feature-ink:#744d2a;
+}
+.page-main .home-shortcuts a#home-featured-season[data-featured-season="fall"]{
+  --season-feature-color:#f1b279;
+  --season-feature-edge:#cb8956;
+  --season-feature-ink:#75462f;
+}
+.page-main .home-shortcuts a#home-featured-season[data-featured-season="halloween"]{
+  --season-feature-color:#b58cd7;
+  --season-feature-edge:#8355ad;
+  --season-feature-ink:#43265b;
+}

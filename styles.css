@@ -10853,52 +10853,8 @@ body:not(.admin-body) #site-sidebar .ja-search-view-all{
   .ja-search-product-info strong{font-size:14px;}
 }
 
-/* Desktop density pass, 2026-12-03.
-   More visible content per viewport; mobile rules deliberately untouched. */
+/* Desktop density only on shop/collection pages; original homepage restored. */
 @media(min-width:851px){
-  body:not(.admin-body) .page-main>.home-welcome{
-    padding:34px clamp(24px,3.5vw,58px) 42px!important;
-  }
-  body:not(.admin-body) .page-main>.home-welcome>h2{
-    margin-bottom:8px!important;
-    font-size:clamp(30px,3.2vw,45px)!important;
-  }
-  body:not(.admin-body) .page-main>.home-welcome>p{
-    margin:0 auto 22px!important;
-    font-size:15px!important;
-    line-height:1.45!important;
-  }
-  body:not(.admin-body) .page-main .home-shortcuts{
-    width:min(100%,1260px)!important;
-    max-width:1260px!important;
-    display:grid!important;
-    grid-template-columns:repeat(3,minmax(0,1fr))!important;
-    gap:12px!important;
-    margin-inline:auto!important;
-  }
-  body:not(.admin-body) .page-main .home-shortcuts a{
-    box-sizing:border-box!important;
-    min-height:96px!important;
-    padding:11px 15px!important;
-    gap:3px 12px!important;
-    grid-template-columns:67px minmax(0,1fr)!important;
-    border-radius:18px!important;
-  }
-  body:not(.admin-body) .page-main .home-shortcuts a img.card-icon{
-    width:64px!important;height:64px!important;max-width:64px!important;
-  }
-  body:not(.admin-body) .page-main .home-shortcuts a strong{
-    font-size:clamp(15px,1.3vw,18px)!important;line-height:1.25!important;
-  }
-  body:not(.admin-body) .page-main .home-shortcuts a small{
-    font-size:12px!important;line-height:1.35!important;
-  }
-  body:not(.admin-body) .page-main .home-plain-mugs{
-    width:min(100%,1190px)!important;max-width:1190px!important;
-    padding:23px 34px!important;
-    margin:16px auto 25px!important;
-    gap:20px!important;
-  }
   /* Inner collection pages: less wasted space before products. */
   body:not(.admin-body) main.inner-page{
     padding-top:26px!important;
@@ -10928,28 +10884,5 @@ body:not(.admin-body) #site-sidebar .ja-search-view-all{
     width:min(100%,1230px)!important;
     max-width:1230px!important;
     gap:18px!important;
-  }
-  /* Gallery still scrolls horizontally, but occupies less of the initial page. */
-  body:not(.admin-body) .page-main .ja-story .ja-story-gallery-wide{
-    padding-top:16px!important;
-  }
-  body:not(.admin-body) .page-main .ja-story .ja-story-gallery-wide .ja-story-gallery-heading{
-    margin-bottom:10px!important;
-  }
-  body:not(.admin-body) .page-main .ja-story .ja-story-gallery-wide .ja-story-gallery{
-    gap:13px!important;
-    padding-bottom:16px!important;
-  }
-  body:not(.admin-body) .page-main .ja-story .ja-story-gallery-wide .ja-story-photo{
-    flex-basis:235px!important;
-  }
-  body:not(.admin-body) .page-main .ja-story .ja-story-gallery-wide .ja-story-photo img{
-    height:220px!important;
-    object-fit:cover!important;
-  }
-}
-@media(min-width:851px) and (max-width:1150px){
-  body:not(.admin-body) .page-main .home-shortcuts{
-    grid-template-columns:repeat(2,minmax(0,1fr))!important;
   }
 }

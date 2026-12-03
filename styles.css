@@ -5700,3 +5700,180 @@ body:has(>.gingham-strip + #site-sidebar + .plushie-collection-page){background:
   background:#fff!important;border-color:#b5d8bf!important;
   box-shadow:0 6px 0 #e0f0e5!important;color:#295a4b!important;
 }
+
+
+/* Sticker palette: unified site navigation and actionable controls (Dec 2026).
+   Cards use familiar embroidery-style trim; colors come from their sticker
+   themes. All selectors are presentational: no markup or JS behavior changes. */
+:root {
+  --ja-nav-canvas:#fffaf8;
+  --ja-nav-ink:#674153;
+  --ja-cta:#984a69;
+  --ja-cta-hover:#79364f;
+  --ja-cta-soft:#f4dce4;
+  --ja-cta-edge:#dfb4c3;
+}
+#site-sidebar.top{
+  background:var(--ja-nav-canvas)!important;
+  border-bottom-color:#ead1d8!important;
+}
+#site-sidebar .main-nav a[data-nav]{
+  --sticker-bg:#fff3f5;
+  --sticker-edge:#e4bccb;
+  --sticker-ink:#714257;
+  color:var(--sticker-ink)!important;
+  background:linear-gradient(145deg,#fffdfb,var(--sticker-bg))!important;
+  border:1.5px solid var(--sticker-edge)!important;
+  box-shadow:0 3px 0 color-mix(in srgb,var(--sticker-edge) 67%,white),
+    0 5px 9px rgba(89,53,69,.07)!important;
+}
+#site-sidebar .main-nav a[data-nav="home"]{
+  --sticker-bg:#ffebf0;--sticker-edge:#dfa2b8;--sticker-ink:#783b56;
+}
+#site-sidebar .main-nav a[data-nav="mugs"]{
+  --sticker-bg:#ffeddf;--sticker-edge:#e4b7a3;--sticker-ink:#754b48;
+}
+#site-sidebar .main-nav a[data-nav="statement"]{
+  --sticker-bg:#e8eeff;--sticker-edge:#a4b9ed;--sticker-ink:#334b8c;
+}
+#site-sidebar .main-nav a[data-nav="fall"]{
+  --sticker-bg:#fff0df;--sticker-edge:#dcaa83;--sticker-ink:#764b38;
+}
+#site-sidebar .main-nav a[data-nav="seasonal"]{
+  --sticker-bg:#e6f4e9;--sticker-edge:#9ac5a6;--sticker-ink:#305b46;
+}
+#site-sidebar .main-nav a[data-nav="plushies"]{
+  --sticker-bg:#ffe6ee;--sticker-edge:#e7b0c4;--sticker-ink:#75485d;
+}
+#site-sidebar .main-nav a[data-nav="figurines"]{
+  --sticker-bg:#f0e5fb;--sticker-edge:#c4a3e1;--sticker-ink:#593a78;
+}
+#site-sidebar .main-nav a[data-nav="payments"]{
+  --sticker-bg:#fce6ef;--sticker-edge:#e3abc2;--sticker-ink:#79435d;
+}
+#site-sidebar .main-nav a[data-nav="visit"]{
+  --sticker-bg:#fff0ec;--sticker-edge:#e8b6bd;--sticker-ink:#76475c;
+}
+#site-sidebar .main-nav a[data-nav="contact"]{
+  --sticker-bg:#f6e9ef;--sticker-edge:#dfb5c7;--sticker-ink:#70435b;
+}
+#site-sidebar .main-nav a[data-nav="cart"]{
+  --sticker-bg:#ffe7ee;--sticker-edge:#e6aec3;--sticker-ink:#743f56;
+}
+#site-sidebar .main-nav a[data-nav="account"]{
+  --sticker-bg:#fce8f1;--sticker-edge:#e1b4cc;--sticker-ink:#73445c;
+}
+#site-sidebar .main-nav a[data-nav]:is(:hover,:focus-visible,[aria-current="page"]){
+  background:linear-gradient(140deg,#fffdfb,
+    color-mix(in srgb,var(--sticker-bg) 78%,var(--sticker-edge)))!important;
+  border-color:color-mix(in srgb,var(--sticker-edge) 80%,var(--sticker-ink))!important;
+  color:var(--sticker-ink)!important;
+  box-shadow:0 4px 0 color-mix(in srgb,var(--sticker-edge) 82%,white),
+    0 7px 12px rgba(89,53,69,.12)!important;
+}
+#site-sidebar .main-nav a[data-nav]:focus-visible{
+  outline:3px solid var(--sticker-ink)!important;
+  outline-offset:3px!important;
+}
+#site-sidebar .main-nav a[data-nav][aria-current="page"]{
+  border-width:2px!important;
+}
+#site-sidebar .main-nav .cart-count{
+  background:#944763!important;color:#fff!important;
+  border-color:#fff9fa!important;
+}
+@media(max-width:850px){
+  #site-sidebar>.main-nav,
+  #site-sidebar>.main-nav.is-open{
+    background:linear-gradient(155deg,#fffdfb,#fff1f5 70%,#fff8f1)!important;
+    border-color:#ecd3da!important;
+  }
+  #site-sidebar .main-nav a[data-nav]{
+    border:2px solid var(--sticker-edge)!important;
+    background-color:var(--sticker-bg)!important;
+    background-image:linear-gradient(130deg,
+      color-mix(in srgb,var(--sticker-bg) 65%,white),
+      var(--sticker-bg))!important;
+    box-shadow:0 5px 0 color-mix(in srgb,var(--sticker-edge) 70%,white),
+      0 9px 14px rgba(89,53,69,.08)!important;
+  }
+  #site-sidebar .main-nav a[data-nav]::before{
+    border-color:rgba(255,255,255,.87)!important;
+  }
+  #site-sidebar .main-nav a[data-nav] img.nav-sticker{
+    outline-color:var(--sticker-edge)!important;
+  }
+  #site-sidebar>.nav-toggle{
+    background:#f9dce5!important;
+    border-color:#d89cb2!important;
+    color:#713e57!important;
+    box-shadow:0 3px 0 #f1c9d6!important;
+  }
+}
+/* Default action styling. Existing purpose-built theme overrides
+   (Christmas, statement language, customer/account, etc.) remain authoritative. */
+.btn,
+a.btn,
+button.btn,
+input.btn,
+.btn-primary{
+  border-radius:999px;
+  background-color:var(--ja-cta);
+  color:#fff;
+  border-color:var(--ja-cta);
+  box-shadow:0 3px 0 color-mix(in srgb,var(--ja-cta) 52%,white);
+  transition:background-color .18s ease,transform .18s ease,box-shadow .18s ease;
+}
+.btn:is(:hover,:focus-visible),
+.btn-primary:is(:hover,:focus-visible){
+  background-color:var(--ja-cta-hover);
+  border-color:var(--ja-cta-hover);
+}
+.btn:focus-visible,.btn-primary:focus-visible{
+  outline:3px solid var(--ja-cta-hover);outline-offset:3px;
+}
+:is(.page-main.mug-collection-page){
+  --ja-cta:#95555c;--ja-cta-hover:#713c47;
+}
+:is(.page-main.plushie-collection-page){
+  --ja-cta:#517968;--ja-cta-hover:#375a4b;
+}
+:is(.page-main.payment-collection-page){
+  --ja-cta:#954565;--ja-cta-hover:#77314f;
+}
+:is(.page-main.about-collection-page){
+  --ja-cta:#964a67;--ja-cta-hover:#783650;
+}
+:is(.page-main.seasonal-collection-page){
+  --ja-cta:#346b52;--ja-cta-hover:#25553f;
+}
+:is(.page-main.figurine-collection-page){
+  --ja-cta:#623183;--ja-cta-hover:#482368;
+}
+:is(.page-main.contact-collection-page){
+  --ja-cta:#366d78;--ja-cta-hover:#24525d;
+}
+:is(.cart-collection-page){
+  --ja-cta:#a34369;--ja-cta-hover:#813050;
+}
+/* Shared action styling for collection pages not already using a custom
+   !important background. These apply color by token, not by arbitrary pink. */
+.page-main:is(.mug-collection-page,.plushie-collection-page,.payment-collection-page,
+  .about-collection-page,.seasonal-collection-page,.figurine-collection-page,
+  .contact-collection-page) a.btn:not(.about-secondary-button),
+.page-main:is(.mug-collection-page,.plushie-collection-page,.payment-collection-page,
+  .about-collection-page,.seasonal-collection-page,.figurine-collection-page,
+  .contact-collection-page) button.btn{
+  background:var(--ja-cta)!important;
+  border-color:var(--ja-cta)!important;
+  color:#fff!important;
+}
+.page-main:is(.mug-collection-page,.plushie-collection-page,.payment-collection-page,
+  .about-collection-page,.seasonal-collection-page,.figurine-collection-page,
+  .contact-collection-page) :is(a.btn:not(.about-secondary-button),button.btn):is(:hover,:focus-visible){
+  background:var(--ja-cta-hover)!important;
+  border-color:var(--ja-cta-hover)!important;
+}
+@media(prefers-reduced-motion:reduce){
+  .btn,.btn-primary{transition:none!important}
+}

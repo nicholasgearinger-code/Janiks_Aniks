@@ -8177,3 +8177,86 @@ body[data-collection="halloween"] main.halloween-collection-page .halloween-coll
     transform:none!important;
   }
 }
+
+
+/* Homepage-verified collection palette — nav mirrors the same exact midpoint,
+   border, and foreground as the stitched home tiles. The featured tile rotates
+   by the existing seasonal script, so its nav palette rotates with it. */
+#site-sidebar .main-nav a[data-nav="shop"]{
+  --nav-hero-mid:#f7c5ab;
+  --nav-page-edge:#d99a9b;
+  --nav-page-ink:#6c3e43;
+}
+#site-sidebar .main-nav a[data-nav="seasonal"]{
+  --nav-hero-mid:#a9d8bd;
+  --nav-page-edge:#78ad91;
+  --nav-page-ink:#295a4b;
+}
+#site-sidebar .main-nav a[data-nav="plushies"]{
+  --nav-hero-mid:#f2abc8;
+  --nav-page-edge:#d688a8;
+  --nav-page-ink:#684054;
+}
+#site-sidebar .main-nav a[data-nav="figurines"]{
+  --nav-hero-mid:#d8b9ef;
+  --nav-page-edge:#c998cf;
+  --nav-page-ink:#633f57;
+}
+#site-sidebar .main-nav a[data-nav="statement"]{
+  --nav-hero-mid:#9dbbf7;
+  --nav-page-edge:#6487d3;
+  --nav-page-ink:#253c78;
+}
+#site-sidebar .main-nav a[data-nav="fall"]:is([data-featured-season="christmas"],:not([data-featured-season])){
+  --nav-hero-mid:#c54e61;
+  --nav-page-edge:#982b41;
+  --nav-page-ink:#fff9ed;
+}
+/* Preserve full palette matching as the rotating holiday changes. */
+#site-sidebar .main-nav a[data-nav="fall"][data-featured-season="valentines"]{
+  --nav-hero-mid:#f29bbe;--nav-page-edge:#d56796;--nav-page-ink:#702d4c;
+}
+#site-sidebar .main-nav a[data-nav="fall"][data-featured-season="spring"]{
+  --nav-hero-mid:#badf9e;--nav-page-edge:#8bb972;--nav-page-ink:#3b5e35;
+}
+#site-sidebar .main-nav a[data-nav="fall"][data-featured-season="summer"]{
+  --nav-hero-mid:#f5c67e;--nav-page-edge:#dc9e53;--nav-page-ink:#744d2a;
+}
+#site-sidebar .main-nav a[data-nav="fall"][data-featured-season="fall"]{
+  --nav-hero-mid:#f1b279;--nav-page-edge:#cb8956;--nav-page-ink:#75462f;
+}
+#site-sidebar .main-nav a[data-nav="fall"][data-featured-season="halloween"]{
+  --nav-hero-mid:#b58cd7;--nav-page-edge:#8355ad;--nav-page-ink:#43265b;
+}
+/* Constrain these six navigation tiles to the identical single-hue gradient
+   used by the homepage buttons, regardless of older hover/mobile rules. */
+#site-sidebar .main-nav a:is([data-nav="shop"],[data-nav="seasonal"],
+  [data-nav="plushies"],[data-nav="figurines"],[data-nav="statement"],[data-nav="fall"]),
+#site-sidebar .main-nav a:is([data-nav="shop"],[data-nav="seasonal"],
+  [data-nav="plushies"],[data-nav="figurines"],[data-nav="statement"],[data-nav="fall"]):is(:hover,:focus-visible,[aria-current="page"]){
+  --sticker-bg:var(--nav-hero-mid);
+  --sticker-edge:var(--nav-page-edge);
+  --sticker-ink:var(--nav-page-ink);
+  background-color:var(--nav-hero-mid)!important;
+  background-image:linear-gradient(140deg,
+    color-mix(in srgb,var(--nav-hero-mid) 80%,white) 0%,
+    var(--nav-hero-mid) 54%,
+    color-mix(in srgb,var(--nav-hero-mid) 94%,black) 100%)!important;
+  border-color:var(--nav-page-edge)!important;
+  color:var(--nav-page-ink)!important;
+}
+#site-sidebar .main-nav a:is([data-nav="shop"],[data-nav="seasonal"],
+  [data-nav="plushies"],[data-nav="figurines"],[data-nav="statement"],[data-nav="fall"]) > span:not(.cart-count){
+  color:var(--nav-page-ink)!important;
+}
+@media(max-width:850px){
+  #site-sidebar .main-nav a:is([data-nav="shop"],[data-nav="seasonal"],
+    [data-nav="plushies"],[data-nav="figurines"],[data-nav="statement"],[data-nav="fall"]){
+    background-color:var(--nav-hero-mid)!important;
+    background-image:linear-gradient(140deg,
+      color-mix(in srgb,var(--nav-hero-mid) 80%,white) 0%,
+      var(--nav-hero-mid) 54%,
+      color-mix(in srgb,var(--nav-hero-mid) 94%,black) 100%)!important;
+    border-color:var(--nav-page-edge)!important;
+  }
+}

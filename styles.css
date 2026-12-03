@@ -10421,3 +10421,12 @@ body:not(.admin-body) #site-sidebar>.nav-toggle .nav-toggle-icon {
     font-size:21px!important;
   }
 }
+
+/* One fixed heart silhouette for Account across desktop and mobile. */
+body:not(.admin-body) #site-sidebar .desktop-quick-links .desktop-quick-account .quick-account-icon svg {
+  display:block!important;
+  width:65%!important;
+  height:65%!important;
+  flex:none!important;
+  overflow:visible!important;
+}

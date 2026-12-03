@@ -6642,3 +6642,31 @@ body:has(>.gingham-strip + #site-sidebar + .plushie-collection-page){
   color:#8f203c!important;
   opacity:.92;
 }
+
+
+/* Collection cards without number badges: balanced two-line composition. */
+.page-main .home-shortcuts a[href]{
+  grid-template-rows:auto auto!important;
+  align-content:center;
+  row-gap:7px!important;
+}
+.page-main .home-shortcuts a[href] img.card-icon{
+  grid-column:1!important;
+  grid-row:1 / 3!important;
+  align-self:center;
+}
+.page-main .home-shortcuts a[href] > strong{
+  grid-column:2!important;
+  grid-row:1!important;
+  align-self:end;
+}
+.page-main .home-shortcuts a[href] > small{
+  grid-column:2!important;
+  grid-row:2!important;
+  align-self:start;
+}
+@media(max-width:650px){
+  .page-main .home-shortcuts a[href]{
+    row-gap:5px!important;
+  }
+}

@@ -11320,3 +11320,43 @@ body[data-collection="statement"]:has(#catalog-grid) main.inner-page{
   background-color:#fff8f7!important;
   background-image:linear-gradient(180deg,#fffaf8 0%,#fff4f2 55%,#fff8f6 100%)!important;
 }
+
+
+/* Boutique page canvas palette — 2026-12-03.
+   Use one restrained, page-matched wash behind the existing stitched heroes,
+   white product panels and navigation. Holiday collection palettes are untouched. */
+body:not(.admin-body) .page-main.mug-collection-page{
+  background:linear-gradient(180deg,#fffdfb 0%,#fff1e9 56%,#fff9f5 100%)!important;
+}
+body:not(.admin-body) .page-main.seasonal-collection-page{
+  background:linear-gradient(180deg,#fcfefc 0%,#edf7ef 56%,#f8fcf8 100%)!important;
+}
+body:not(.admin-body) .page-main.plushie-collection-page{
+  background:linear-gradient(180deg,#fffdfd 0%,#fff0f5 56%,#fff9fb 100%)!important;
+}
+body:not(.admin-body) .page-main.figurine-collection-page{
+  background:linear-gradient(180deg,#fefcff 0%,#f5effb 56%,#fbf8fe 100%)!important;
+}
+body:not(.admin-body) .page-main.payment-collection-page{
+  background:linear-gradient(180deg,#fffefa 0%,#f8f1e4 56%,#fffbf3 100%)!important;
+}
+body:not(.admin-body) .page-main.about-collection-page{
+  background:linear-gradient(180deg,#fcfefc 0%,#edf6f1 56%,#f8fcfa 100%)!important;
+}
+body:not(.admin-body).contact-theme .page-main.contact-collection-page{
+  background:linear-gradient(180deg,#fffdfd 0%,#fbf0f1 56%,#fff9f9 100%)!important;
+}
+body:not(.admin-body) main.inner-page.cart-page.cart-collection-page{
+  background:linear-gradient(180deg,#fcfdff 0%,#eff5fd 56%,#f9fbff 100%)!important;
+}
+body.customer-body .customer-main.account-collection-page{
+  background:linear-gradient(180deg,#fefcff 0%,#f4eff9 56%,#fbf9fd 100%)!important;
+}
+/* Statement Mugs uses a whisper of its periwinkle accent rather than the
+   former peach wash. Applies only to Statement, not rotating holiday themes. */
+body[data-collection="statement"] main.inner-page,
+body[data-collection="statement"] main.inner-page.cream,
+body[data-collection="statement"]:has(#catalog-grid) main.inner-page{
+  background-color:#f9fbff!important;
+  background-image:linear-gradient(180deg,#fcfdff 0%,#eff3ff 56%,#f9faff 100%)!important;
+}

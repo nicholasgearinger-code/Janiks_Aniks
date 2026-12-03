@@ -6557,3 +6557,56 @@ body:has(>.gingham-strip + #site-sidebar + .plushie-collection-page){
   background-image:linear-gradient(140deg,#d27786 0%,#c54e61 54%,#b8495b 100%)!important;
   border-color:#982b41!important;
 }
+
+
+/* Homepage collection typography polish — clearer hierarchy, quieter detail.
+   Preserve all existing sticker, stitched-border and seasonal color rules. */
+.page-main .home-shortcuts a[href] > strong{
+  font-family:"Quicksand",system-ui,sans-serif!important;
+  font-weight:700!important;
+  font-size:clamp(19px,2.05vw,24px)!important;
+  line-height:1.16!important;
+  letter-spacing:-.025em!important;
+  text-wrap:balance;
+  text-shadow:none!important;
+  color:var(--home-card-ink,#763d55)!important;
+}
+.page-main .home-shortcuts a[href] > small{
+  font-family:"Quicksand",system-ui,sans-serif!important;
+  font-weight:500!important;
+  font-size:clamp(13px,1.15vw,15px)!important;
+  line-height:1.42!important;
+  letter-spacing:0!important;
+  color:var(--home-card-ink,#763d55)!important;
+  opacity:.9!important;
+  text-wrap:pretty;
+  max-width:38ch;
+}
+.page-main .home-shortcuts a[href] > span:not(.ja-home-bow):not(.ja-home-sparkle){
+  font-family:"Quicksand",system-ui,sans-serif!important;
+  font-size:12px!important;
+  font-weight:700!important;
+  letter-spacing:.045em!important;
+}
+@media(max-width:650px){
+  .page-main .home-shortcuts a[href] > strong{
+    font-size:clamp(17px,4.65vw,21px)!important;
+    line-height:1.18!important;
+  }
+  .page-main .home-shortcuts a[href] > small{
+    font-size:clamp(12px,3.45vw,14px)!important;
+    line-height:1.4!important;
+  }
+  .page-main .home-shortcuts a[href] > span:not(.ja-home-bow):not(.ja-home-sparkle){
+    font-size:11px!important;
+  }
+}
+@media(max-width:380px){
+  .page-main .home-shortcuts a[href] > strong{font-size:17px!important;}
+  .page-main .home-shortcuts a[href] > small{font-size:12px!important;}
+}
+/* Seasonal feature tiles have light titles on dark backgrounds: keep contrast. */
+.page-main .home-shortcuts a#home-featured-season:is([data-featured-season="christmas"],[data-featured-season="fall"],[data-featured-season="halloween"],[data-featured-season="spring"],[data-featured-season="summer"]) > :is(strong,small){
+  color:#fff9f5!important;
+  opacity:1!important;
+}

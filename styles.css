@@ -10338,3 +10338,27 @@ body:not(.admin-body) #site-sidebar>.nav-toggle{
     border-radius:11px!important;
   }
 }
+
+/* Match mobile cart glyph's visual weight to desktop without resizing controls. */
+@media (max-width:850px){
+  body:not(.admin-body) #site-sidebar .desktop-quick-links .desktop-quick-cart .quick-cart-icon{
+    width:32px!important;
+    height:32px!important;
+    min-width:32px!important;
+    flex:0 0 32px!important;
+  }
+  body:not(.admin-body) #site-sidebar .desktop-quick-links .desktop-quick-cart .quick-cart-icon svg{
+    width:32px!important;
+    height:32px!important;
+    max-width:none!important;
+    max-height:none!important;
+  }
+}
+@media (max-width:390px){
+  body:not(.admin-body) #site-sidebar .desktop-quick-links .desktop-quick-cart .quick-cart-icon{
+    width:29px!important;height:29px!important;min-width:29px!important;flex-basis:29px!important;
+  }
+  body:not(.admin-body) #site-sidebar .desktop-quick-links .desktop-quick-cart .quick-cart-icon svg{
+    width:29px!important;height:29px!important;
+  }
+}

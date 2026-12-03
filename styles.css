@@ -10257,3 +10257,21 @@ body:not(.admin-body) #site-sidebar .desktop-quick-links .quick-cart-icon svg {
   overflow:visible!important;
   flex:none!important;
 }
+
+/* Small header action buttons are cleaner without decorative inner stitching.
+   Keep the boutique pastel colors, raised borders, and existing interactions. */
+body:not(.admin-body) #site-sidebar .desktop-quick-links a::before {
+  content:none!important;
+  display:none!important;
+  border:0!important;
+}
+@media (min-width:851px) {
+  body:not(.admin-body) #site-sidebar .desktop-quick-links .desktop-quick-cart .quick-cart-icon {
+    width:36px!important;
+    height:36px!important;
+  }
+  body:not(.admin-body) #site-sidebar .desktop-quick-links .desktop-quick-cart .quick-cart-icon svg {
+    width:36px!important;
+    height:36px!important;
+  }
+}

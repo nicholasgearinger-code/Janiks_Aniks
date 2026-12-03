@@ -1676,3 +1676,10 @@ body .page-main>.ja-stitched-banner .ja-banner-inner>span.ja-banner-flower-right
 .page-main > .home-reviews.ja-stitched-reviews:not(.ja-sellers-section){background-image:linear-gradient(145deg,#fdf6ff,#f3e4f7 55%,#e9d7ef)!important;}
 .page-main > .home-reviews.ja-sellers-section{background-image:linear-gradient(145deg,#fff9ed,#fcebdc 55%,#f4ddc6)!important;}
 .page-main > .home-shortcut-banner.ja-stitched-banner{background-image:linear-gradient(145deg,#fff6f9,#f9e1e9 55%,#f1d3e0)!important;}
+
+/* Cool lavender backdrop distinguishes cream-and-oat Plain Mugs from its home section. */
+.page-main > .home-welcome{
+ background-color:#eee6fa!important;
+ background-image:linear-gradient(145deg,#f8f3ff 0%,#ede5fa 55%,#ded4f3 100%)!important;
+ border-color:#c9b9e4!important;
+}

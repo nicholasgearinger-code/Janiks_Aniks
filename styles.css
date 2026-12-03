@@ -6040,3 +6040,37 @@ body:has(>.gingham-strip + #site-sidebar + .figurine-collection-page){
 @media(prefers-reduced-motion:reduce){
   #site-sidebar .main-nav a[data-nav]{transition:none!important;}
 }
+
+
+/* Match the automatically switching featured-season tile to its season's
+   dominant color, taking precedence over legacy season-specific fills. */
+#site-sidebar .main-nav a[data-nav="fall"][data-featured-season]{
+  background:linear-gradient(145deg,
+    color-mix(in srgb,var(--nav-page-fill) 75%,white),
+    var(--nav-page-fill))!important;
+  background-color:var(--nav-page-fill)!important;
+  border:2px solid var(--nav-page-edge)!important;
+  color:var(--nav-page-ink)!important;
+  box-shadow:0 3px 0 color-mix(in srgb,var(--nav-page-edge) 65%,white),
+    0 7px 12px rgba(86,53,73,.12)!important;
+}
+#site-sidebar .main-nav a[data-nav="fall"][data-featured-season]>span:not(.cart-count){
+  color:var(--nav-page-ink)!important;
+}
+#site-sidebar .main-nav a[data-nav="fall"][data-featured-season]:is(:hover,:focus-visible,[aria-current="page"]){
+  background:linear-gradient(145deg,
+    color-mix(in srgb,var(--nav-page-fill) 63%,white),
+    var(--nav-page-fill))!important;
+  border-color:var(--nav-page-edge)!important;
+  color:var(--nav-page-ink)!important;
+}
+@media(max-width:850px){
+  #site-sidebar .main-nav a[data-nav="fall"][data-featured-season]{
+    background:linear-gradient(135deg,
+      color-mix(in srgb,var(--nav-page-fill) 75%,white),
+      var(--nav-page-fill))!important;
+    background-color:var(--nav-page-fill)!important;
+    box-shadow:0 5px 0 color-mix(in srgb,var(--nav-page-edge) 68%,white),
+      0 9px 14px rgba(86,53,73,.10)!important;
+  }
+}

@@ -1677,3 +1677,26 @@ body .page-main>.ja-stitched-banner .ja-banner-inner>span.ja-banner-flower-right
 .page-main > .home-reviews.ja-sellers-section{background-image:linear-gradient(145deg,#fff9ed,#fcebdc 55%,#f4ddc6)!important;}
 .page-main > .home-shortcut-banner.ja-stitched-banner{background-image:linear-gradient(145deg,#fff6f9,#f9e1e9 55%,#f1d3e0)!important;}
 
+
+/* Desktop page density: reviews and featured finds retain their look, with tighter spacing. */
+@media(min-width:851px){
+ .page-main>.home-reviews{
+   padding:clamp(30px,3.2vw,46px) clamp(24px,4vw,60px) clamp(34px,4vw,54px)!important;
+ }
+ .page-main>.home-reviews>.review-intro{margin-bottom:19px!important;}
+ .page-main>.home-reviews>.review-intro h2{
+   font-size:clamp(32px,3.4vw,48px)!important;
+   margin-bottom:8px!important;
+ }
+ .page-main>.home-reviews>.home-review-summary{
+   padding:22px 20px!important;
+   margin-bottom:25px!important;
+   gap:8px!important;
+ }
+ .page-main>.home-reviews .ja-sellers-panel{
+   padding-block:22px!important;
+ }
+ .page-main>.home-reviews .ja-sellers-grid{
+   gap:13px!important;
+ }
+}

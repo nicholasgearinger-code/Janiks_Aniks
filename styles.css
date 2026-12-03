@@ -6074,3 +6074,52 @@ body:has(>.gingham-strip + #site-sidebar + .figurine-collection-page){
       0 9px 14px rgba(86,53,73,.10)!important;
   }
 }
+
+
+/* Distinct sticker-accent navigation, Dec 2026.
+   The last palette made adjacent tiles too pink; choose recognizable secondary
+   sticker colors instead. Page themes remain unchanged. */
+#site-sidebar .main-nav a[data-nav="shop"]{
+  --nav-page-fill:#f7c5ab;--nav-page-edge:#d7a18d;--nav-page-ink:#643d3d;
+}
+#site-sidebar .main-nav a[data-nav="statement"]{
+  --nav-page-fill:#a9c5f5;--nav-page-edge:#7897da;--nav-page-ink:#263f78;
+}
+#site-sidebar .main-nav a[data-nav="seasonal"]{
+  --nav-page-fill:#b8dfa9;--nav-page-edge:#86bb8f;--nav-page-ink:#305b3a;
+}
+#site-sidebar .main-nav a[data-nav="plushies"]{
+  --nav-page-fill:#a8dcc5;--nav-page-edge:#72b89c;--nav-page-ink:#275b4b;
+}
+#site-sidebar .main-nav a[data-nav="figurines"]{
+  --nav-page-fill:#c7b0ee;--nav-page-edge:#a68bd8;--nav-page-ink:#463166;
+}
+#site-sidebar .main-nav a[data-nav="payments"]{
+  --nav-page-fill:#f5d17f;--nav-page-edge:#d4aa59;--nav-page-ink:#62471e;
+}
+#site-sidebar .main-nav a[data-nav="visit"]{
+  --nav-page-fill:#f1a7b2;--nav-page-edge:#d78196;--nav-page-ink:#6a3549;
+}
+#site-sidebar .main-nav a[data-nav="contact"]{
+  --nav-page-fill:#f7c7a3;--nav-page-edge:#dba47e;--nav-page-ink:#70452f;
+}
+#site-sidebar .main-nav a[data-nav="cart"]{
+  --nav-page-fill:#addbf4;--nav-page-edge:#76afd0;--nav-page-ink:#254e69;
+}
+#site-sidebar .main-nav a[data-nav="account"]{
+  --nav-page-fill:#e7c8dc;--nav-page-edge:#c69bb9;--nav-page-ink:#65415a;
+}
+/* Put the chosen colors in front of inherited flat background declarations.
+   Keep the white stitched inset and drop-shadows. */
+#site-sidebar .main-nav a[data-nav]{
+  background-image:linear-gradient(140deg,
+    color-mix(in srgb,var(--nav-page-fill) 83%,white),
+    var(--nav-page-fill))!important;
+}
+@media(max-width:850px){
+  #site-sidebar .main-nav a[data-nav]{
+    background-image:linear-gradient(140deg,
+      color-mix(in srgb,var(--nav-page-fill) 84%,white),
+      var(--nav-page-fill))!important;
+  }
+}

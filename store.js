@@ -196,6 +196,36 @@
     if(brand)brand.insertAdjacentElement('afterend',form);
     else header.insertBefore(form,header.firstChild);
     var input=form.querySelector('input'),results=form.querySelector('.ja-header-search-results');
+    // Keep the field centered in the *actual visible gap* between Home and the wordmark.
+    // The grid tracks can be asymmetric; their centers are not the visual midpoint.
+    var wordmark=header.querySelector(':scope > .header-wordmark');
+    var layoutFrame=0;
+    function positionSearch(){
+      if(window.innerWidth<=850||!brand||!wordmark)return;
+      var outer=header.getBoundingClientRect();
+      var home=brand.getBoundingClientRect();
+      var logo=wordmark.getBoundingClientRect();
+      var available=logo.left-home.right;
+      var width=Math.max(0,Math.min(270,available-20));
+      form.style.setProperty('--ja-search-center',((home.right+logo.left)/2-outer.left)+'px');
+      form.style.setProperty('--ja-search-width',width+'px');
+      form.style.visibility=width>=115?'visible':'hidden';
+    }
+    function schedulePosition(){
+      if(layoutFrame)cancelAnimationFrame(layoutFrame);
+      layoutFrame=requestAnimationFrame(function(){layoutFrame=0;positionSearch();});
+    }
+    schedulePosition();
+    window.addEventListener('resize',schedulePosition,{passive:true});
+    window.addEventListener('load',schedulePosition,{once:true});
+    if(document.fonts&&document.fonts.ready)document.fonts.ready.then(schedulePosition);
+    if(window.ResizeObserver){
+      var geometryObserver=new ResizeObserver(schedulePosition);
+      geometryObserver.observe(brand);
+      geometryObserver.observe(wordmark);
+      geometryObserver.observe(header);
+    }
+
     var categories=[
       {label:'Mugs',url:'shop.html',words:'mug mugs cup cups'},
       {label:'Statement Mugs',url:'category.html?category=statement',words:'statement quote text saying'},

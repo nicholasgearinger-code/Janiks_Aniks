@@ -9016,3 +9016,23 @@ body[data-collection="halloween"] main.halloween-collection-page .halloween-hero
     max-width:72px!important;
   }
 }
+
+/* Unified navigation color source: same exact palette on desktop and mobile.
+   Each nav item retains its existing --nav-hero-mid / --nav-page-edge /
+   --nav-page-ink values; responsive rules control layout only. */
+#site-sidebar .main-nav a[data-nav],
+#site-sidebar .main-nav a[data-nav]:is(:hover,:focus-visible,[aria-current="page"]){
+  --sticker-bg:var(--nav-hero-mid);
+  --sticker-edge:var(--nav-page-edge);
+  --sticker-ink:var(--nav-page-ink);
+  background-color:var(--nav-hero-mid)!important;
+  background-image:linear-gradient(140deg,
+    color-mix(in srgb,var(--nav-hero-mid) 80%,white) 0%,
+    var(--nav-hero-mid) 54%,
+    color-mix(in srgb,var(--nav-hero-mid) 94%,black) 100%)!important;
+  border-color:var(--nav-page-edge)!important;
+  color:var(--nav-page-ink)!important;
+}
+#site-sidebar .main-nav a[data-nav] > span:not(.cart-count){
+  color:var(--nav-page-ink)!important;
+}

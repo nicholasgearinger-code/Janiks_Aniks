@@ -8956,11 +8956,14 @@ body[data-collection="plain"]{
 /* Plain Mugs: same stitched collection card treatment as the other styles. */
 .page-main .shop-page .mug-style-grid .mug-style-card.plain{--mug-light:#e5ded5;--mug-border:#bbafa4;--mug-ink:#56443d;}
 
-/* Contrast the plain oat mug card with a cooler lavender discovery panel. */
-.page-main.mug-collection-page .shop-page > .mug-style-section{
-  background-color:#eae4fa!important;
-  background-image:linear-gradient(145deg,#f6f2ff 0%,#e9e2fa 56%,#ddd6f4 100%)!important;
-  border-color:#c7b9e6!important;
-  box-shadow:0 5px 0 #e6dff4!important;
+/* Plain Mugs homepage card: oat color preserved, with stronger separation from peach section. */
+.page-main .home-welcome .home-shortcuts a[href="category.html?category=plain"]{
+ background:linear-gradient(145deg,#f5efe7 0%,#e6d9cc 100%)!important;
+ border:2px solid #9d8878!important;
+ box-shadow:0 6px 0 #c8b3a2,0 13px 24px rgba(74,51,43,.17)!important;
 }
-.page-main.mug-collection-page .shop-page .mug-style-intro :is(.mug-style-kicker,#mug-style-heading,p,.mug-style-rule){color:#584477!important;}
+.page-main .home-welcome .home-shortcuts a[href="category.html?category=plain"]:is(:hover,:focus-visible){
+ border-color:#786052!important;
+ box-shadow:0 8px 0 #c8b3a2,0 15px 26px rgba(74,51,43,.20)!important;
+}
+.page-main .home-welcome .home-shortcuts a[href="category.html?category=plain"] strong{color:#56443d!important;}

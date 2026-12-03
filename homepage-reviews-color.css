@@ -1669,3 +1669,10 @@ body .page-main>.ja-stitched-banner .ja-banner-inner>span.ja-banner-flower-right
 .page-main > .home-shortcut-banner.ja-stitched-banner{
   background-image:linear-gradient(145deg,#fff8f6 0%,#f9e1e9 54%,#e9e3f7 100%)!important;
 }
+
+/* Single-color-family gradients for homepage sections. */
+.page-main > .ja-story.ja-unified-intro{background-image:linear-gradient(140deg,#fff6f8,#f9e1e9 58%,#f2d8e3)!important;}
+.page-main > .home-welcome{background-image:linear-gradient(145deg,#fff5ed,#ffe8e1 55%,#f6dad1)!important;}
+.page-main > .home-reviews.ja-stitched-reviews:not(.ja-sellers-section){background-image:linear-gradient(145deg,#fdf6ff,#f3e4f7 55%,#e9d7ef)!important;}
+.page-main > .home-reviews.ja-sellers-section{background-image:linear-gradient(145deg,#fff9ed,#fcebdc 55%,#f4ddc6)!important;}
+.page-main > .home-shortcut-banner.ja-stitched-banner{background-image:linear-gradient(145deg,#fff6f9,#f9e1e9 55%,#f1d3e0)!important;}

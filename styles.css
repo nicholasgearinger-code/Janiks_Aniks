@@ -6605,8 +6605,9 @@ body:has(>.gingham-strip + #site-sidebar + .plushie-collection-page){
   .page-main .home-shortcuts a[href] > strong{font-size:17px!important;}
   .page-main .home-shortcuts a[href] > small{font-size:12px!important;}
 }
-/* Seasonal feature tiles have light titles on dark backgrounds: keep contrast. */
-.page-main .home-shortcuts a#home-featured-season:is([data-featured-season="christmas"],[data-featured-season="fall"],[data-featured-season="halloween"],[data-featured-season="spring"],[data-featured-season="summer"]) > :is(strong,small){
+/* Preserve the previously defined season-specific foreground colors.
+   Christmas retains high-contrast ivory on its deep red background. */
+.page-main .home-shortcuts a#home-featured-season:is([data-featured-season="christmas"],:not([data-featured-season])) > :is(strong,small){
   color:#fff9f5!important;
   opacity:1!important;
 }

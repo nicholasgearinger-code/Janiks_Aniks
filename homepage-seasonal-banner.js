@@ -106,7 +106,7 @@
         banner.dataset.featuredSeason=season;
       } else {
         link.href='seasonal.html';
-        link.textContent='Explore seasonal collections';
+        link.textContent='Explore Seasonal Collections';
         description.textContent='Explore every season’s sweet finds and colorful little surprises.';
         delete banner.dataset.featuredSeason;
       }

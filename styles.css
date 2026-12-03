@@ -10887,3 +10887,50 @@ body:not(.admin-body) #site-sidebar .ja-search-view-all{
   }
 }
 
+
+/* Desktop collection-page refinement: preserve the original centered,
+   embroidered heroes, but reduce unused outer gutters and showcase more
+   collection cards per row. No mobile or homepage changes. */
+@media(min-width:851px){
+  body:not(.admin-body) .page-main:is(.mug-collection-page,.seasonal-collection-page,.plushie-collection-page,.figurine-collection-page){
+    padding-inline:clamp(18px,2.3vw,34px)!important;
+    padding-top:clamp(16px,2vw,26px)!important;
+    padding-bottom:clamp(36px,4vw,54px)!important;
+  }
+  body:not(.admin-body) .page-main.mug-collection-page .mug-collection-shell,
+  body:not(.admin-body) .page-main.seasonal-collection-page .seasonal-collection-shell,
+  body:not(.admin-body) .page-main.plushie-collection-page .plushie-collection-shell,
+  body:not(.admin-body) .page-main.figurine-collection-page .figurine-collection-shell{
+    width:100%!important;
+    max-width:1220px!important;
+    gap:clamp(14px,1.8vw,22px)!important;
+  }
+  body:not(.admin-body) .page-main.mug-collection-page .standalone-section.shop-page,
+  body:not(.admin-body) .page-main.seasonal-collection-page .standalone-section.seasonal-page{
+    margin-top:0!important;
+  }
+  body:not(.admin-body) .page-main.mug-collection-page .shop-page>.mug-style-section{
+    margin-bottom:clamp(18px,2vw,26px)!important;
+  }
+  body:not(.admin-body) .page-main.mug-collection-page .mug-style-grid{
+    max-width:100%!important;
+    gap:clamp(12px,1.5vw,20px)!important;
+  }
+  body:not(.admin-body) .page-main.seasonal-collection-page .seasonal-grid{
+    width:100%!important;
+    max-width:100%!important;
+    gap:clamp(14px,1.6vw,21px)!important;
+  }
+  body:not(.admin-body) .page-main.mug-collection-page .shop.red>.grid,
+  body:not(.admin-body) .page-main.mug-collection-page .shop.red>ul.grid{
+    max-width:100%!important;
+  }
+}
+@media(min-width:1180px){
+  body:not(.admin-body) .page-main.mug-collection-page .mug-style-grid{
+    grid-template-columns:repeat(3,minmax(0,1fr))!important;
+  }
+  body:not(.admin-body) .page-main.seasonal-collection-page .seasonal-grid{
+    grid-template-columns:repeat(3,minmax(0,1fr))!important;
+  }
+}

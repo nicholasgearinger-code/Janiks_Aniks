@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Browse Janiks Aniks mugs, plushies, stickers and cute stickers."><title>Shop | Janiks Aniks</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Pinyon+Script&family=Quicksand:wght@500;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="styles.css?v=contact-coral-20261203"><meta name="robots" content="noindex,follow"></head><body><div class="gingham-strip" aria-hidden="true"></div>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Browse Janiks Aniks mugs, plushies, stickers and cute stickers."><title>Shop | Janiks Aniks</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Pinyon+Script&family=Quicksand:wght@500;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="styles.css?v=mug-styles-stitched-20261203"><meta name="robots" content="noindex,follow"></head><body><div class="gingham-strip" aria-hidden="true"></div>
 <header class="top" id="site-sidebar">
 <a class="brand" href="/" aria-label="Janiks Aniks home"><img src="images/IMG_5052.png" alt="Red cherries with a pink bow" width="100" height="100"></a>
 <a class="header-wordmark" href="/" aria-label="Janiks Aniks home"><img src="images/janiks-aniks-logo-horizontal-notag.png" alt="Janiks Aniks" width="300" height="90"></a>
@@ -291,6 +291,63 @@ if(key==="halloween"){
   const firstParagraph=emptyState.querySelector("p");
   if(firstParagraph)firstParagraph.textContent="Our Halloween favorites are on their way. Explore playful mugs, plushies, stickers and gifts as new arrivals are added.";
 }
+
+/* The five Shop-by-Style collections share the stitched seasonal page layout.
+   Keep the existing catalog nodes/IDs and all inventory and filter handlers. */
+const mugStyleCollections={
+  cute:{sticker:"Janiks_Aniks_Cute_Transparent.png",alt:"Cute mugs collection sticker",title:"Cute little favorites",intro:"Sweet, cheerful mugs and lovely little details.",empty:"More cute mugs are on their way!"},
+  coquette:{sticker:"Janiks_Aniks_Coquette_Transparent.png",alt:"Coquette mugs collection sticker",title:"Bows and pretty details",intro:"Discover dreamy bows, soft accents, and romantic mug styles.",empty:"More coquette mugs are on their way!"},
+  whimsy:{sticker:"Janiks_Aniks_Whimsy_Transparent.png",alt:"Whimsy mugs collection sticker",title:"Playful little treasures",intro:"Imaginative designs and unexpected details for every sip.",empty:"More whimsical mugs are on their way!"},
+  character:{sticker:"Janiks_Aniks_Character_Transparent.png",alt:"Character mugs collection sticker",title:"Meet your mug favorites",intro:"Charming characters, expressive faces, and playful personalities.",empty:"More character mugs are on their way!"},
+  "3d":{sticker:"Janiks_Aniks_3D_Transparent.png",alt:"3D mugs collection sticker",title:"A little extra dimension",intro:"Discover raised details, textured mugs, and sculptural designs.",empty:"More 3D mugs are on their way!"}
+};
+if(Object.hasOwn(mugStyleCollections,key)){
+  const style=mugStyleCollections[key];
+  const main=document.querySelector("main.inner-page");
+  main.classList.add("mug-style-collection-page");
+  const crumb=main.querySelector(".breadcrumb");
+  const hero=main.querySelector("header.page-heading");
+  const toolbar=main.querySelector(".category-toolbar");
+  const catalog=main.querySelector("#catalog-grid");
+  const emptyState=main.querySelector("#empty-state");
+  const shell=document.createElement("div");
+  shell.className="mug-style-collection-shell";
+  main.prepend(shell);
+  shell.append(crumb);
+  hero.className="mug-style-collection-hero";
+  const eyebrow=document.createElement("span");
+  eyebrow.className="mug-style-collection-eyebrow";
+  eyebrow.textContent="JANIKS ANIKS · LITTLE THINGS, BIG JOY";
+  hero.prepend(eyebrow);
+  const sticker=document.createElement("img");
+  sticker.className="mug-style-hero-sticker";
+  sticker.src="images/"+style.sticker;
+  sticker.alt=style.alt;
+  sticker.width=240;
+  sticker.height=240;
+  sticker.loading="eager";
+  sticker.decoding="async";
+  hero.querySelector("#category-title").after(sticker);
+  shell.append(hero);
+  const panel=document.createElement("section");
+  panel.className="mug-style-collection-panel";
+  panel.setAttribute("aria-labelledby","mug-style-products-title");
+  const intro=document.createElement("div");
+  intro.className="mug-style-panel-intro";
+  const title=document.createElement("h2");
+  title.id="mug-style-products-title";
+  title.textContent=style.title;
+  const copy=document.createElement("p");
+  copy.textContent=style.intro;
+  intro.append(title,copy);
+  panel.append(intro,toolbar,catalog,emptyState);
+  shell.append(panel);
+  const emptyIcon=emptyState.querySelector(".empty-icon");
+  if(emptyIcon)emptyIcon.hidden=true;
+  const emptyTitle=emptyState.querySelector("h2");
+  if(emptyTitle)emptyTitle.textContent=style.empty;
+}
+
 const grid=document.getElementById("catalog-grid"),empty=document.getElementById("empty-state");let products=window.JANIKS_PRODUCTS||[];
 let selectedStatementLanguage="";
 function statementProductLanguageMatches(p,language){if(!language)return true;const tags=Array.isArray(p.tags)?p.tags:[];return tags.some(tag=>{const value=String(tag).trim().toLowerCase();return value===language||value==="language:"+language||value==="language-"+language||value==="lang:"+language||value==="lang-"+language;});}

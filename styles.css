@@ -11418,3 +11418,29 @@ body[data-collection="statement"]:has(#catalog-grid) main.inner-page{
     font-size:16px!important;
   }
 }
+
+
+/* Desktop dropdown: nine shop destinations form a complete 3 × 3 grid,
+   including on narrower desktop widths. Cart/Account stay in the header. */
+@media (min-width:851px) and (max-width:1140px){
+  body:not(.admin-body) #site-sidebar>.main-nav{
+    width:min(650px,calc(100vw - 28px))!important;
+    grid-template-columns:repeat(3,minmax(0,1fr))!important;
+    grid-auto-rows:minmax(72px,auto)!important;
+    gap:8px!important;
+  }
+  body:not(.admin-body) #site-sidebar>.main-nav a[data-nav]:not([data-nav="cart"]):not([data-nav="account"]){
+    min-height:72px!important;
+    padding:8px!important;
+    gap:7px!important;
+    font-size:clamp(13px,1.45vw,16px)!important;
+  }
+  body:not(.admin-body) #site-sidebar>.main-nav a[data-nav] img.nav-sticker,
+  body:not(.admin-body) #site-sidebar>.main-nav a[data-nav] img.figurines-nav-sticker{
+    flex-basis:36px!important;
+    width:36px!important;
+    min-width:36px!important;
+    max-width:36px!important;
+    height:36px!important;
+  }
+}

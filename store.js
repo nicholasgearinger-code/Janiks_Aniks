@@ -180,6 +180,67 @@
       }).catch(function(e){console.warn('[Janiks referrals] Collector unavailable:',e&&e.message||e);});
     }catch(e){console.warn('[Janiks referrals] Could not classify referral:',e&&e.message||e);}
   }
-  document.addEventListener('DOMContentLoaded',function(){updateSeasonalNav();window.setInterval(updateSeasonalNav,60*60*1000);countVisit();countReferral();try{initNav();}catch(e){console.warn('[Janiks] Navigation initialization failed',e);}updateBadges();Promise.resolve(window.JANIKS_PRODUCTS_READY).catch(function(){return [];}).then(function(){initProduct();initCart();});});
+
+  function initHeaderSearch(){
+    var header=document.getElementById('site-sidebar');
+    if(!header||header.querySelector('.ja-header-search'))return;
+    var form=document.createElement('form');
+    form.className='ja-header-search';
+    form.setAttribute('role','search');
+    form.setAttribute('aria-label','Search Janiks Aniks products');
+    form.innerHTML='<label class="sr-only" for="ja-header-search-input">Search products</label>'+
+      '<svg class="ja-search-symbol" viewBox="0 0 24 24" width="18" height="18" fill="none" aria-hidden="true"><circle cx="10.7" cy="10.7" r="6.5" stroke="currentColor" stroke-width="2"/><path d="m16 16 5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>'+
+      '<input id="ja-header-search-input" type="search" placeholder="Search cute finds…" autocomplete="off" aria-controls="ja-header-search-results" aria-expanded="false">'+
+      '<div class="ja-header-search-results" id="ja-header-search-results" role="status" aria-live="polite" hidden></div>';
+    var brand=header.querySelector(':scope > .brand');
+    if(brand)brand.insertAdjacentElement('afterend',form);
+    else header.insertBefore(form,header.firstChild);
+    var input=form.querySelector('input'),results=form.querySelector('.ja-header-search-results');
+    var categories=[
+      {label:'Mugs',url:'shop.html',words:'mug mugs cup cups'},
+      {label:'Statement Mugs',url:'category.html?category=statement',words:'statement quote text saying'},
+      {label:'Plain Mugs',url:'category.html?category=plain',words:'plain simple classic basic'},
+      {label:'Plushies',url:'plushies.html',words:'plushies plush toys stuffed'},
+      {label:'Figurines',url:'figurines.html',words:'figurine figures collectible'},
+      {label:'Seasonal Collections',url:'seasonal.html',words:'seasonal christmas valentines halloween fall spring summer'},
+      {label:'Stickers',url:'category.html?category=stickers',words:'sticker stickers'}
+    ];
+    function hide(){results.hidden=true;results.replaceChildren();input.setAttribute('aria-expanded','false');}
+    function row(label,href,detail){
+      var a=document.createElement('a');a.href=href;a.className='ja-search-result';
+      var name=document.createElement('span');name.textContent=label;a.appendChild(name);
+      if(detail){var small=document.createElement('small');small.textContent=detail;a.appendChild(small);}
+      return a;
+    }
+    function render(){
+      var query=input.value.trim().toLocaleLowerCase(),words=query.split(/\s+/).filter(Boolean);
+      if(!query){hide();return;}
+      results.replaceChildren();
+      var products=(window.JANIKS_PRODUCTS||[]).filter(function(p){
+        if(!p||p.published===false||!p.slug)return false;
+        var haystack=[p.name,p.description,p.category,p.color].concat(p.tags||[]).join(' ').toLocaleLowerCase();
+        return words.every(function(w){return haystack.indexOf(w)!==-1;});
+      }).slice(0,6);
+      var matches=categories.filter(function(c){return words.every(function(w){return (c.label+' '+c.words).toLowerCase().includes(w);});}).slice(0,3);
+      products.forEach(function(p){results.appendChild(row(p.name,'product.html?slug='+encodeURIComponent(p.slug),'Product'));});
+      matches.forEach(function(c){results.appendChild(row(c.label,c.url,'Collection'));});
+      if(!results.childNodes.length){
+        var empty=document.createElement('p');empty.className='ja-search-empty';empty.textContent='No matching products or collections yet.';results.appendChild(empty);
+      }
+      results.hidden=false;input.setAttribute('aria-expanded','true');
+    }
+    input.addEventListener('input',render);
+    input.addEventListener('focus',render);
+    form.addEventListener('submit',function(e){
+      e.preventDefault();
+      var first=results.querySelector('a');
+      if(first)location.assign(first.href);
+      else render();
+    });
+    form.addEventListener('keydown',function(e){if(e.key==='Escape'){hide();input.blur();}});
+    document.addEventListener('pointerdown',function(e){if(!form.contains(e.target))hide();});
+    Promise.resolve(window.JANIKS_PRODUCTS_READY).then(function(){if(input.value)render();}).catch(function(){});
+  }
+  document.addEventListener('DOMContentLoaded',function(){updateSeasonalNav();window.setInterval(updateSeasonalNav,60*60*1000);countVisit();countReferral();try{initNav();initHeaderSearch();}catch(e){console.warn('[Janiks] Navigation initialization failed',e);}updateBadges();Promise.resolve(window.JANIKS_PRODUCTS_READY).catch(function(){return [];}).then(function(){initProduct();initCart();});});
   window.JANIKS_CART={add:add,read:readCart};
 })();

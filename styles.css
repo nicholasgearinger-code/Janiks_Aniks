@@ -7343,13 +7343,13 @@ body[data-collection="spring"] main.spring-collection-page .spring-collection-pa
 
 /* Summer collection — same stitched hero + white panel system as other
    collection hubs. Existing category appearance is intentionally
-   bypassed; the original Summer bunny sticker is displayed. */
+   bypassed; the original Summer sun sticker is displayed. */
 body[data-collection="summer"]{
   background:#fffaf2!important;
 }
 body[data-collection="summer"] main.inner-page.summer-collection-page{
   --summer-ink:#744d2a;
-  --summer-red:#f5c67e;
+  --summer-gold:#f5c67e;
   --summer-edge:#dc9e53;
   width:100%!important;
   max-width:none!important;

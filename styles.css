@@ -10934,3 +10934,39 @@ body:not(.admin-body) #site-sidebar .ja-search-view-all{
     grid-template-columns:repeat(3,minmax(0,1fr))!important;
   }
 }
+
+/* Compact centered collection banners, desktop only.
+   Preserve stitching, gradients, artwork, and the vertical composition. */
+@media(min-width:851px){
+  body:not(.admin-body) .page-main.mug-collection-page .mug-collection-hero,
+  body:not(.admin-body) .page-main.seasonal-collection-page .seasonal-collection-hero,
+  body:not(.admin-body) .page-main.plushie-collection-page .plushie-hero,
+  body:not(.admin-body) .page-main.figurine-collection-page .figurine-hero{
+    padding:clamp(19px,2.2vw,29px) clamp(22px,3vw,42px)!important;
+    gap:8px!important;
+    min-height:0!important;
+    height:auto!important;
+  }
+  body:not(.admin-body) .page-main.mug-collection-page .mug-collection-hero-sticker,
+  body:not(.admin-body) .page-main.seasonal-collection-page .seasonal-collection-hero-sticker,
+  body:not(.admin-body) .page-main.plushie-collection-page .plushie-hero-sticker,
+  body:not(.admin-body) .page-main.figurine-collection-page .figurine-hero-sticker{
+    width:clamp(145px,15vw,175px)!important;
+    max-width:175px!important;
+    height:auto!important;
+  }
+  body:not(.admin-body) .page-main.mug-collection-page .mug-collection-hero h1,
+  body:not(.admin-body) .page-main.seasonal-collection-page .seasonal-collection-hero h1,
+  body:not(.admin-body) .page-main.plushie-collection-page .plushie-hero h1,
+  body:not(.admin-body) .page-main.figurine-collection-page .figurine-hero h1{
+    font-size:clamp(32px,3.2vw,43px)!important;
+    line-height:1.13!important;
+  }
+  body:not(.admin-body) .page-main.mug-collection-page .mug-collection-hero p,
+  body:not(.admin-body) .page-main.seasonal-collection-page .seasonal-collection-hero p,
+  body:not(.admin-body) .page-main.plushie-collection-page .plushie-hero p,
+  body:not(.admin-body) .page-main.figurine-collection-page .figurine-hero p{
+    font-size:clamp(14px,1.25vw,16px)!important;
+    line-height:1.48!important;
+  }
+}

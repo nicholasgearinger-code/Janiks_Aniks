@@ -95,7 +95,7 @@
       nav.href=promotions[season].href;
       nav.dataset.featuredSeason=season;
       if(image && image.getAttribute('src')!==details.image)image.src=details.image;
-      if(label)label.textContent=details.title;
+      if(label)label.textContent=season==='christmas'?'Christmas':details.title;
     });
     if (link && description && banner) {
       if (season) {

@@ -6123,3 +6123,132 @@ body:has(>.gingham-strip + #site-sidebar + .figurine-collection-page){
       var(--nav-page-fill))!important;
   }
 }
+
+
+/* Figurines-inspired gradient system across storefront sections — Dec 2026.
+   Reuse its layered soft background + richer multi-stop hero + pale stitched
+   panels with each collection's own dominant sticker colors. No layout edits. */
+.page-main:is(.mug-collection-page,.plushie-collection-page,.figurine-collection-page,
+ .seasonal-collection-page,.payment-collection-page,.about-collection-page,
+ .contact-collection-page){
+  --ja-gradient-top:#fff9fc;
+  --ja-gradient-mid:#f7e8f2;
+  --ja-gradient-end:#fff1f7;
+  --ja-hero-a:#f5d9e9;
+  --ja-hero-b:#d8b9ef;
+  --ja-hero-c:#f6c3d7;
+  --ja-hero-edge:#c998cf;
+  --ja-panel-edge:#e3bedb;
+  --ja-panel-shadow:#f3dfea;
+  background:linear-gradient(180deg,var(--ja-gradient-top) 0%,
+    var(--ja-gradient-mid) 57%,var(--ja-gradient-end) 100%)!important;
+}
+.page-main.mug-collection-page{
+  --ja-gradient-top:#fffbf4;--ja-gradient-mid:#ffebdd;--ja-gradient-end:#fff3eb;
+  --ja-hero-a:#ffe4c7;--ja-hero-b:#f7c5ab;--ja-hero-c:#f2adad;
+  --ja-hero-edge:#d99a9b;--ja-panel-edge:#edc8b9;--ja-panel-shadow:#fae5d9;
+}
+.page-main.plushie-collection-page{
+  --ja-gradient-top:#f5fcf8;--ja-gradient-mid:#e3f4ec;--ja-gradient-end:#fff1f6;
+  --ja-hero-a:#dbf4e8;--ja-hero-b:#a8dcc5;--ja-hero-c:#f1c5d5;
+  --ja-hero-edge:#83bda8;--ja-panel-edge:#b9ddcf;--ja-panel-shadow:#e5f2eb;
+}
+.page-main.figurine-collection-page{
+  --ja-gradient-top:#fbf6ff;--ja-gradient-mid:#f4e9fa;--ja-gradient-end:#fff2f7;
+  --ja-hero-a:#ead9fb;--ja-hero-b:#d8b9ef;--ja-hero-c:#f6c3d7;
+  --ja-hero-edge:#c998cf;--ja-panel-edge:#e3bedb;--ja-panel-shadow:#f3dfea;
+}
+.page-main.seasonal-collection-page{
+  --ja-gradient-top:#f6fcf7;--ja-gradient-mid:#e1f2e8;--ja-gradient-end:#f3fbef;
+  --ja-hero-a:#ddf3df;--ja-hero-b:#a9d8bd;--ja-hero-c:#d5eecf;
+  --ja-hero-edge:#78ad91;--ja-panel-edge:#b5d8bf;--ja-panel-shadow:#e0f0e5;
+}
+.page-main.payment-collection-page{
+  --ja-gradient-top:#fffaf5;--ja-gradient-mid:#fff0d6;--ja-gradient-end:#fff6e8;
+  --ja-hero-a:#ffefbe;--ja-hero-b:#f5d17f;--ja-hero-c:#f4b9b9;
+  --ja-hero-edge:#d4aa59;--ja-panel-edge:#e8d2a3;--ja-panel-shadow:#f8e9c9;
+}
+.page-main.about-collection-page{
+  --ja-gradient-top:#fff9f7;--ja-gradient-mid:#fce8e8;--ja-gradient-end:#fff2eb;
+  --ja-hero-a:#ffe0d4;--ja-hero-b:#f1a7b2;--ja-hero-c:#f7c9b8;
+  --ja-hero-edge:#d99ba9;--ja-panel-edge:#efc9d0;--ja-panel-shadow:#f8e2e7;
+}
+body.contact-theme .page-main.contact-collection-page{
+  --ja-gradient-top:#fffbf8;--ja-gradient-mid:#f9eaf3;--ja-gradient-end:#fff0eb;
+  --ja-hero-a:#ffe5cf;--ja-hero-b:#f7c7a3;--ja-hero-c:#ddb5db;
+  --ja-hero-edge:#d7a5b9;--ja-panel-edge:#e7bfd8;--ja-panel-shadow:#f3e1ef;
+  background:linear-gradient(180deg,var(--ja-gradient-top),
+    var(--ja-gradient-mid) 57%,var(--ja-gradient-end))!important;
+}
+.page-main.mug-collection-page .mug-collection-hero,
+.page-main.plushie-collection-page .plushie-hero,
+.page-main.figurine-collection-page .figurine-hero,
+.page-main.seasonal-collection-page .seasonal-collection-hero,
+.page-main.payment-collection-page .payment-collection-hero,
+.page-main.about-collection-page .about-collection-hero,
+body.contact-theme .page-main.contact-collection-page .contact-collection-hero{
+  background:linear-gradient(140deg,var(--ja-hero-a) 0%,
+    var(--ja-hero-b) 54%,var(--ja-hero-c) 100%)!important;
+  border-color:var(--ja-hero-edge)!important;
+  box-shadow:0 7px 0 color-mix(in srgb,var(--ja-hero-edge) 37%,white),
+    0 15px 25px rgba(101,63,87,.12)!important;
+}
+.page-main.mug-collection-page > .mug-collection-shell > .standalone-section.shop-page,
+.page-main.plushie-collection-page .plushie-collection-panel,
+.page-main.figurine-collection-page .figurine-collection-panel,
+.page-main.seasonal-collection-page .standalone-section.seasonal-page > .seasonal.cream,
+.page-main.payment-collection-page > .payment-collection-shell > .payments-page,
+.page-main.about-collection-page .about-content,
+body.contact-theme .page-main.contact-collection-page .contact-wrap{
+  background:#fffefe!important;
+  border-color:var(--ja-panel-edge)!important;
+  box-shadow:0 6px 0 var(--ja-panel-shadow)!important;
+}
+/* Inner surfaces use a quiet matching wash, not a hard flat fill. */
+.page-main.about-collection-page :is(.about-story,.about-visit-panel),
+.page-main.payment-collection-page .payments-page > .pay.pink,
+body.contact-theme .page-main.contact-collection-page :is(.contact-info,.contact-panel){
+  background:linear-gradient(155deg,#fffdfd,
+    color-mix(in srgb,var(--ja-hero-a) 52%,white))!important;
+  border-color:var(--ja-panel-edge)!important;
+}
+/* Cart and account use the same layered rhythm with their own identities. */
+body main.inner-page.cart-page.cart-collection-page{
+  background:linear-gradient(180deg,#fff8fa 0%,#fce7f1 58%,#fff1f6 100%)!important;
+}
+body .cart-collection-page .cart-collection-hero{
+  background:linear-gradient(140deg,#fbd9e5 0%,#e78cab 54%,#f4bfd1 100%)!important;
+}
+body.customer-body .customer-main.account-collection-page{
+  background:linear-gradient(180deg,#fff9fc 0%,#f6e8f3 58%,#fff1f7 100%)!important;
+}
+body.customer-body .account-collection-page .account-collection-hero{
+  background:linear-gradient(140deg,#f7e0ef 0%,#e7c8dc 55%,#f5c2d5 100%)!important;
+}
+/* Home storytelling and discovery sections share the same family of subtle
+   three-stop gradients while retaining artwork, badges, and photo cards. */
+.page-main > .ja-story.ja-unified-intro{
+  background-image:linear-gradient(140deg,#fffaf6 0%,#fbe7ed 57%,#f1e7fa 100%)!important;
+}
+.page-main > .home-welcome{
+  background-image:linear-gradient(145deg,#fffaf1 0%,#ffe8e1 52%,#f8e3ee 100%)!important;
+}
+.page-main > .home-reviews.ja-stitched-reviews:not(.ja-sellers-section){
+  background-image:linear-gradient(145deg,#fff9fd 0%,#f7e4f1 55%,#eae6fb 100%)!important;
+}
+.page-main > .home-reviews.ja-sellers-section{
+  background-image:linear-gradient(145deg,#fffaf6 0%,#fcebdc 54%,#f7e1e9 100%)!important;
+}
+.page-main > .home-shortcut-banner.ja-stitched-banner{
+  background-image:linear-gradient(145deg,#fff8f6 0%,#f9e1e9 54%,#e9e3f7 100%)!important;
+}
+/* Shop by Color receives the same pastel layered discovery surface. */
+.page-main:has(> .color-page){
+  background:linear-gradient(180deg,#faf8ff,#eaeaff 58%,#fff2f9)!important;
+}
+.page-main > .color-page .color-browser,
+.page-main > .color-page .ja-color-discovery{
+  background-image:linear-gradient(145deg,#fffafd,#f0e8ff 55%,#e6f2ff)!important;
+}
+/* Honor original seasonal collection cards and dedicated holiday page art:
+   no selectors above target .season-card or category-specific hero designs. */

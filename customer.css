@@ -288,3 +288,23 @@ body.customer-body .account-collection-page .account-pickup-guide li span{
     grid-template-columns:1fr;gap:9px;
   }
 }
+
+
+/* Align My Account surfaces with the layered Figurines-style gradients. */
+body.customer-body main.customer-main.account-collection-page{
+  background:linear-gradient(180deg,#fff9fc 0%,#f6e8f3 58%,#fff1f7 100%)!important;
+}
+body.customer-body .account-collection-page .account-collection-hero{
+  background:linear-gradient(140deg,#f7e0ef 0%,#e7c8dc 55%,#f5c2d5 100%)!important;
+  border-color:#c69bb9!important;
+  box-shadow:0 7px 0 #efd6e7,0 15px 25px rgba(101,63,87,.12)!important;
+}
+body.customer-body .account-collection-page .account-content{
+  background:linear-gradient(150deg,#fffefe 0%,#fff9fc 100%)!important;
+  border-color:#e8c8dc!important;
+  box-shadow:0 6px 0 #f3e1ef!important;
+}
+body.customer-body .account-collection-page .customer-card{
+  background:linear-gradient(150deg,#fffefd 0%,#fff5fb 100%)!important;
+  border-color:#edcede!important;
+}

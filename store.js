@@ -25,7 +25,7 @@
     summer:{label:'Summer collection',image:'images/Janiks_Aniks_Summer_Sun_Sticker.png'},
     fall:{label:'Fall collection',image:'images/Kawaii%20Pumpkin%20with%20Pink%20Bow%20and%20Scarf.png'},
     halloween:{label:'Halloween collection',image:'images/IMG_5050.png'},
-    christmas:{label:'Christmas Collection',image:'images/IMG_6043.png'}
+    christmas:{label:'Christmas',image:'images/IMG_6043.png'}
   };
   function updateSeasonalNav(){
     var nav=document.querySelector('.main-nav [data-nav="fall"]');

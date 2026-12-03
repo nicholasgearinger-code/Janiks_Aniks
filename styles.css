@@ -11311,3 +11311,12 @@ body:not(.admin-body) #site-sidebar .ja-search-view-all{
     background:none!important;
   }
 }
+
+/* Statement Mugs: neutral boutique canvas across desktop and mobile.
+   Keep periwinkle only as a collection accent, consistent with other pages. */
+body[data-collection="statement"] main.inner-page,
+body[data-collection="statement"] main.inner-page.cream,
+body[data-collection="statement"]:has(#catalog-grid) main.inner-page{
+  background-color:#fff8f7!important;
+  background-image:linear-gradient(180deg,#fffaf8 0%,#fff4f2 55%,#fff8f6 100%)!important;
+}

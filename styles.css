@@ -11299,3 +11299,15 @@ body:not(.admin-body) #site-sidebar .ja-search-view-all{
     padding:clamp(24px,4vw,42px)!important;
   }
 }
+
+/* Desktop-only: remove ornamental ribbon bows from dropdown nav items.
+   Keep the embroidered borders, sticker images, hover animations and mobile. */
+@media (min-width:851px){
+  body:not(.admin-body) #site-sidebar .main-nav a[data-nav]:not([data-nav="cart"]):not([data-nav="account"])::after,
+  body:not(.admin-body) #site-sidebar .main-nav a[data-nav]:not([data-nav="cart"]):not([data-nav="account"]):nth-child(3n+2)::after,
+  body:not(.admin-body) #site-sidebar .main-nav a[data-nav]:not([data-nav="cart"]):not([data-nav="account"]):nth-child(3n)::after{
+    content:none!important;
+    display:none!important;
+    background:none!important;
+  }
+}

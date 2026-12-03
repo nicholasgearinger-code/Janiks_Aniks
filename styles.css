@@ -8992,3 +8992,27 @@ body[data-collection="halloween"] main.halloween-collection-page .halloween-hero
     max-width:84px!important;
   }
 }
+
+/* Seasonal sticker sizing: Fall and Halloween match Valentine, Spring and Summer.
+   Keep the shared card layout and artwork proportions at each breakpoint. */
+@media(min-width:851px){
+  .page-main .seasonal-page .seasonal-grid .season-card:is(.fall,.halloween) .season-artwork{
+    width:140px!important;
+    height:132px!important;
+    max-width:140px!important;
+  }
+}
+@media(min-width:391px) and (max-width:850px){
+  .page-main .seasonal-page .seasonal-grid .season-card:is(.fall,.halloween) .season-artwork{
+    width:84px!important;
+    height:91px!important;
+    max-width:84px!important;
+  }
+}
+@media(max-width:390px){
+  .page-main .seasonal-page .seasonal-grid .season-card:is(.fall,.halloween) .season-artwork{
+    width:72px!important;
+    height:78px!important;
+    max-width:72px!important;
+  }
+}

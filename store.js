@@ -257,20 +257,22 @@
       if(!results.childNodes.length){
         var empty=document.createElement('p');empty.className='ja-search-empty';empty.textContent='No matching products or collections yet.';results.appendChild(empty);
       }
+      var viewAll=row('View all results','search.html?q='+encodeURIComponent(query),'Search the entire shop');
+      viewAll.classList.add('ja-search-view-all');results.appendChild(viewAll);
       results.hidden=false;input.setAttribute('aria-expanded','true');
     }
     input.addEventListener('input',render);
     input.addEventListener('focus',render);
     form.addEventListener('submit',function(e){
       e.preventDefault();
-      var first=results.querySelector('a');
-      if(first)location.assign(first.href);
-      else render();
+      var query=input.value.trim();
+      if(query)location.assign('search.html?q='+encodeURIComponent(query));
+      else input.focus();
     });
     form.addEventListener('keydown',function(e){if(e.key==='Escape'){hide();input.blur();}});
     document.addEventListener('pointerdown',function(e){if(!form.contains(e.target))hide();});
     Promise.resolve(window.JANIKS_PRODUCTS_READY).then(function(){if(input.value)render();}).catch(function(){});
   }
-  document.addEventListener('DOMContentLoaded',function(){updateSeasonalNav();window.setInterval(updateSeasonalNav,60*60*1000);countVisit();countReferral();try{initNav();initHeaderSearch();}catch(e){console.warn('[Janiks] Navigation initialization failed',e);}updateBadges();Promise.resolve(window.JANIKS_PRODUCTS_READY).catch(function(){return [];}).then(function(){initProduct();initCart();});});
+  document.addEventListener('DOMContentLoaded',function(){updateSeasonalNav();window.setInterval(updateSeasonalNav,60*60*1000);countVisit();countReferral();try{initNav();}catch(e){console.warn('[Janiks] Navigation initialization failed',e);}try{initHeaderSearch();}catch(e){console.warn('[Janiks] Search initialization failed',e);}updateBadges();Promise.resolve(window.JANIKS_PRODUCTS_READY).catch(function(){return [];}).then(function(){initProduct();initCart();});});
   window.JANIKS_CART={add:add,read:readCart};
 })();

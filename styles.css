@@ -10754,3 +10754,22 @@ body:not(.admin-body) #site-sidebar .desktop-quick-links .desktop-quick-account 
     width:46px!important;height:46px!important;min-width:46px!important;min-height:46px!important;flex-basis:46px!important;
   }
 }
+
+/* True gap-centering: position search between the measured edges of Home and logo. */
+@media (min-width:851px) {
+  body:not(.admin-body) #site-sidebar>.ja-header-search {
+    position:absolute!important;
+    grid-column:auto!important;
+    grid-row:auto!important;
+    left:var(--ja-search-center,205px)!important;
+    top:50%!important;
+    right:auto!important;
+    bottom:auto!important;
+    transform:translate(-50%,-50%)!important;
+    width:var(--ja-search-width,190px)!important;
+    max-width:var(--ja-search-width,190px)!important;
+    min-width:0!important;
+    justify-self:auto!important;
+    align-self:auto!important;
+  }
+}

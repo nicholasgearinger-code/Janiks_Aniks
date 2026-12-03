@@ -60,7 +60,7 @@
     account.href='account.html';
     account.className='desktop-quick-account';
     account.setAttribute('aria-label','My Account');
-    account.innerHTML='<span aria-hidden="true" class="quick-icon">♡</span>';
+    account.innerHTML='<span aria-hidden="true" class="quick-icon quick-account-icon"><svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg" fill="none" aria-hidden="true"><path d="M16 27.1 5.3 16.6C-1 10.4 7.7 2.5 13.6 8.4L16 10.8l2.4-2.4c5.9-5.9 14.6 2 8.3 8.2L16 27.1Z" stroke="#5b4368" stroke-width="2.35" stroke-linecap="round" stroke-linejoin="round"/></svg></span>';
     var page=location.pathname.split('/').pop();
     if(page==='cart.html')cart.setAttribute('aria-current','page');
     if(page==='account.html')account.setAttribute('aria-current','page');

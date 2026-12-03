@@ -5877,3 +5877,64 @@ input.btn,
 @media(prefers-reduced-motion:reduce){
   .btn,.btn-primary{transition:none!important}
 }
+
+
+/* Figurines: palette sampled visually from the actual purple figurine sticker.
+   Lavender curls, pink bows/cherries, cream highlights and cocoa outlines.
+   The stitched layout, responsive behavior and navigation remain untouched. */
+body:has(>.gingham-strip + #site-sidebar + .figurine-collection-page){
+  background:#faf4ff!important;
+}
+.page-main.figurine-collection-page{
+  --figurine-ink:#633f57!important;
+  --figurine-edge:#c998cf!important;
+  --ja-cta:#a74772;
+  --ja-cta-hover:#883456;
+  background:linear-gradient(180deg,#fbf6ff 0%,#f4e9fa 58%,#fff2f7 100%)!important;
+}
+.page-main.figurine-collection-page .figurine-hero{
+  background:linear-gradient(140deg,#ead9fb 0%,#d8b9ef 54%,#f6c3d7 100%)!important;
+  border-color:#c998cf!important;
+  color:#633f57!important;
+  box-shadow:0 7px 0 #e9d7f2,0 15px 25px rgba(101,63,87,.13)!important;
+}
+.page-main.figurine-collection-page .figurine-eyebrow{
+  color:#855477!important;
+}
+.page-main.figurine-collection-page .figurine-hero-sticker{
+  filter:drop-shadow(0 8px 10px rgba(101,63,87,.16))!important;
+}
+.page-main.figurine-collection-page .figurine-hero :is(h1,p){
+  color:#633f57!important;
+}
+.page-main.figurine-collection-page .figurine-collection-panel{
+  background:#fffdfd!important;
+  border-color:#e3bedb!important;
+  box-shadow:0 6px 0 #f3dfea!important;
+  color:#633f57!important;
+}
+.page-main.figurine-collection-page .figurine-collection-panel :is(h2,h3){
+  color:#633f57!important;
+}
+.page-main.figurine-collection-page a.figurine-visit-link{
+  background:#a74772!important;
+  border-color:#a74772!important;
+  color:#fff!important;
+  box-shadow:0 4px 0 #e6b6c9!important;
+}
+.page-main.figurine-collection-page a.figurine-visit-link:is(:hover,:focus-visible){
+  background:#883456!important;
+  border-color:#883456!important;
+  color:#fff!important;
+}
+.page-main.figurine-collection-page a.figurine-visit-link:focus-visible{
+  outline:3px solid #633f57!important;
+  outline-offset:3px!important;
+}
+/* The Figurines navigation tile follows the same lilac, cherry and cocoa
+   accents as its sticker rather than the former jewel-purple palette. */
+#site-sidebar .main-nav a[data-nav="figurines"]{
+  --sticker-bg:#f4e7fb;
+  --sticker-edge:#d7aed9;
+  --sticker-ink:#633f57;
+}

@@ -8952,3 +8952,6 @@ body[data-collection="plain"]{
   --mug-style-primary:#e5ded5;--mug-style-edge:#bbafa4;
   --mug-style-ink:#56443d;--mug-style-wash:#f5eee7;--mug-style-soft:#e7dcd2;
 }
+
+/* Plain Mugs: same stitched collection card treatment as the other styles. */
+.page-main .shop-page .mug-style-grid .mug-style-card.plain{--mug-light:#e5ded5;--mug-border:#bbafa4;--mug-ink:#56443d;}

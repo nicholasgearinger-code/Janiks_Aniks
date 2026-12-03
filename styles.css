@@ -9198,3 +9198,72 @@ body[data-collection="halloween"] main.halloween-collection-page .halloween-hero
 @media(prefers-reduced-motion:reduce) and (min-width:851px){
   #site-sidebar .main-nav a[data-nav]{transition:none!important;}
 }
+
+/* Eleven-item desktop navigation: account is appended at runtime.
+   Keep every button in one continuous, evenly balanced row. */
+@media (min-width:851px) and (max-width:1399px){
+  #site-sidebar.top{
+    flex-wrap:wrap!important;
+    justify-content:center!important;
+    gap:5px!important;
+    padding:9px clamp(9px,1.3vw,18px) 12px!important;
+  }
+  #site-sidebar>.main-nav{
+    display:grid!important;
+    grid-template-columns:repeat(11,minmax(0,1fr))!important;
+    flex:0 0 100%!important;
+    width:100%!important;
+    min-width:0!important;
+    justify-content:stretch!important;
+    align-content:center!important;
+    align-items:stretch!important;
+    gap:clamp(2px,.45vw,6px)!important;
+    margin:0!important;
+    padding:0!important;
+    overflow:visible!important;
+  }
+  #site-sidebar .main-nav a[data-nav]{
+    box-sizing:border-box!important;
+    display:flex!important;
+    width:100%!important;
+    min-width:0!important;
+    min-height:43px!important;
+    padding:7px 3px!important;
+    gap:2px!important;
+    font-size:clamp(10px,1.08vw,14px)!important;
+    line-height:1.1!important;
+    white-space:normal!important;
+    overflow-wrap:normal!important;
+    text-align:center!important;
+    align-self:stretch!important;
+    justify-content:center!important;
+  }
+  #site-sidebar .main-nav a[data-nav] > span:not(.cart-count){
+    min-width:0!important;
+    text-wrap:balance;
+  }
+  #site-sidebar .main-nav a[data-nav="cart"]{
+    gap:1px!important;
+  }
+  #site-sidebar .main-nav .cart-count{
+    min-width:14px!important;
+    margin-left:0!important;
+    padding:1px 2px!important;
+    font-size:10px!important;
+  }
+}
+@media(min-width:1400px){
+  #site-sidebar.top{flex-wrap:nowrap!important;}
+  #site-sidebar>.main-nav{
+    display:flex!important;
+    flex-wrap:nowrap!important;
+    justify-content:space-between!important;
+    gap:clamp(4px,.5vw,9px)!important;
+  }
+  #site-sidebar .main-nav a[data-nav]{
+    flex:0 1 auto!important;
+    padding:9px clamp(7px,.75vw,13px)!important;
+    font-size:clamp(12px,.95vw,16px)!important;
+    white-space:nowrap!important;
+  }
+}

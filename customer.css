@@ -308,3 +308,8 @@ body.customer-body .account-collection-page .customer-card{
   background:linear-gradient(150deg,#fffefd 0%,#fff5fb 100%)!important;
   border-color:#edcede!important;
 }
+
+/* Tonal lilac-rose account hero: shades of one hue, not mixed pink/purple. */
+body.customer-body .account-collection-page .account-collection-hero{
+  background:linear-gradient(140deg,#f1e2ec 0%,#e7c8dc 54%,#dac0d2 100%)!important;
+}

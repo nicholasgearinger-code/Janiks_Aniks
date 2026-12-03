@@ -8776,3 +8776,42 @@ body[data-collection] main.mug-style-collection-page .mug-style-collection-panel
 .page-main .shop-page .mug-style-grid .mug-style-card .text-link{
   background:var(--mug-ink)!important;color:#fff!important;
 }
+
+
+/* Shop Mugs / Shop by Style — cool periwinkle backdrop creates a clear
+   visual break from the peach hero and white Featured Collections panel.
+   Individual style stickers, colors, links and card stitching stay intact. */
+.page-main.mug-collection-page .shop-page > .mug-style-section{
+  box-sizing:border-box!important;
+  width:100%!important;
+  max-width:100%!important;
+  margin:0 auto clamp(24px,4vw,38px)!important;
+  padding:clamp(22px,3vw,35px) clamp(14px,2.5vw,28px)!important;
+  background-color:#eaf0fd!important;
+  background-image:linear-gradient(145deg,#f3f6ff 0%,#e5edfb 62%,#e9e8fb 100%)!important;
+  border:2px solid #c8d3ed!important;
+  border-radius:24px!important;
+  box-shadow:0 5px 0 #e0e6f5!important;
+}
+.page-main.mug-collection-page .shop-page .mug-style-intro .mug-style-kicker{
+  color:#6b639a!important;
+}
+.page-main.mug-collection-page .shop-page .mug-style-intro #mug-style-heading{
+  color:#44466f!important;
+}
+.page-main.mug-collection-page .shop-page .mug-style-intro > p{
+  color:#555a7b!important;
+}
+.page-main.mug-collection-page .shop-page .mug-style-intro .mug-style-rule{
+  color:#8b8db9!important;
+}
+.page-main.mug-collection-page .shop-page .mug-style-intro .mug-style-rule::before,
+.page-main.mug-collection-page .shop-page .mug-style-intro .mug-style-rule::after{
+  background:#bcc9e8!important;
+}
+@media(max-width:640px){
+  .page-main.mug-collection-page .shop-page > .mug-style-section{
+    padding:19px 12px 22px!important;
+    border-radius:19px!important;
+  }
+}

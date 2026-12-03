@@ -6611,3 +6611,34 @@ body:has(>.gingham-strip + #site-sidebar + .plushie-collection-page){
   color:#fff9f5!important;
   opacity:1!important;
 }
+
+
+/* Quiet collection index badges (01–06) so stickers and names lead. */
+.page-main .home-shortcuts a[href] > span:not(.ja-home-bow):not(.ja-home-sparkle){
+  min-width:27px!important;
+  min-height:20px!important;
+  padding:2px 7px!important;
+  font-size:10px!important;
+  font-weight:700!important;
+  letter-spacing:.02em!important;
+  background:color-mix(in srgb,var(--home-card-base,#fff) 28%,white)!important;
+  border:1px solid rgba(255,255,255,.72)!important;
+  color:var(--home-card-ink,#763d55)!important;
+  opacity:.78;
+  box-shadow:none!important;
+}
+@media(max-width:650px){
+  .page-main .home-shortcuts a[href] > span:not(.ja-home-bow):not(.ja-home-sparkle){
+    min-width:25px!important;
+    min-height:19px!important;
+    padding:1px 7px!important;
+    font-size:10px!important;
+  }
+}
+/* The featured Christmas tile needs an ivory badge for legibility. */
+.page-main .home-shortcuts a#home-featured-season:is([data-featured-season="christmas"],:not([data-featured-season])) > span:not(.ja-home-bow):not(.ja-home-sparkle){
+  background:#fff0ec!important;
+  border-color:#fff8f1!important;
+  color:#8f203c!important;
+  opacity:.92;
+}

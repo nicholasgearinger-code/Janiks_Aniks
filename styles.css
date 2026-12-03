@@ -10476,3 +10476,38 @@ body:not(.admin-body) #site-sidebar .desktop-quick-links .desktop-quick-account 
   body:not(.admin-body) #site-sidebar>.header-wordmark::before,
   body:not(.admin-body) #site-sidebar>.header-wordmark::after {content:none!important;}
 }
+
+/* Desktop spacing-only pass: put width into the actual wordmark instead of
+   ornamental rails. Preserve mobile proportions and the existing quick links. */
+@media(min-width:851px){
+  body:not(.admin-body) #site-sidebar.top{
+    padding-inline:clamp(18px,2.4vw,38px)!important;
+    column-gap:12px!important;
+  }
+  body:not(.admin-body) #site-sidebar>.header-wordmark{
+    width:clamp(300px,40vw,550px)!important;
+    max-width:calc(100% - 340px)!important;
+    height:82px!important;
+    min-height:0!important;
+    pointer-events:none!important;
+  }
+  body:not(.admin-body) #site-sidebar>.header-wordmark img{
+    width:100%!important;
+    height:100%!important;
+    max-height:82px!important;
+    object-fit:contain!important;
+  }
+  body:not(.admin-body) #site-sidebar>.header-wordmark::before,
+  body:not(.admin-body) #site-sidebar>.header-wordmark::after{
+    content:none!important;
+    display:none!important;
+  }
+}
+@media(min-width:851px) and (max-width:1050px){
+  body:not(.admin-body) #site-sidebar>.header-wordmark{
+    width:clamp(285px,37vw,410px)!important;
+    max-width:calc(100% - 315px)!important;
+    height:72px!important;
+  }
+  body:not(.admin-body) #site-sidebar>.header-wordmark img{max-height:72px!important;}
+}

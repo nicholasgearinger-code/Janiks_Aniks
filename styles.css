@@ -10242,3 +10242,18 @@ body[data-collection="halloween"] main.halloween-collection-page .halloween-hero
     height:44px!important;
   }
 }
+
+/* Shared vector cart icon: stable colors on all platforms and viewports. */
+body:not(.admin-body) #site-sidebar .desktop-quick-links .quick-cart-icon {
+  display:inline-flex!important;
+  align-items:center!important;
+  justify-content:center!important;
+  line-height:1!important;
+}
+body:not(.admin-body) #site-sidebar .desktop-quick-links .quick-cart-icon svg {
+  display:block!important;
+  width:70%!important;
+  height:70%!important;
+  overflow:visible!important;
+  flex:none!important;
+}

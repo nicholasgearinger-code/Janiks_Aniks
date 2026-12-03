@@ -46,7 +46,7 @@
     spring: { title: 'Spring Collection', description: 'Fresh colors and cheerful favorites', image: 'images/Janiks_Aniks_Spring_Bunny_Sticker.png' },
     summer: { title: 'Summer Collection', description: 'Sunny treats and playful treasures', image: 'images/Janiks_Aniks_Summer_Sun_Sticker.png' },
     fall: { title: 'Fall Collection', description: 'Cozy autumn favorites', image: 'images/Kawaii%20Pumpkin%20with%20Pink%20Bow%20and%20Scarf.png' },
-    halloween: { title: 'Halloween Collection', description: 'Spooky-cute surprises and little treats', image: 'images/IMG_5050.png' },
+    halloween: { title: 'Halloween Collection', description: 'Spooky-cute surprises and little treats', image: 'images/halloween-lavender-pumpkin.webp' },
     christmas: { title: 'Christmas Collection', description: 'Festive gifts and holiday favorites', image: 'images/IMG_6043.png' }
   };
 

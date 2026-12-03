@@ -24,7 +24,7 @@
     spring:{label:'Spring collection',image:'images/Janiks_Aniks_Spring_Bunny_Sticker.png'},
     summer:{label:'Summer collection',image:'images/Janiks_Aniks_Summer_Sun_Sticker.png'},
     fall:{label:'Fall collection',image:'images/Kawaii%20Pumpkin%20with%20Pink%20Bow%20and%20Scarf.png'},
-    halloween:{label:'Halloween collection',image:'images/IMG_5050.png'},
+    halloween:{label:'Halloween collection',image:'images/halloween-lavender-pumpkin.webp'},
     christmas:{label:'Christmas',image:'images/IMG_6043.png'}
   };
   function updateSeasonalNav(){

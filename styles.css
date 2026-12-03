@@ -8542,3 +8542,63 @@ body.customer-body .account-collection-page .customer-card :is(button[type="subm
 body.customer-body .account-collection-page .customer-card :is(button[type="submit"],.customer-tabs button.active):is(:hover,:focus-visible){
   background:#5b4368!important;border-color:#5b4368!important;
 }
+
+
+/* Contact coral-rose: deliberately separate from Shop Mugs' peach.
+   Matching hue on the mobile/desktop nav and the complete contact page. */
+#site-sidebar .main-nav a[data-nav="contact"]{
+  --nav-hero-mid:#e6a09c;
+  --nav-page-edge:#c77880;
+  --nav-page-ink:#703b49;
+}
+body.contact-theme .page-main.contact-collection-page{
+  --contact-ink:#703b49!important;
+  --contact-edge:#c77880!important;
+  --ja-hero-b:#e6a09c!important;
+  --ja-hero-edge:#c77880!important;
+  --ja-panel-edge:#e8bcc0!important;
+  --ja-panel-shadow:#f6dfe2!important;
+  --ja-cta:#954d5c;
+  --ja-cta-hover:#773a4b;
+  background:linear-gradient(180deg,#fff9f9 0%,#f9e4e6 58%,#fff2f3 100%)!important;
+}
+body.contact-theme .page-main.contact-collection-page .contact-collection-hero{
+  background:linear-gradient(140deg,
+    color-mix(in srgb,#e6a09c 80%,white) 0%,
+    #e6a09c 54%,
+    color-mix(in srgb,#e6a09c 94%,black) 100%)!important;
+  border-color:#c77880!important;
+  box-shadow:0 7px 0 #f3d5da,0 15px 25px rgba(112,59,73,.12)!important;
+  color:#703b49!important;
+}
+body.contact-theme .page-main.contact-collection-page .contact-collection-hero :is(h1,p,.contact-collection-eyebrow){
+  color:#703b49!important;
+}
+body.contact-theme .page-main.contact-collection-page .contact-wrap{
+  border-color:#e8bcc0!important;
+  box-shadow:0 6px 0 #f6dfe2!important;
+}
+body.contact-theme .page-main.contact-collection-page :is(.contact-info,.contact-panel){
+  background:linear-gradient(155deg,#fff,#fff0f1)!important;
+  border-color:#e8bcc0!important;
+  color:#703b49!important;
+}
+body.contact-theme .page-main.contact-collection-page :is(.contact-info h2,.contact-panel h2,.contact-info p,.contact-heart,.contact-panel label){
+  color:#703b49!important;
+}
+body.contact-theme .page-main.contact-collection-page .contact-panel :is(input,select,textarea){
+  border-color:#d8a5ad!important;
+  color:#703b49!important;
+}
+body.contact-theme .page-main.contact-collection-page .contact-panel :is(input,select,textarea):focus-visible{
+  outline-color:#954d5c!important;
+}
+body.contact-theme .page-main.contact-collection-page #contact-submit{
+  background:#954d5c!important;
+  border-color:#954d5c!important;
+  color:#fff!important;
+}
+body.contact-theme .page-main.contact-collection-page #contact-submit:not(:disabled):is(:hover,:focus-visible){
+  background:#773a4b!important;
+  border-color:#773a4b!important;
+}

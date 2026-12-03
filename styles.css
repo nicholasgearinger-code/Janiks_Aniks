@@ -10218,3 +10218,27 @@ body[data-collection="halloween"] main.halloween-collection-page .halloween-hero
     width:38px!important;min-width:38px!important;height:40px!important;min-height:40px!important;
   }
 }
+
+/* Mobile Home-button balance: restore a stronger cherry tile without crowding actions. */
+@media (max-width:850px) {
+  body:not(.admin-body) #site-sidebar.top {
+    grid-template-columns:48px minmax(0,1fr) auto 40px!important;
+    column-gap:6px!important;
+  }
+  body:not(.admin-body) #site-sidebar>a.brand {
+    width:48px!important;
+    max-width:48px!important;
+    height:48px!important;
+  }
+}
+@media (max-width:390px) {
+  body:not(.admin-body) #site-sidebar.top {
+    grid-template-columns:44px minmax(0,1fr) auto 38px!important;
+    column-gap:4px!important;
+  }
+  body:not(.admin-body) #site-sidebar>a.brand {
+    width:44px!important;
+    max-width:44px!important;
+    height:44px!important;
+  }
+}

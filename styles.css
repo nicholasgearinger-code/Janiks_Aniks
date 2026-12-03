@@ -10275,3 +10275,66 @@ body:not(.admin-body) #site-sidebar .desktop-quick-links a::before {
     height:36px!important;
   }
 }
+
+/* Unified header action geometry: Cart, Account and Menu share one silhouette
+   on desktop and mobile; mobile's pink menu appearance is the source of truth. */
+body:not(.admin-body) #site-sidebar .desktop-quick-links a,
+body:not(.admin-body) #site-sidebar>.nav-toggle{
+  box-sizing:border-box!important;
+  aspect-ratio:1 / 1!important;
+  border-radius:14px!important;
+  border-width:2px!important;
+  border-style:solid!important;
+  padding:0!important;
+  display:inline-flex!important;
+  align-items:center!important;
+  justify-content:center!important;
+}
+body:not(.admin-body) #site-sidebar>.nav-toggle{
+  flex:none!important;
+  border-color:#dfa2b9!important;
+  background:linear-gradient(145deg,#fff1f5,#f9d7e1)!important;
+  box-shadow:0 4px 0 #e9bdcc,0 7px 13px rgba(94,29,52,.12)!important;
+  color:#74344e!important;
+  font-size:26px!important;
+}
+@media(min-width:851px){
+  body:not(.admin-body) #site-sidebar .desktop-quick-links a,
+  body:not(.admin-body) #site-sidebar>.nav-toggle{
+    width:52px!important;
+    height:52px!important;
+    min-width:52px!important;
+    min-height:52px!important;
+    flex-basis:52px!important;
+    border-radius:15px!important;
+  }
+}
+@media(max-width:850px){
+  body:not(.admin-body) #site-sidebar .desktop-quick-links a,
+  body:not(.admin-body) #site-sidebar>.nav-toggle{
+    width:40px!important;
+    height:40px!important;
+    min-width:40px!important;
+    min-height:40px!important;
+    flex-basis:40px!important;
+    border-radius:12px!important;
+  }
+  body:not(.admin-body) #site-sidebar>.nav-toggle{
+    font-size:23px!important;
+    box-shadow:0 3px 0 #e9bdcc!important;
+  }
+}
+@media(max-width:390px){
+  body:not(.admin-body) #site-sidebar.top{
+    grid-template-columns:44px minmax(0,1fr) auto 36px!important;
+  }
+  body:not(.admin-body) #site-sidebar .desktop-quick-links a,
+  body:not(.admin-body) #site-sidebar>.nav-toggle{
+    width:36px!important;
+    height:36px!important;
+    min-width:36px!important;
+    min-height:36px!important;
+    flex-basis:36px!important;
+    border-radius:11px!important;
+  }
+}

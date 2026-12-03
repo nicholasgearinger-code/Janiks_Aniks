@@ -8260,3 +8260,65 @@ body[data-collection="halloween"] main.halloween-collection-page .halloween-coll
     border-color:var(--nav-page-edge)!important;
   }
 }
+
+
+/* Navigation palette refinement — quieter supporting colors that frame the
+   six homepage-matched collection hues instead of competing with them.
+   Keep tonal gradients, illustrated stickers, shared stitching and season rotation. */
+#site-sidebar .main-nav a[data-nav="payments"]{
+  --nav-hero-mid:#e9d5a7;
+  --nav-page-edge:#c9ac70;
+  --nav-page-ink:#634a27;
+}
+#site-sidebar .main-nav a[data-nav="visit"]{
+  --nav-hero-mid:#b5d7c7;
+  --nav-page-edge:#84b49f;
+  --nav-page-ink:#315a4c;
+}
+#site-sidebar .main-nav a[data-nav="contact"]{
+  --nav-hero-mid:#efc4ac;
+  --nav-page-edge:#d4a085;
+  --nav-page-ink:#704534;
+}
+#site-sidebar .main-nav a[data-nav="cart"]{
+  --nav-hero-mid:#bad2ec;
+  --nav-page-edge:#89acd0;
+  --nav-page-ink:#2e5073;
+}
+#site-sidebar .main-nav a[data-nav="account"]{
+  --nav-hero-mid:#d9c9e1;
+  --nav-page-edge:#b69ac4;
+  --nav-page-ink:#5b4368;
+}
+/* Consistent softer saturation and clear text: applies on all breakpoints and
+   interaction states so older overrides cannot bring back harsh colors. */
+#site-sidebar .main-nav a:is([data-nav="payments"],[data-nav="visit"],
+  [data-nav="contact"],[data-nav="cart"],[data-nav="account"]),
+#site-sidebar .main-nav a:is([data-nav="payments"],[data-nav="visit"],
+  [data-nav="contact"],[data-nav="cart"],[data-nav="account"]):is(:hover,:focus-visible,[aria-current="page"]){
+  --sticker-bg:var(--nav-hero-mid);
+  --sticker-edge:var(--nav-page-edge);
+  --sticker-ink:var(--nav-page-ink);
+  background-color:var(--nav-hero-mid)!important;
+  background-image:linear-gradient(140deg,
+    color-mix(in srgb,var(--nav-hero-mid) 80%,white),
+    var(--nav-hero-mid) 54%,
+    color-mix(in srgb,var(--nav-hero-mid) 94%,black))!important;
+  border-color:var(--nav-page-edge)!important;
+  color:var(--nav-page-ink)!important;
+}
+#site-sidebar .main-nav a:is([data-nav="payments"],[data-nav="visit"],
+  [data-nav="contact"],[data-nav="cart"],[data-nav="account"]) > span:not(.cart-count){
+  color:var(--nav-page-ink)!important;
+}
+@media(max-width:850px){
+  #site-sidebar .main-nav a:is([data-nav="payments"],[data-nav="visit"],
+    [data-nav="contact"],[data-nav="cart"],[data-nav="account"]){
+    background-color:var(--nav-hero-mid)!important;
+    background-image:linear-gradient(140deg,
+      color-mix(in srgb,var(--nav-hero-mid) 80%,white),
+      var(--nav-hero-mid) 54%,
+      color-mix(in srgb,var(--nav-hero-mid) 94%,black))!important;
+    border-color:var(--nav-page-edge)!important;
+  }
+}

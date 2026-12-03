@@ -9126,3 +9126,75 @@ body[data-collection="halloween"] main.halloween-collection-page .halloween-hero
     transition:none!important;
   }
 }
+
+/* Desktop/mobile visual parity: boutique stitched buttons without desktop sticker images.
+   Uses the exact per-collection palette already shared with mobile navigation. */
+@media (min-width:851px){
+  #site-sidebar .main-nav a[data-nav]{
+    position:relative!important;
+    isolation:isolate!important;
+    overflow:visible!important;
+    min-height:43px!important;
+    padding:9px clamp(9px,.9vw,15px)!important;
+    border:2px solid var(--nav-page-edge)!important;
+    border-radius:15px!important;
+    font-family:Georgia,'Times New Roman',serif!important;
+    font-weight:700!important;
+    font-size:clamp(13px,1.02vw,17px)!important;
+    letter-spacing:-.02em!important;
+    line-height:1.1!important;
+    text-shadow:0 1px 0 rgba(255,255,255,.35)!important;
+    box-shadow:0 5px 0 color-mix(in srgb,var(--nav-page-edge) 66%,white),
+      0 9px 14px rgba(84,31,53,.12)!important;
+    transition:transform .19s ease,box-shadow .19s ease,filter .19s ease!important;
+  }
+  #site-sidebar .main-nav a[data-nav]::before,
+  #site-sidebar .main-nav a[data-nav][aria-current="page"]::before{
+    content:""!important;
+    display:block!important;
+    position:absolute!important;
+    inset:5px!important;
+    width:auto!important;
+    height:auto!important;
+    border:1.5px dashed rgba(255,255,255,.9)!important;
+    border-radius:9px!important;
+    background:none!important;
+    opacity:1!important;
+    pointer-events:none!important;
+    transform:none!important;
+    z-index:0!important;
+  }
+  #site-sidebar .main-nav a[data-nav]::after,
+  #site-sidebar .main-nav a[data-nav]:nth-child(3n+2)::after,
+  #site-sidebar .main-nav a[data-nav]:nth-child(3n)::after{
+    content:none!important;
+    display:none!important;
+  }
+  #site-sidebar .main-nav a[data-nav] > span:not(.cart-count){
+    position:relative!important;
+    z-index:1!important;
+    font:inherit!important;
+    letter-spacing:inherit!important;
+    text-shadow:inherit!important;
+  }
+  #site-sidebar .main-nav a[data-nav]:is(:hover,:focus-visible){
+    transform:translateY(-3px)!important;
+    filter:brightness(1.035)!important;
+    box-shadow:0 8px 0 color-mix(in srgb,var(--nav-page-edge) 66%,white),
+      0 14px 20px rgba(84,31,53,.16)!important;
+  }
+  #site-sidebar .main-nav a[data-nav]:active{
+    transform:translateY(1px)!important;
+    box-shadow:0 2px 0 var(--nav-page-edge)!important;
+  }
+}
+@media(min-width:851px) and (max-width:1250px){
+  #site-sidebar .main-nav a[data-nav]{
+    min-height:41px!important;
+    padding:8px 11px!important;
+    font-size:15px!important;
+  }
+}
+@media(prefers-reduced-motion:reduce) and (min-width:851px){
+  #site-sidebar .main-nav a[data-nav]{transition:none!important;}
+}

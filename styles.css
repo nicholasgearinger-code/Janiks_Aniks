@@ -5730,7 +5730,7 @@ body:has(>.gingham-strip + #site-sidebar + .plushie-collection-page){background:
 #site-sidebar .main-nav a[data-nav="home"]{
   --sticker-bg:#ffebf0;--sticker-edge:#dfa2b8;--sticker-ink:#783b56;
 }
-#site-sidebar .main-nav a[data-nav="mugs"]{
+#site-sidebar .main-nav a[data-nav="shop"]{
   --sticker-bg:#ffeddf;--sticker-edge:#e4b7a3;--sticker-ink:#754b48;
 }
 #site-sidebar .main-nav a[data-nav="statement"]{

@@ -8778,8 +8778,8 @@ body[data-collection] main.mug-style-collection-page .mug-style-collection-panel
 }
 
 
-/* Shop Mugs / Shop by Style — cool periwinkle backdrop creates a clear
-   visual break from the peach hero and white Featured Collections panel.
+/* Shop Mugs / Shop by Style — warm peach backdrop matching the homepage creates a cohesive
+   color story with the homepage and white Featured Collections panel.
    Individual style stickers, colors, links and card stitching stay intact. */
 .page-main.mug-collection-page .shop-page > .mug-style-section{
   box-sizing:border-box!important;
@@ -8787,27 +8787,27 @@ body[data-collection] main.mug-style-collection-page .mug-style-collection-panel
   max-width:100%!important;
   margin:0 auto clamp(24px,4vw,38px)!important;
   padding:clamp(22px,3vw,35px) clamp(14px,2.5vw,28px)!important;
-  background-color:#eaf0fd!important;
-  background-image:linear-gradient(145deg,#f3f6ff 0%,#e5edfb 62%,#e9e8fb 100%)!important;
-  border:2px solid #c8d3ed!important;
+  background-color:#ffe8e1!important;
+  background-image:linear-gradient(145deg,#fff5ed 0%,#ffe8e1 55%,#f6dad1 100%)!important;
+  border:2px solid #e9b5ac!important;
   border-radius:24px!important;
-  box-shadow:0 5px 0 #e0e6f5!important;
+  box-shadow:0 5px 0 #f4d8d0!important;
 }
 .page-main.mug-collection-page .shop-page .mug-style-intro .mug-style-kicker{
-  color:#6b639a!important;
+  color:#865457!important;
 }
 .page-main.mug-collection-page .shop-page .mug-style-intro #mug-style-heading{
-  color:#44466f!important;
+  color:#6c3e43!important;
 }
 .page-main.mug-collection-page .shop-page .mug-style-intro > p{
-  color:#555a7b!important;
+  color:#785d60!important;
 }
 .page-main.mug-collection-page .shop-page .mug-style-intro .mug-style-rule{
-  color:#8b8db9!important;
+  color:#b9777b!important;
 }
 .page-main.mug-collection-page .shop-page .mug-style-intro .mug-style-rule::before,
 .page-main.mug-collection-page .shop-page .mug-style-intro .mug-style-rule::after{
-  background:#bcc9e8!important;
+  background:#edc2b5!important;
 }
 @media(max-width:640px){
   .page-main.mug-collection-page .shop-page > .mug-style-section{

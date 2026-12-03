@@ -9843,3 +9843,86 @@ body[data-collection="halloween"] main.halloween-collection-page .halloween-hero
 @media(prefers-reduced-motion:reduce) and (min-width:851px){
   #site-sidebar .desktop-quick-links a,#site-sidebar>.nav-toggle{transition:none!important;}
 }
+
+/* Desktop mega-dropdown: all nine shopping/information links visible together.
+   Use the wide open space under the header instead of a tall right-hand list.
+   Small-screen mobile dropdown is left untouched. */
+@media (min-width:851px){
+  body:not(.admin-body) #site-sidebar>.main-nav{
+    left:50%!important;
+    right:auto!important;
+    top:calc(100% + 8px)!important;
+    bottom:auto!important;
+    transform:translateX(-50%)!important;
+    width:min(930px,calc(100vw - 42px))!important;
+    max-width:calc(100vw - 42px)!important;
+    max-height:calc(100dvh - 120px)!important;
+    height:auto!important;
+    grid-template-columns:repeat(3,minmax(0,1fr))!important;
+    grid-template-rows:none!important;
+    grid-auto-rows:minmax(86px,auto)!important;
+    grid-auto-flow:row!important;
+    align-content:start!important;
+    align-items:stretch!important;
+    gap:12px!important;
+    padding:17px!important;
+    overflow-y:auto!important;
+    overflow-x:hidden!important;
+  }
+  body:not(.admin-body) #site-sidebar>.main-nav.is-open{
+    display:grid!important;
+    visibility:visible!important;
+    opacity:1!important;
+    pointer-events:auto!important;
+  }
+  body:not(.admin-body) #site-sidebar>.main-nav a[data-nav]:not([data-nav="cart"]):not([data-nav="account"]){
+    grid-area:auto!important;
+    grid-row:auto!important;
+    grid-column:auto!important;
+    align-self:stretch!important;
+    flex:none!important;
+    width:100%!important;
+    min-width:0!important;
+    max-width:100%!important;
+    min-height:86px!important;
+    height:auto!important;
+    margin:0!important;
+    padding:10px 13px!important;
+    gap:12px!important;
+    font-size:clamp(17px,1.6vw,22px)!important;
+    line-height:1.15!important;
+    white-space:normal!important;
+    text-align:left!important;
+  }
+  body:not(.admin-body) #site-sidebar>.main-nav a[data-nav]:not([data-nav="cart"]):not([data-nav="account"]) img.nav-sticker,
+  body:not(.admin-body) #site-sidebar>.main-nav a[data-nav]:not([data-nav="cart"]):not([data-nav="account"]) img.figurines-nav-sticker{
+    display:block!important;
+    width:58px!important;
+    height:58px!important;
+    min-width:58px!important;
+    max-width:58px!important;
+    flex:0 0 58px!important;
+  }
+  body:not(.admin-body) #site-sidebar>.main-nav a[data-nav="cart"],
+  body:not(.admin-body) #site-sidebar>.main-nav a[data-nav="account"]{display:none!important;}
+}
+@media (min-width:851px) and (max-width:1100px){
+  body:not(.admin-body) #site-sidebar>.main-nav{
+    width:calc(100vw - 34px)!important;
+    max-width:calc(100vw - 34px)!important;
+    grid-auto-rows:minmax(74px,auto)!important;
+    gap:9px!important;
+    padding:12px!important;
+  }
+  body:not(.admin-body) #site-sidebar>.main-nav a[data-nav]:not([data-nav="cart"]):not([data-nav="account"]){
+    min-height:74px!important;
+    padding:8px 10px!important;
+    font-size:clamp(15px,1.65vw,19px)!important;
+    gap:9px!important;
+  }
+  body:not(.admin-body) #site-sidebar>.main-nav a[data-nav]:not([data-nav="cart"]):not([data-nav="account"]) img.nav-sticker,
+  body:not(.admin-body) #site-sidebar>.main-nav a[data-nav]:not([data-nav="cart"]):not([data-nav="account"]) img.figurines-nav-sticker{
+    width:48px!important;height:48px!important;
+    min-width:48px!important;max-width:48px!important;flex-basis:48px!important;
+  }
+}

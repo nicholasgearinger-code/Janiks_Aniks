@@ -8968,3 +8968,27 @@ body[data-collection="plain"]{
 }
 .page-main .home-welcome .home-shortcuts a[href="category.html?category=plain"] strong{color:#56443d!important;}
 
+
+/* Halloween lavender pumpkin: slightly larger, closer to the original hero sticker. */
+body[data-collection="halloween"] main.halloween-collection-page .halloween-hero-sticker{
+  width:clamp(185px,27vw,260px)!important;
+  max-width:88%!important;
+}
+@media(max-width:640px){
+  body[data-collection="halloween"] main.halloween-collection-page .halloween-hero-sticker{
+    width:clamp(185px,57vw,242px)!important;
+    max-width:88%!important;
+  }
+}
+.page-main .seasonal-page .seasonal-grid .season-card.halloween .season-artwork{
+  width:98px!important;
+  height:106px!important;
+  max-width:98px!important;
+}
+@media(max-width:560px){
+  .page-main .seasonal-page .seasonal-grid .season-card.halloween .season-artwork{
+    width:84px!important;
+    height:92px!important;
+    max-width:84px!important;
+  }
+}

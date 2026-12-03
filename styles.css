@@ -10984,3 +10984,57 @@ body:not(.admin-body) #site-sidebar .ja-search-view-all{
     align-self:center!important;
   }
 }
+
+/* Match desktop page content width to the 900px centered collection banner.
+   Keep outer shell fluid, with tighter, balanced panels and readable cards. */
+@media(min-width:851px){
+  body:not(.admin-body) .page-main.mug-collection-page .mug-breadcrumb,
+  body:not(.admin-body) .page-main.seasonal-collection-page .seasonal-breadcrumb,
+  body:not(.admin-body) .page-main.plushie-collection-page .plushie-breadcrumb,
+  body:not(.admin-body) .page-main.figurine-collection-page .figurine-breadcrumb{
+    box-sizing:border-box!important;
+    width:min(100%,900px)!important;
+    max-width:900px!important;
+    margin-inline:auto!important;
+    align-self:center!important;
+  }
+  body:not(.admin-body) .page-main.mug-collection-page > .mug-collection-shell > .standalone-section.shop-page,
+  body:not(.admin-body) .page-main.seasonal-collection-page .standalone-section.seasonal-page,
+  body:not(.admin-body) .page-main.plushie-collection-page .plushie-collection-panel,
+  body:not(.admin-body) .page-main.figurine-collection-page .figurine-collection-panel{
+    box-sizing:border-box!important;
+    width:min(100%,900px)!important;
+    max-width:900px!important;
+    margin-left:auto!important;
+    margin-right:auto!important;
+    align-self:center!important;
+  }
+  body:not(.admin-body) .page-main.mug-collection-page .shop-page>.mug-style-section,
+  body:not(.admin-body) .page-main.mug-collection-page .shop-page>.shop.red,
+  body:not(.admin-body) .page-main.seasonal-collection-page .seasonal-page>.seasonal.cream{
+    box-sizing:border-box!important;
+    width:100%!important;
+    max-width:100%!important;
+    margin-left:auto!important;
+    margin-right:auto!important;
+  }
+  body:not(.admin-body) .page-main.mug-collection-page .mug-style-grid,
+  body:not(.admin-body) .page-main.seasonal-collection-page .seasonal-grid{
+    width:100%!important;
+    max-width:100%!important;
+    grid-template-columns:repeat(3,minmax(0,1fr))!important;
+    gap:clamp(10px,1.2vw,16px)!important;
+  }
+  body:not(.admin-body) .page-main.mug-collection-page .shop-page>.mug-style-section{
+    padding:clamp(17px,2vw,24px) clamp(12px,1.6vw,20px)!important;
+  }
+  body:not(.admin-body) .page-main.mug-collection-page .mug-style-grid .mug-style-card{
+    min-width:0!important;
+  }
+}
+@media(min-width:851px) and (max-width:990px){
+  body:not(.admin-body) .page-main.mug-collection-page .mug-style-grid,
+  body:not(.admin-body) .page-main.seasonal-collection-page .seasonal-grid{
+    grid-template-columns:repeat(2,minmax(0,1fr))!important;
+  }
+}

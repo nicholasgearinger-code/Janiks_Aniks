@@ -10430,3 +10430,49 @@ body:not(.admin-body) #site-sidebar .desktop-quick-links .desktop-quick-account 
   flex:none!important;
   overflow:visible!important;
 }
+
+/* Desktop header breathing space: boutique flourish rails flank the wordmark
+   without inserting redundant navigation or altering the mobile layout. */
+@media (min-width:1150px) {
+  body:not(.admin-body) #site-sidebar>.header-wordmark {
+    width:clamp(265px,24vw,330px)!important;
+    max-width:330px!important;
+    isolation:isolate!important;
+    pointer-events:none!important;
+  }
+  body:not(.admin-body) #site-sidebar>.header-wordmark::before,
+  body:not(.admin-body) #site-sidebar>.header-wordmark::after {
+    content:""!important;
+    position:absolute!important;
+    top:50%!important;
+    display:block!important;
+    width:clamp(105px,calc((100vw - 870px)/2),270px)!important;
+    height:12px!important;
+    transform:translateY(-50%)!important;
+    border:0!important;
+    border-top:2px solid rgba(183,97,131,.34)!important;
+    border-bottom:1px solid rgba(220,160,179,.38)!important;
+    opacity:1!important;
+    pointer-events:none!important;
+    background:linear-gradient(90deg,transparent,rgba(246,195,209,.16),transparent)!important;
+  }
+  body:not(.admin-body) #site-sidebar>.header-wordmark::before {
+    right:calc(100% + 20px)!important;
+    left:auto!important;
+    border-radius:18px 0 0 18px!important;
+  }
+  body:not(.admin-body) #site-sidebar>.header-wordmark::after {
+    left:calc(100% + 20px)!important;
+    right:auto!important;
+    border-radius:0 18px 18px 0!important;
+  }
+}
+@media (min-width:851px) and (max-width:1149px) {
+  body:not(.admin-body) #site-sidebar>.header-wordmark {
+    width:clamp(245px,30vw,325px)!important;
+    max-width:calc(100% - 340px)!important;
+    pointer-events:none!important;
+  }
+  body:not(.admin-body) #site-sidebar>.header-wordmark::before,
+  body:not(.admin-body) #site-sidebar>.header-wordmark::after {content:none!important;}
+}

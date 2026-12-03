@@ -8322,3 +8322,223 @@ body[data-collection="halloween"] main.halloween-collection-page .halloween-coll
     border-color:var(--nav-page-edge)!important;
   }
 }
+
+
+/* Nav-to-page palette synchronization — Dec 2026.
+   The five utility pages share the precise midpoint hues of their
+   corresponding navigation buttons. Preserve their existing markup,
+   illustrations, forms, cart, and account behaviors. */
+.page-main.payment-collection-page{
+  --payment-ink:#634a27!important;--payment-edge:#c9ac70!important;
+  --ja-hero-b:#e9d5a7!important;
+  --ja-hero-edge:#c9ac70!important;
+  --ja-panel-edge:#e6d8b6!important;
+  --ja-panel-shadow:#f5ecd9!important;
+  --ja-cta:#80613a;--ja-cta-hover:#674b2c;
+  background:linear-gradient(180deg,#fefcf6 0%,#f6eedb 58%,#fffaf0 100%)!important;
+}
+.page-main.payment-collection-page .payment-collection-hero{
+  background:linear-gradient(140deg,
+    color-mix(in srgb,#e9d5a7 80%,white),#e9d5a7 54%,
+    color-mix(in srgb,#e9d5a7 94%,black))!important;
+  border-color:#c9ac70!important;
+  box-shadow:0 7px 0 #f3e8cc,0 15px 25px rgba(99,74,39,.12)!important;
+  color:#634a27!important;
+}
+.page-main.payment-collection-page .payment-collection-hero :is(h1,p,.payment-collection-eyebrow){
+  color:#634a27!important;
+}
+.page-main.payment-collection-page > .payment-collection-shell > .payments-page{
+  background:#fff!important;border-color:#e6d8b6!important;
+  box-shadow:0 6px 0 #f5ecd9!important;
+}
+.page-main.payment-collection-page .payments-page > .pay.pink{
+  background:#fbf6e9!important;border-color:#e6d8b6!important;
+  color:#634a27!important;
+}
+.page-main.payment-collection-page .payments-page :is(.pay h2,.pay-list h3){
+  color:#634a27!important;
+}
+.page-main.payment-collection-page .payments-page .pay-list li{
+  border-color:#e6d8b6!important;box-shadow:0 4px 0 #f5ecd9!important;
+}
+.page-main.payment-collection-page .payments-page :is(.pay-list p,.pay .fine){
+  color:#68573f!important;
+}
+.page-main.payment-collection-page .payments-page > a.btn{
+  background:#80613a!important;border-color:#80613a!important;color:#fff!important;
+}
+.page-main.payment-collection-page .payments-page > a.btn:is(:hover,:focus-visible){
+  background:#674b2c!important;border-color:#674b2c!important;
+}
+
+/* About Us — eucalyptus, matching the green navigation tile. */
+.page-main.about-collection-page{
+  --about-ink:#315a4c!important;--about-edge:#84b49f!important;
+  --ja-hero-b:#b5d7c7!important;--ja-hero-edge:#84b49f!important;
+  --ja-panel-edge:#c5dfd2!important;--ja-panel-shadow:#e1f0e8!important;
+  --ja-cta:#376b59;--ja-cta-hover:#295444;
+  background:linear-gradient(180deg,#f9fdfb 0%,#eaf5ef 58%,#f5fbf7 100%)!important;
+}
+.page-main.about-collection-page .about-collection-hero{
+  background:linear-gradient(140deg,
+    color-mix(in srgb,#b5d7c7 80%,white),#b5d7c7 54%,
+    color-mix(in srgb,#b5d7c7 94%,black))!important;
+  border-color:#84b49f!important;
+  box-shadow:0 7px 0 #dceee4,0 15px 25px rgba(49,90,76,.12)!important;
+  color:#315a4c!important;
+}
+.page-main.about-collection-page .about-collection-hero :is(h1,p,.about-collection-eyebrow),
+.page-main.about-collection-page :is(.about-story h2,.about-visit-panel h2,.about-pickup-note h2,.about-section-kicker){
+  color:#315a4c!important;
+}
+.page-main.about-collection-page .about-content{
+  background:#fff!important;border-color:#c5dfd2!important;
+  box-shadow:0 6px 0 #e1f0e8!important;
+}
+.page-main.about-collection-page :is(.about-story,.about-visit-panel){
+  background:linear-gradient(155deg,#fff,#edf7f1)!important;
+  border-color:#c5dfd2!important;
+}
+.page-main.about-collection-page :is(.about-story p,.about-visit-panel p,.about-pickup-note p){
+  color:#436657!important;
+}
+.page-main.about-collection-page .about-pickup-note{
+  background:#f8fcf9!important;border-color:#c5dfd2!important;
+}
+.page-main.about-collection-page .about-visit-actions a.btn:not(.about-secondary-button){
+  background:#376b59!important;border-color:#376b59!important;color:#fff!important;
+}
+.page-main.about-collection-page .about-visit-actions a.btn:not(.about-secondary-button):is(:hover,:focus-visible){
+  background:#295444!important;border-color:#295444!important;
+}
+.page-main.about-collection-page .about-visit-actions a.about-secondary-button{
+  background:#fff!important;border-color:#84b49f!important;color:#315a4c!important;
+}
+
+/* Contact — warmer peach matching its navigation tile. */
+body.contact-theme .page-main.contact-collection-page{
+  --contact-ink:#704534!important;--contact-edge:#d4a085!important;
+  --ja-hero-b:#efc4ac!important;--ja-hero-edge:#d4a085!important;
+  --ja-panel-edge:#edd5c7!important;--ja-panel-shadow:#f8e9e1!important;
+  --ja-cta:#96603e;--ja-cta-hover:#76472d;
+  background:linear-gradient(180deg,#fffbf8 0%,#faece2 58%,#fff6ef 100%)!important;
+}
+body.contact-theme .page-main.contact-collection-page .contact-collection-hero{
+  background:linear-gradient(140deg,
+    color-mix(in srgb,#efc4ac 80%,white),#efc4ac 54%,
+    color-mix(in srgb,#efc4ac 94%,black))!important;
+  border-color:#d4a085!important;
+  box-shadow:0 7px 0 #f6dfd0,0 15px 25px rgba(112,69,52,.12)!important;
+  color:#704534!important;
+}
+body.contact-theme .page-main.contact-collection-page .contact-collection-hero :is(h1,p,.contact-collection-eyebrow){
+  color:#704534!important;
+}
+body.contact-theme .page-main.contact-collection-page .contact-wrap{
+  background:#fff!important;border-color:#edd5c7!important;
+  box-shadow:0 6px 0 #f8e9e1!important;
+}
+body.contact-theme .page-main.contact-collection-page :is(.contact-info,.contact-panel){
+  background:linear-gradient(155deg,#fff,#fff4ed)!important;
+  border-color:#edd5c7!important;
+  color:#704534!important;
+}
+body.contact-theme .page-main.contact-collection-page :is(.contact-info h2,.contact-panel h2,.contact-info p,.contact-heart,.contact-panel label){
+  color:#704534!important;
+}
+body.contact-theme .page-main.contact-collection-page .contact-panel :is(input,select,textarea){
+  border-color:#dcb9a3!important;color:#704534!important;
+}
+body.contact-theme .page-main.contact-collection-page .contact-panel :is(input,select,textarea):focus-visible{
+  outline-color:#96603e!important;
+}
+body.contact-theme .page-main.contact-collection-page #contact-submit{
+  background:#96603e!important;border-color:#96603e!important;color:#fff!important;
+}
+body.contact-theme .page-main.contact-collection-page #contact-submit:not(:disabled):is(:hover,:focus-visible){
+  background:#76472d!important;border-color:#76472d!important;
+}
+
+/* Cart — powder blue hero and details, without altering totals or checkout. */
+body main.inner-page.cart-page.cart-collection-page{
+  --cart-ink:#2e5073!important;--cart-edge:#89acd0!important;
+  --ja-cta:#38688f;--ja-cta-hover:#264f73;
+  background:linear-gradient(180deg,#f9fcff 0%,#e8f2fc 58%,#f5faff 100%)!important;
+}
+body .cart-collection-page .cart-collection-hero{
+  background:linear-gradient(140deg,
+    color-mix(in srgb,#bad2ec 80%,white),#bad2ec 54%,
+    color-mix(in srgb,#bad2ec 94%,black))!important;
+  border-color:#89acd0!important;
+  box-shadow:0 7px 0 #d9e8f6,0 15px 25px rgba(46,80,115,.12)!important;
+  color:#2e5073!important;
+}
+body .cart-collection-page .cart-collection-hero :is(h1,p,.cart-collection-eyebrow){
+  color:#2e5073!important;
+}
+body .cart-collection-page .cart-content{
+  background:#fff!important;border-color:#c8daed!important;
+  box-shadow:0 6px 0 #e4eef9!important;
+}
+body .cart-collection-page :is(.cart-summary,.cart-line,#cart-empty){
+  background:#f5f9ff!important;border-color:#c8daed!important;
+  box-shadow:0 4px 0 #e4eef9!important;
+  color:#2e5073!important;
+}
+body .cart-collection-page :is(.cart-summary h2,.cart-summary #cart-subtotal,.cart-line-detail h2,.cart-line-total,#cart-empty h2){
+  color:#2e5073!important;
+}
+body .cart-collection-page :is(.cart-summary .summary-row,.cart-summary .cart-disclaimer,.cart-summary .product-note){
+  color:#3d5c7d!important;border-color:#dce8f4!important;
+}
+body .cart-collection-page :is(.cart-summary .btn,#cart-empty .btn){
+  background:#38688f!important;border-color:#38688f!important;color:#fff!important;
+}
+body .cart-collection-page :is(.cart-summary .btn,#cart-empty .btn):is(:hover,:focus-visible){
+  background:#264f73!important;border-color:#264f73!important;
+}
+body .cart-collection-page .cart-summary .btn[href="payments.html"]{
+  background:#fff!important;border-color:#89acd0!important;color:#2e5073!important;
+}
+body .cart-collection-page #cart-sync-status{
+  color:#2e5073!important;background:#f5f9ff!important;border-color:#dce8f4!important;
+}
+
+/* My Account — muted lavender, same as its navigation button. */
+body.customer-body .customer-main.account-collection-page{
+  --account-ink:#5b4368;
+  --account-edge:#b69ac4;
+  background:linear-gradient(180deg,#fcfaff 0%,#f1eaf5 58%,#faf5fc 100%)!important;
+}
+body.customer-body .account-collection-page .account-collection-hero{
+  background:linear-gradient(140deg,
+    color-mix(in srgb,#d9c9e1 80%,white),#d9c9e1 54%,
+    color-mix(in srgb,#d9c9e1 94%,black))!important;
+  border-color:#b69ac4!important;
+  box-shadow:0 7px 0 #eae0ef,0 15px 25px rgba(91,67,104,.12)!important;
+  color:#5b4368!important;
+}
+body.customer-body .account-collection-page .account-collection-hero :is(h1,p,.account-hero-eyebrow){
+  color:#5b4368!important;
+}
+body.customer-body .account-collection-page :is(.customer-card,.account-content){
+  border-color:#d9c6e3!important;
+}
+body.customer-body .account-collection-page .customer-card{
+  background:#fff!important;
+  box-shadow:0 5px 0 #eee4f3!important;
+  color:#5b4368!important;
+}
+body.customer-body .account-collection-page .customer-card :is(h2,h3,label){
+  color:#5b4368!important;
+}
+body.customer-body .account-collection-page .customer-card :is(input,select){
+  border-color:#d9c6e3!important;
+}
+body.customer-body .account-collection-page .customer-card :is(button[type="submit"],.customer-tabs button.active){
+  background:#76588c!important;border-color:#76588c!important;color:#fff!important;
+}
+body.customer-body .account-collection-page .customer-card :is(button[type="submit"],.customer-tabs button.active):is(:hover,:focus-visible){
+  background:#5b4368!important;border-color:#5b4368!important;
+}

@@ -5576,3 +5576,127 @@ body:has(>.gingham-strip + #site-sidebar + .plushie-collection-page){
 .page-main.plushie-collection-page a.plushie-visit-link:focus-visible{
   outline-color:#2F5C45!important;
 }
+
+
+/* Sticker-led color harmony, December 2026.
+   Page colors echo each navigation/hero sticker without changing the
+   collection artwork, product layouts, checkout scripts, or seasonal cards.
+   Ink shades are intentionally deeper for readable type and buttons. */
+
+/* Whipped-cream mug: vanilla, peach, and a little cherry. */
+.page-main.mug-collection-page{
+  --mug-ink:#6c3e43!important;--mug-edge:#d99a9b!important;
+  background:linear-gradient(180deg,#fffaf3 0%,#ffede4 100%)!important;
+}
+.page-main.mug-collection-page .mug-collection-hero{
+  background:linear-gradient(145deg,#ffe8d3,#f5b8b1)!important;
+  border-color:#d99a9b!important;
+  box-shadow:0 7px 0 #f8dfd5,0 15px 25px rgba(108,62,67,.11)!important;
+  color:#6c3e43!important;
+}
+.page-main.mug-collection-page .mug-collection-eyebrow,
+.page-main.mug-collection-page .shop-page .mug-style-intro .mug-style-kicker{color:#865457!important;}
+.page-main.mug-collection-page > .mug-collection-shell > .standalone-section.shop-page{
+  border-color:#edc8b9!important;box-shadow:0 6px 0 #f9e5db!important;
+}
+.page-main.mug-collection-page .shop-page .mug-style-intro #mug-style-heading,
+.page-main.mug-collection-page .shop-page > .mug-style-section > h2{color:#6c3e43!important;}
+.page-main.mug-collection-page .shop-page .mug-style-intro > p,
+.page-main.mug-collection-page .shop-page > .mug-style-section > p{color:#785d60!important;}
+.page-main.mug-collection-page .shop-page .mug-style-intro .mug-style-rule{color:#b9777b!important;}
+.page-main.mug-collection-page .shop-page .mug-style-intro .mug-style-rule::before,
+.page-main.mug-collection-page .shop-page .mug-style-intro .mug-style-rule::after{background:#edc2b5!important;}
+
+/* Pink payment-card sticker: blush with a restrained berry accent. */
+.page-main.payment-collection-page{
+  --payment-ink:#67394e!important;--payment-edge:#d690ad!important;
+  background:linear-gradient(180deg,#fff8fb,#ffeaf2)!important;
+}
+.page-main.payment-collection-page .payment-collection-hero{
+  background:linear-gradient(145deg,#fbd7e4,#edacc7)!important;
+  border-color:#d690ad!important;
+  box-shadow:0 7px 0 #f8d9e5,0 15px 25px rgba(103,57,78,.11)!important;
+  color:#67394e!important;
+}
+.page-main.payment-collection-page .payment-collection-eyebrow{color:#874d68!important;}
+.page-main.payment-collection-page > .payment-collection-shell > .payments-page{
+  border-color:#efc2d3!important;box-shadow:0 6px 0 #f9dfea!important;
+}
+.page-main.payment-collection-page .payments-page > .pay.pink{
+  background:#fff2f7!important;border-color:#ecc6d6!important;color:#67394e!important;
+}
+.page-main.payment-collection-page .payments-page > .pay h2,
+.page-main.payment-collection-page .payments-page .pay-list h3{color:#67394e!important;}
+.page-main.payment-collection-page .payments-page .pay-list li{border-color:#edd0dc!important;box-shadow:0 4px 0 #f9e6ee!important;}
+.page-main.payment-collection-page .payments-page .pay-list p,
+.page-main.payment-collection-page .payments-page .pay .fine{color:#775967!important;}
+.page-main.payment-collection-page .payments-page .pay .fine{background:#fffafd!important;border-color:#efd6e1!important;}
+.page-main.payment-collection-page .payments-page > .section-lead a{color:#914968!important;}
+.page-main.payment-collection-page .payments-page > a.btn{
+  background:#954565!important;border-color:#954565!important;color:#fff!important;
+}
+
+/* Pink boutique sticker: rose-peach instead of earthy terracotta. */
+.page-main.about-collection-page{
+  --about-ink:#713d52!important;--about-edge:#d99ba9!important;
+  background:linear-gradient(180deg,#fff9f6,#ffedf0)!important;
+}
+.page-main.about-collection-page .about-collection-hero{
+  background:linear-gradient(145deg,#ffe1d9,#f2b4c5)!important;
+  border-color:#d99ba9!important;
+  box-shadow:0 7px 0 #f7dce0,0 15px 25px rgba(113,61,82,.12)!important;
+  color:#713d52!important;
+}
+.page-main.about-collection-page .about-collection-eyebrow{color:#89536a!important;}
+.page-main.about-collection-page .about-content{border-color:#efc9d0!important;box-shadow:0 6px 0 #f8e2e7!important;}
+.page-main.about-collection-page .about-story{background:#fff8f5!important;border-color:#f0d4d1!important;}
+.page-main.about-collection-page .about-visit-panel{background:#fce6e9!important;border-color:#e7b7c1!important;}
+.page-main.about-collection-page .about-visit-actions a.btn{
+  background:#964a67!important;border-color:#964a67!important;color:#fff!important;
+}
+.page-main.about-collection-page .about-visit-actions a.about-secondary-button{
+  background:#fff!important;color:#713d52!important;
+}
+.page-main.about-collection-page .about-pickup-note{background:#fffbf8!important;border-color:#efd9d9!important;}
+
+/* Bunny-with-heart sticker: pink warmth with mint as supporting contrast. */
+body:has(>.gingham-strip + #site-sidebar + .plushie-collection-page){background:#fff6f8!important;}
+.page-main.plushie-collection-page{
+  --plush-ink:#684556!important;--plush-edge:#d5a2b3!important;
+  --plush-pink:#f2bdcb!important;
+  background:linear-gradient(180deg,#fff8fa,#fcebf1)!important;
+}
+.page-main.plushie-collection-page .plushie-hero{
+  background:linear-gradient(145deg,#fce1e8,#efb9ca)!important;
+  border-color:#d5a2b3!important;
+  box-shadow:0 7px 0 #f8dce5,0 15px 25px rgba(104,69,86,.11)!important;
+  color:#684556!important;
+}
+.page-main.plushie-collection-page .plushie-eyebrow{color:#865a70!important;}
+.page-main.plushie-collection-page .plushie-collection-panel{
+  border-color:#ecc9d7!important;box-shadow:0 6px 0 #f9e4ea!important;color:#684556!important;
+}
+.page-main.plushie-collection-page .plushie-panel-intro h2,
+.page-main.plushie-collection-page .plushie-panel-intro p{color:#684556!important;}
+.page-main.plushie-collection-page a.plushie-visit-link{
+  background:#517968!important;border-color:#517968!important;color:#fff!important;
+}
+.page-main.plushie-collection-page a.plushie-visit-link:focus-visible{outline-color:#684556!important;}
+
+/* Seasonal tree sticker: gentle evergreen framing, but individual seasonal
+   card palettes remain exactly as they are. */
+.page-main.seasonal-collection-page{
+  --seasonal-ink:#295a4b!important;--seasonal-edge:#78ad91!important;
+  background:linear-gradient(180deg,#f6fcf7,#e6f5e9)!important;
+}
+.page-main.seasonal-collection-page .seasonal-collection-hero{
+  background:linear-gradient(145deg,#d7f0df,#a9d8bd)!important;
+  border-color:#78ad91!important;
+  box-shadow:0 7px 0 #d7eddd,0 15px 25px rgba(41,90,75,.12)!important;
+  color:#295a4b!important;
+}
+.page-main.seasonal-collection-page .seasonal-collection-eyebrow{color:#416a55!important;}
+.page-main.seasonal-collection-page .standalone-section.seasonal-page > .seasonal.cream{
+  background:#fff!important;border-color:#b5d8bf!important;
+  box-shadow:0 6px 0 #e0f0e5!important;color:#295a4b!important;
+}

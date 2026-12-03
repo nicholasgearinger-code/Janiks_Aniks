@@ -9420,3 +9420,207 @@ body[data-collection="halloween"] main.halloween-collection-page .halloween-hero
 @media(prefers-reduced-motion:reduce) and (min-width:851px){
   body #site-sidebar>a.brand{transition:none!important;}
 }
+
+
+/* Desktop boutique header: Home | wordmark | quick Cart/Account.
+   Six main collections on row one, three store links centered on row two.
+   Cart + Account stay inside the accessible nav DOM and retain mobile behavior. */
+@media(min-width:851px){
+  body:not(.admin-body) #site-sidebar.top{
+    box-sizing:border-box!important;
+    position:relative!important;
+    display:flex!important;
+    flex-direction:column!important;
+    align-items:center!important;
+    gap:5px!important;
+    padding:9px clamp(12px,2vw,32px) 14px!important;
+  }
+  body #site-sidebar>a.brand,
+  body #site-sidebar>a.brand:hover,
+  body #site-sidebar>a.brand:focus-visible{
+    top:12px!important;
+    left:clamp(12px,2vw,32px)!important;
+    width:62px!important;
+    height:62px!important;
+    min-height:62px!important;
+  }
+  #site-sidebar>.header-wordmark{
+    width:clamp(255px,34vw,405px)!important;
+    height:70px!important;
+    min-height:70px!important;
+    max-width:calc(100% - 290px)!important;
+  }
+  #site-sidebar>.header-wordmark img{max-height:70px!important;}
+  body:not(.admin-body) #site-sidebar>.main-nav{
+    box-sizing:border-box!important;
+    position:static!important;
+    display:grid!important;
+    grid-template-columns:repeat(18,minmax(0,1fr))!important;
+    grid-template-rows:repeat(2,minmax(52px,auto))!important;
+    grid-auto-columns:0!important;
+    flex:0 0 auto!important;
+    width:100%!important;
+    max-width:1540px!important;
+    min-width:0!important;
+    gap:9px 6px!important;
+    justify-content:stretch!important;
+    align-items:stretch!important;
+    margin:0 auto!important;
+    padding:0!important;
+    overflow:visible!important;
+  }
+  body:not(.admin-body) #site-sidebar .main-nav a[data-nav]{
+    min-height:52px!important;
+    padding:8px clamp(5px,.7vw,12px)!important;
+    font-family:Georgia,'Times New Roman',serif!important;
+    font-size:clamp(13px,1.25vw,18px)!important;
+    line-height:1.15!important;
+    border-radius:14px!important;
+  }
+  /* Collection links: 6 balanced cards across the full first row. */
+  #site-sidebar .main-nav a[data-nav]:nth-child(1){grid-area:1 / 1 / 2 / 4!important;}
+  #site-sidebar .main-nav a[data-nav]:nth-child(2){grid-area:1 / 4 / 2 / 7!important;}
+  #site-sidebar .main-nav a[data-nav]:nth-child(3){grid-area:1 / 7 / 2 / 10!important;}
+  #site-sidebar .main-nav a[data-nav]:nth-child(4){grid-area:1 / 10 / 2 / 13!important;}
+  #site-sidebar .main-nav a[data-nav]:nth-child(5){grid-area:1 / 13 / 2 / 16!important;}
+  #site-sidebar .main-nav a[data-nav]:nth-child(6){grid-area:1 / 16 / 2 / 19!important;}
+  /* Supporting links: 3 wider centered cards on row two. */
+  #site-sidebar .main-nav a[data-nav]:nth-child(7){grid-area:2 / 2 / 3 / 7!important;}
+  #site-sidebar .main-nav a[data-nav]:nth-child(8){grid-area:2 / 7 / 3 / 12!important;}
+  #site-sidebar .main-nav a[data-nav]:nth-child(9){grid-area:2 / 12 / 3 / 17!important;}
+  /* Position cart and account in the upper-right header.
+     Account is added dynamically by store.js as the eleventh nav link. */
+  body:not(.admin-body) #site-sidebar .main-nav a[data-nav="cart"],
+  body:not(.admin-body) #site-sidebar .main-nav a[data-nav="account"]{
+    position:absolute!important;
+    grid-area:auto!important;
+    top:17px!important;
+    right:clamp(12px,2vw,32px)!important;
+    display:flex!important;
+    flex:none!important;
+    width:58px!important;
+    min-width:58px!important;
+    max-width:58px!important;
+    height:54px!important;
+    min-height:54px!important;
+    padding:4px!important;
+    gap:0!important;
+    font-size:0!important;
+    line-height:1!important;
+    border-radius:17px!important;
+    align-items:center!important;
+    justify-content:center!important;
+    text-align:center!important;
+    z-index:5!important;
+  }
+  body:not(.admin-body) #site-sidebar .main-nav a[data-nav="cart"]{
+    right:calc(clamp(12px,2vw,32px) + 69px)!important;
+  }
+  body:not(.admin-body) #site-sidebar .main-nav a[data-nav="cart"]::after,
+  body:not(.admin-body) #site-sidebar .main-nav a[data-nav="account"]::after{
+    content:none!important;
+    display:none!important;
+  }
+  body:not(.admin-body) #site-sidebar .main-nav a[data-nav="cart"]::before,
+  body:not(.admin-body) #site-sidebar .main-nav a[data-nav="account"]::before{
+    content:""!important;
+    display:block!important;
+    position:absolute!important;
+    inset:5px!important;
+    width:auto!important;
+    height:auto!important;
+    border:1.5px dashed rgba(255,255,255,.88)!important;
+    border-radius:11px!important;
+    background:none!important;
+    pointer-events:none!important;
+    z-index:0!important;
+  }
+  body:not(.admin-body) #site-sidebar .main-nav a[data-nav="cart"]>span:not(.cart-count){
+    position:absolute!important;
+    width:1px!important;
+    height:1px!important;
+    overflow:hidden!important;
+    clip-path:inset(50%)!important;
+    white-space:nowrap!important;
+  }
+  body:not(.admin-body) #site-sidebar .main-nav a[data-nav="cart"]{
+    font-family:Georgia,serif!important;
+  }
+  body:not(.admin-body) #site-sidebar .main-nav a[data-nav="cart"]{
+    background-size:auto!important;
+  }
+  body:not(.admin-body) #site-sidebar .main-nav a[data-nav="cart"] .cart-count{
+    position:absolute!important;
+    z-index:2!important;
+    right:2px!important;
+    top:-5px!important;
+    width:auto!important;
+    height:auto!important;
+    min-width:17px!important;
+    padding:2px 4px!important;
+    font-size:10px!important;
+    margin:0!important;
+  }
+  /* Simple inline icons retain accessible link names and keep the header tidy. */
+  body:not(.admin-body) #site-sidebar .main-nav a[data-nav="cart"]{
+    color:transparent!important;
+  }
+  body:not(.admin-body) #site-sidebar .main-nav a[data-nav="cart"] .cart-count{
+    color:#fff!important;
+  }
+  body:not(.admin-body) #site-sidebar .main-nav a[data-nav="cart"]{
+    text-shadow:none!important;
+  }
+  body:not(.admin-body) #site-sidebar .main-nav a[data-nav="cart"]{
+    --ja-header-symbol:"🛍";
+  }
+  body:not(.admin-body) #site-sidebar .main-nav a[data-nav="account"]{
+    --ja-header-symbol:"♡";
+  }
+  body:not(.admin-body) #site-sidebar .main-nav a[data-nav="cart"]{
+    /* The shopping bag is drawn with a background to avoid a duplicate pseudo element. */
+    background-image:linear-gradient(140deg,color-mix(in srgb,var(--nav-hero-mid) 80%,white),var(--nav-hero-mid) 54%,color-mix(in srgb,var(--nav-hero-mid) 94%,black))!important;
+  }
+  body:not(.admin-body) #site-sidebar .main-nav a[data-nav="cart"] .cart-count{
+    pointer-events:none!important;
+  }
+  body:not(.admin-body) #site-sidebar .main-nav a[data-nav="cart"]>span:not(.cart-count){
+    display:block!important;
+    clip-path:none!important;
+    width:auto!important;
+    height:auto!important;
+    overflow:visible!important;
+    position:relative!important;
+    font-size:0!important;
+  }
+  body:not(.admin-body) #site-sidebar .main-nav a[data-nav="cart"]>span:not(.cart-count)::after{
+    content:"🛍"!important;
+    font-family:system-ui,sans-serif!important;
+    font-size:24px!important;
+    color:var(--nav-page-ink)!important;
+  }
+  body:not(.admin-body) #site-sidebar .main-nav a[data-nav="account"]{
+    font-size:0!important;
+    color:transparent!important;
+  }
+  body:not(.admin-body) #site-sidebar .main-nav a[data-nav="account"]::after{
+    content:"♡"!important;
+    display:block!important;
+    position:relative!important;
+    font:700 31px/1 Georgia,serif!important;
+    color:var(--nav-page-ink)!important;
+    z-index:1!important;
+    pointer-events:none!important;
+  }
+}
+@media(min-width:851px) and (max-width:1050px){
+  body:not(.admin-body) #site-sidebar>.main-nav{
+    grid-template-rows:repeat(2,minmax(47px,auto))!important;
+    gap:7px 4px!important;
+  }
+  body:not(.admin-body) #site-sidebar .main-nav a[data-nav]:not([data-nav="cart"]):not([data-nav="account"]){
+    min-height:47px!important;
+    padding:7px 4px!important;
+    font-size:clamp(12px,1.35vw,15px)!important;
+  }
+}

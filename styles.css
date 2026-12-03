@@ -6252,3 +6252,114 @@ body.customer-body .account-collection-page .account-collection-hero{
 }
 /* Honor original seasonal collection cards and dedicated holiday page art:
    no selectors above target .season-card or category-specific hero designs. */
+
+
+/* Match each stitched navigation button to its destination's hero gradient.
+   Shared three-stop colors are copied from the live page-hero palette above,
+   not independently chosen accent swatches. Only navigation is affected. */
+#site-sidebar .main-nav a[data-nav]{
+  --nav-hero-start:#f7e0ef;
+  --nav-hero-mid:#e7c8dc;
+  --nav-hero-end:#f5c2d5;
+  --nav-page-edge:#c69bb9;
+  --nav-page-ink:#65415a;
+  --nav-page-fill:var(--nav-hero-mid);
+  --sticker-bg:var(--nav-hero-mid);
+  --sticker-edge:var(--nav-page-edge);
+  --sticker-ink:var(--nav-page-ink);
+  background-color:var(--nav-hero-mid)!important;
+  background-image:linear-gradient(140deg,var(--nav-hero-start) 0%,
+    var(--nav-hero-mid) 54%,var(--nav-hero-end) 100%)!important;
+  border-color:var(--nav-page-edge)!important;
+  color:var(--nav-page-ink)!important;
+}
+#site-sidebar .main-nav a[data-nav="shop"]{
+  --nav-hero-start:#ffe4c7;--nav-hero-mid:#f7c5ab;--nav-hero-end:#f2adad;
+  --nav-page-edge:#d99a9b;--nav-page-ink:#6c3e43;
+}
+#site-sidebar .main-nav a[data-nav="statement"]{
+  --nav-hero-start:#d0e0ff;--nav-hero-mid:#9dbbf7;--nav-hero-end:#c8d8fd;
+  --nav-page-edge:#6487d3;--nav-page-ink:#253c78;
+}
+#site-sidebar .main-nav a[data-nav="seasonal"]{
+  --nav-hero-start:#ddf3df;--nav-hero-mid:#a9d8bd;--nav-hero-end:#d5eecf;
+  --nav-page-edge:#78ad91;--nav-page-ink:#295a4b;
+}
+#site-sidebar .main-nav a[data-nav="plushies"]{
+  --nav-hero-start:#dbf4e8;--nav-hero-mid:#a8dcc5;--nav-hero-end:#f1c5d5;
+  --nav-page-edge:#83bda8;--nav-page-ink:#275b4b;
+}
+#site-sidebar .main-nav a[data-nav="figurines"]{
+  --nav-hero-start:#ead9fb;--nav-hero-mid:#d8b9ef;--nav-hero-end:#f6c3d7;
+  --nav-page-edge:#c998cf;--nav-page-ink:#633f57;
+}
+#site-sidebar .main-nav a[data-nav="payments"]{
+  --nav-hero-start:#ffefbe;--nav-hero-mid:#f5d17f;--nav-hero-end:#f4b9b9;
+  --nav-page-edge:#d4aa59;--nav-page-ink:#62471e;
+}
+#site-sidebar .main-nav a[data-nav="visit"]{
+  --nav-hero-start:#ffe0d4;--nav-hero-mid:#f1a7b2;--nav-hero-end:#f7c9b8;
+  --nav-page-edge:#d99ba9;--nav-page-ink:#713d52;
+}
+#site-sidebar .main-nav a[data-nav="contact"]{
+  --nav-hero-start:#ffe5cf;--nav-hero-mid:#f7c7a3;--nav-hero-end:#ddb5db;
+  --nav-page-edge:#d7a5b9;--nav-page-ink:#65405d;
+}
+#site-sidebar .main-nav a[data-nav="cart"]{
+  --nav-hero-start:#fbd9e5;--nav-hero-mid:#e78cab;--nav-hero-end:#f4bfd1;
+  --nav-page-edge:#bd6787;--nav-page-ink:#612d42;
+}
+#site-sidebar .main-nav a[data-nav="account"]{
+  --nav-hero-start:#f7e0ef;--nav-hero-mid:#e7c8dc;--nav-hero-end:#f5c2d5;
+  --nav-page-edge:#c69bb9;--nav-page-ink:#65415a;
+}
+/* The rotating seasonal button must follow the featured season, while
+   preserving the current seasonal hero colors when no feature is selected. */
+#site-sidebar .main-nav a[data-nav="fall"][data-featured-season="christmas"],
+#site-sidebar .main-nav a[data-nav="fall"]:not([data-featured-season]){
+  --nav-hero-start:#b84058;--nav-hero-mid:#c54e61;--nav-hero-end:#a32e49;
+  --nav-page-edge:#982b41;--nav-page-ink:#fff9ed;
+}
+#site-sidebar .main-nav a[data-nav="fall"][data-featured-season="fall"]{
+  --nav-hero-start:#ffdfbf;--nav-hero-mid:#f1b279;--nav-hero-end:#e8a17a;
+  --nav-page-edge:#cb8956;--nav-page-ink:#75462f;
+}
+#site-sidebar .main-nav a[data-nav="fall"][data-featured-season="halloween"]{
+  --nav-hero-start:#dbc0eb;--nav-hero-mid:#b58cd7;--nav-hero-end:#c9a0e6;
+  --nav-page-edge:#8355ad;--nav-page-ink:#43265b;
+}
+#site-sidebar .main-nav a[data-nav="fall"][data-featured-season="valentines"]{
+  --nav-hero-start:#ffd9e8;--nav-hero-mid:#f29bbe;--nav-hero-end:#f6b4cf;
+  --nav-page-edge:#d56796;--nav-page-ink:#702d4c;
+}
+#site-sidebar .main-nav a[data-nav="fall"][data-featured-season="spring"]{
+  --nav-hero-start:#e1f6d4;--nav-hero-mid:#badf9e;--nav-hero-end:#d0edc2;
+  --nav-page-edge:#8bb972;--nav-page-ink:#3b5e35;
+}
+#site-sidebar .main-nav a[data-nav="fall"][data-featured-season="summer"]{
+  --nav-hero-start:#ffebbe;--nav-hero-mid:#f5c67e;--nav-hero-end:#ffd59c;
+  --nav-page-edge:#dc9e53;--nav-page-ink:#744d2a;
+}
+/* Match on both desktop and mobile even where older responsive rules applied
+   their own gradient background-image. Preserve the stitched overlay. */
+#site-sidebar .main-nav a[data-nav]:is(:hover,:focus-visible,[aria-current="page"]),
+#site-sidebar .main-nav a[data-nav="fall"][data-featured-season],
+#site-sidebar .main-nav a[data-nav="fall"][data-featured-season]:is(:hover,:focus-visible,[aria-current="page"]){
+  background-color:var(--nav-hero-mid)!important;
+  background-image:linear-gradient(140deg,var(--nav-hero-start) 0%,
+    var(--nav-hero-mid) 54%,var(--nav-hero-end) 100%)!important;
+  border-color:var(--nav-page-edge)!important;
+  color:var(--nav-page-ink)!important;
+}
+#site-sidebar .main-nav a[data-nav="fall"][data-featured-season]>span:not(.cart-count){
+  color:var(--nav-page-ink)!important;
+}
+@media(max-width:850px){
+  #site-sidebar .main-nav a[data-nav],
+  #site-sidebar .main-nav a[data-nav="fall"][data-featured-season]{
+    background-color:var(--nav-hero-mid)!important;
+    background-image:linear-gradient(140deg,var(--nav-hero-start) 0%,
+      var(--nav-hero-mid) 54%,var(--nav-hero-end) 100%)!important;
+    border-color:var(--nav-page-edge)!important;
+  }
+}

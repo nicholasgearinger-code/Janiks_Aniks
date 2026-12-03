@@ -8815,3 +8815,71 @@ body[data-collection] main.mug-style-collection-page .mug-style-collection-panel
     border-radius:19px!important;
   }
 }
+
+
+/* Empty-collection illustrative previews: storefront layout without claiming
+   products exist. Never expose prices, cart buttons, or purchase links. */
+.page-main .catalog-grid .catalog-card.ja-concept-preview{
+  display:flex!important;
+  flex-direction:column!important;
+  align-items:center!important;
+  gap:10px!important;
+  padding:clamp(14px,2.5vw,22px)!important;
+  border:2px solid #e7cadc!important;
+  border-radius:20px!important;
+  background:linear-gradient(155deg,#fffdfd 0%,#fff5fa 100%)!important;
+  box-shadow:0 5px 0 rgba(204,143,176,.16),0 11px 22px rgba(99,52,79,.07)!important;
+  text-align:center!important;
+  min-width:0!important;
+}
+.page-main .catalog-grid .ja-concept-preview .ja-concept-art{
+  display:grid!important;place-items:center!important;
+  width:100%!important;
+  aspect-ratio:1.15!important;
+  border-radius:16px!important;
+  padding:16px!important;
+  background:linear-gradient(145deg,#fff5f9,#f5eaf9)!important;
+  overflow:hidden!important;
+}
+.page-main .catalog-grid .ja-concept-preview:nth-child(3n+2) .ja-concept-art{
+  background:linear-gradient(145deg,#fff3e4,#fbe9ef)!important;
+}
+.page-main .catalog-grid .ja-concept-preview:nth-child(3n) .ja-concept-art{
+  background:linear-gradient(145deg,#f0f8f1,#ecf0ff)!important;
+}
+.page-main .catalog-grid .ja-concept-preview .ja-concept-art img{
+  display:block!important;width:100%!important;height:100%!important;
+  max-height:210px!important;object-fit:contain!important;
+  filter:drop-shadow(0 6px 8px rgba(77,45,72,.12))!important;
+}
+.page-main .catalog-grid .ja-concept-preview h2{
+  margin:2px 0 0!important;
+  font:800 clamp(16px,1.9vw,20px)/1.3 'Quicksand',sans-serif!important;
+  color:#78435d!important;
+}
+.page-main .catalog-grid .ja-concept-preview .ja-demo-badge{
+  display:inline-block!important;margin:0!important;
+  padding:7px 11px!important;
+  border-radius:999px!important;
+  background:#fce5ef!important;color:#7e4263!important;
+  font:800 10px/1.3 'Quicksand',sans-serif!important;
+  letter-spacing:.035em!important;
+}
+.page-main .catalog-grid .ja-concept-preview .ja-demo-copy{
+  margin:0 auto!important;
+  max-width:30ch!important;
+  color:#725a68!important;
+  font:600 13px/1.5 'Quicksand',sans-serif!important;
+}
+.page-main .catalog-grid .ja-concept-preview .ja-preview-soon{
+  margin-top:auto!important;padding:9px 15px!important;
+  border:1px solid #e7bfd4!important;
+  border-radius:999px!important;
+  background:#fff!important;color:#7e4263!important;
+  font:800 12px/1.3 'Quicksand',sans-serif!important;
+}
+@media(max-width:640px){
+  .page-main .catalog-grid .ja-concept-preview .ja-concept-art{
+    aspect-ratio:1.3!important;padding:10px!important;
+  }
+}

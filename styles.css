@@ -11444,3 +11444,47 @@ body[data-collection="statement"]:has(#catalog-grid) main.inner-page{
     height:36px!important;
   }
 }
+
+
+/* Desktop boutique menu: eight primary collection/action tiles in two rows
+   of four. Preserve Contact Us as a smaller full-width utility link beneath
+   the grid, rather than omitting an existing destination. Mobile is unchanged. */
+@media (min-width:851px){
+  body:not(.admin-body) #site-sidebar>.main-nav{
+    width:min(790px,calc(100vw - 28px))!important;
+    grid-template-columns:repeat(4,minmax(0,1fr))!important;
+    grid-template-rows:none!important;
+    grid-auto-rows:minmax(75px,auto)!important;
+    gap:9px!important;
+    padding:12px!important;
+  }
+  body:not(.admin-body) #site-sidebar>.main-nav a[data-nav]:not([data-nav="cart"]):not([data-nav="account"]):not([data-nav="contact"]){
+    grid-area:auto!important;
+    grid-column:auto!important;
+    min-height:75px!important;
+    padding:8px!important;
+    gap:7px!important;
+    font-size:clamp(13px,1.05vw,16px)!important;
+  }
+  body:not(.admin-body) #site-sidebar>.main-nav a[data-nav="contact"]{
+    grid-area:auto!important;
+    grid-column:1 / -1!important;
+    min-height:42px!important;
+    height:auto!important;
+    padding:5px 12px!important;
+    gap:8px!important;
+    justify-content:center!important;
+    text-align:center!important;
+    font:700 15px/1.2 Georgia,'Times New Roman',serif!important;
+  }
+  body:not(.admin-body) #site-sidebar>.main-nav a[data-nav="contact"] img.nav-sticker{
+    flex:0 0 28px!important;
+    width:28px!important;
+    min-width:28px!important;
+    max-width:28px!important;
+    height:28px!important;
+  }
+  body:not(.admin-body) #site-sidebar>.main-nav a[data-nav="contact"]>span:not(.cart-count){
+    flex:0 0 auto!important;
+  }
+}

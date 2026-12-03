@@ -6670,3 +6670,226 @@ body:has(>.gingham-strip + #site-sidebar + .plushie-collection-page){
     row-gap:5px!important;
   }
 }
+
+
+/* Christmas collection — same stitched hero + white panel system as other
+   collection hubs. Old full-scene / garland / wreath styling is intentionally
+   bypassed; only the original standalone Christmas tree sticker is displayed. */
+body[data-collection="christmas"]{
+  background:#fff8f9!important;
+}
+body[data-collection="christmas"] main.inner-page.christmas-collection-page{
+  --christmas-ink:#713245;
+  --christmas-red:#c54e61;
+  --christmas-edge:#982b41;
+  width:100%!important;
+  max-width:none!important;
+  min-height:65vh!important;
+  margin:0!important;
+  padding:clamp(20px,3.8vw,44px) clamp(15px,3.8vw,42px) 66px!important;
+  background:linear-gradient(180deg,#fff9f8 0%,#fdecef 58%,#fff3f4 100%)!important;
+  color:var(--christmas-ink)!important;
+}
+body[data-collection="christmas"] main.christmas-collection-page .christmas-collection-shell{
+  display:flex!important;
+  flex-direction:column!important;
+  gap:clamp(22px,3vw,30px)!important;
+  width:min(100%,1050px)!important;
+  max-width:1050px!important;
+  margin:0 auto!important;
+}
+body[data-collection="christmas"] main.christmas-collection-page .breadcrumb{
+  display:flex!important;
+  align-items:center!important;
+  gap:9px!important;
+  width:auto!important;
+  margin:0!important;
+  padding:0!important;
+  font:700 15px/1.4 "Quicksand",sans-serif!important;
+  color:var(--christmas-ink)!important;
+}
+body[data-collection="christmas"] main.christmas-collection-page .breadcrumb a{
+  color:inherit!important;
+  text-decoration:underline!important;
+  text-underline-offset:3px!important;
+}
+body[data-collection="christmas"] main.christmas-collection-page .christmas-collection-hero{
+  position:relative!important;
+  isolation:isolate!important;
+  display:flex!important;
+  flex-direction:column!important;
+  align-items:center!important;
+  justify-content:center!important;
+  text-align:center!important;
+  gap:14px!important;
+  width:100%!important;
+  min-height:0!important;
+  height:auto!important;
+  margin:0!important;
+  padding:clamp(26px,4vw,46px) clamp(22px,4vw,50px)!important;
+  overflow:hidden!important;
+  background:linear-gradient(140deg,#d77788 0%,#c54e61 54%,#b94257 100%)!important;
+  border:3px solid var(--christmas-edge)!important;
+  border-radius:26px!important;
+  box-shadow:0 7px 0 #f0cbd3,0 15px 25px rgba(113,39,60,.14)!important;
+  color:#fff9f2!important;
+}
+body[data-collection="christmas"] main.christmas-collection-page .christmas-collection-hero::before{
+  content:""!important;
+  display:block!important;
+  position:absolute!important;
+  inset:9px!important;
+  border:2px dashed rgba(255,250,241,.92)!important;
+  border-radius:18px!important;
+  background:none!important;
+  pointer-events:none!important;
+  z-index:0!important;
+}
+body[data-collection="christmas"] main.christmas-collection-page .christmas-collection-hero::after{
+  content:none!important;
+  display:none!important;
+}
+body[data-collection="christmas"] main.christmas-collection-page .christmas-collection-hero > *{
+  position:relative!important;
+  z-index:1!important;
+}
+body[data-collection="christmas"] main.christmas-collection-page .christmas-collection-eyebrow{
+  font:700 11px/1.4 "Quicksand",sans-serif!important;
+  letter-spacing:.16em!important;
+  color:#fff1e6!important;
+}
+body[data-collection="christmas"] main.christmas-collection-page .christmas-collection-hero #category-title{
+  margin:0!important;
+  font:700 clamp(34px,5vw,50px)/1.13 "Quicksand",sans-serif!important;
+  letter-spacing:-.035em!important;
+  color:#fff9f2!important;
+  -webkit-text-fill-color:#fff9f2!important;
+  text-shadow:none!important;
+  text-wrap:balance;
+}
+body[data-collection="christmas"] main.christmas-collection-page .christmas-hero-sticker{
+  display:block!important;
+  width:clamp(150px,24vw,225px)!important;
+  height:auto!important;
+  max-width:80%!important;
+  margin:0 auto!important;
+  padding:0!important;
+  object-fit:contain!important;
+  background:none!important;
+  border:0!important;
+  filter:drop-shadow(0 8px 10px rgba(76,20,38,.18))!important;
+}
+body[data-collection="christmas"] main.christmas-collection-page .christmas-collection-hero #category-description{
+  max-width:49ch!important;
+  margin:0 auto!important;
+  font:600 clamp(15px,2vw,18px)/1.65 "Quicksand",sans-serif!important;
+  color:#fff9f2!important;
+  text-shadow:none!important;
+}
+body[data-collection="christmas"] main.christmas-collection-page .christmas-collection-panel{
+  display:flex!important;
+  flex-direction:column!important;
+  gap:18px!important;
+  width:100%!important;
+  margin:0!important;
+  padding:clamp(24px,4vw,42px)!important;
+  background:#fffefe!important;
+  border:2px solid #eabfc9!important;
+  border-radius:24px!important;
+  box-shadow:0 6px 0 #f6dfe5!important;
+  color:var(--christmas-ink)!important;
+}
+body[data-collection="christmas"] main.christmas-collection-page .christmas-panel-intro{
+  text-align:center!important;
+  margin:0 auto!important;
+  max-width:60ch!important;
+}
+body[data-collection="christmas"] main.christmas-collection-page .christmas-panel-intro h2{
+  margin:0 0 10px!important;
+  font:700 clamp(24px,3.3vw,32px)/1.2 "Quicksand",sans-serif!important;
+  color:var(--christmas-ink)!important;
+}
+body[data-collection="christmas"] main.christmas-collection-page .christmas-panel-intro p{
+  margin:0 auto!important;
+  font:500 clamp(14px,1.8vw,17px)/1.6 "Quicksand",sans-serif!important;
+  color:var(--christmas-ink)!important;
+}
+body[data-collection="christmas"] main.christmas-collection-page .christmas-collection-panel .catalog-grid{
+  width:100%!important;
+  margin:0!important;
+}
+body[data-collection="christmas"] main.christmas-collection-page .christmas-collection-panel .catalog-card{
+  border:2px solid #eabfc9!important;
+  background:#fff9fa!important;
+  border-radius:20px!important;
+  box-shadow:0 5px 0 #f5dfe5,0 12px 20px rgba(111,54,71,.08)!important;
+}
+body[data-collection="christmas"] main.christmas-collection-page .christmas-collection-panel #empty-state{
+  display:block;
+  width:100%!important;
+  max-width:750px!important;
+  margin:0 auto!important;
+  padding:clamp(20px,3vw,32px)!important;
+  background:#fff9fa!important;
+  border:1px solid #efcbd4!important;
+  border-radius:20px!important;
+  box-shadow:none!important;
+  text-align:center!important;
+}
+body[data-collection="christmas"] main.christmas-collection-page .christmas-collection-panel #empty-state[hidden]{
+  display:none!important;
+}
+body[data-collection="christmas"] main.christmas-collection-page .christmas-collection-panel #empty-state::before,
+body[data-collection="christmas"] main.christmas-collection-page .christmas-collection-panel #empty-state::after{
+  content:none!important;
+  display:none!important;
+}
+body[data-collection="christmas"] main.christmas-collection-page .christmas-collection-panel #empty-state :is(h2,p){
+  font-family:"Quicksand",sans-serif!important;
+  color:var(--christmas-ink)!important;
+  -webkit-text-fill-color:var(--christmas-ink)!important;
+  text-shadow:none!important;
+}
+body[data-collection="christmas"] main.christmas-collection-page .christmas-collection-panel #empty-state h2{
+  font-size:clamp(21px,2.7vw,29px)!important;
+  line-height:1.25!important;
+  margin:0 auto 12px!important;
+}
+body[data-collection="christmas"] main.christmas-collection-page .christmas-collection-panel #empty-state p{
+  font-size:clamp(14px,1.8vw,16px)!important;
+  line-height:1.6!important;
+  margin:0 auto 12px!important;
+}
+body[data-collection="christmas"] main.christmas-collection-page .christmas-collection-panel :is(.page-links .btn,.catalog-card-actions .btn,.catalog-card-actions button){
+  background:#a83d56!important;
+  border-color:#a83d56!important;
+  color:#fff!important;
+  border-radius:999px!important;
+  box-shadow:0 4px 0 #efcad4!important;
+}
+body[data-collection="christmas"] main.christmas-collection-page .christmas-collection-panel :is(.page-links .btn,.catalog-card-actions .btn,.catalog-card-actions button):is(:hover,:focus-visible){
+  background:#852c43!important;
+  border-color:#852c43!important;
+}
+body[data-collection="christmas"] main.christmas-collection-page .christmas-collection-panel .catalog-add-button:disabled{
+  background:#ded4d7!important;
+  border-color:#ded4d7!important;
+  color:#715962!important;
+  box-shadow:none!important;
+  cursor:not-allowed!important;
+}
+@media(max-width:640px){
+  body[data-collection="christmas"] main.inner-page.christmas-collection-page{
+    padding:18px 14px 55px!important;
+  }
+  body[data-collection="christmas"] main.christmas-collection-page .christmas-collection-hero{
+    padding:27px 20px 32px!important;
+    gap:12px!important;
+  }
+  body[data-collection="christmas"] main.christmas-collection-page .christmas-hero-sticker{
+    width:clamp(155px,48vw,205px)!important;
+  }
+  body[data-collection="christmas"] main.christmas-collection-page .christmas-collection-panel{
+    padding:26px 19px!important;
+  }
+}

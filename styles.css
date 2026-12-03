@@ -11360,3 +11360,61 @@ body[data-collection="statement"]:has(#catalog-grid) main.inner-page{
   background-color:#f9fbff!important;
   background-image:linear-gradient(180deg,#fcfdff 0%,#eff3ff 56%,#f9faff 100%)!important;
 }
+
+
+/* Desktop dropdown density: fit the boutique collection buttons without a
+   tall single-column menu. The nine existing destinations remain accessible. */
+@media (min-width:851px){
+  body:not(.admin-body) #site-sidebar>.main-nav{
+    width:min(680px,calc(100vw - 28px))!important;
+    max-width:calc(100vw - 28px)!important;
+    display:none!important;
+    grid-template-columns:repeat(3,minmax(0,1fr))!important;
+    grid-template-rows:none!important;
+    grid-auto-rows:minmax(76px,auto)!important;
+    align-content:start!important;
+    align-items:stretch!important;
+    justify-content:stretch!important;
+    gap:9px!important;
+    padding:13px!important;
+    max-height:calc(100dvh - 114px)!important;
+  }
+  body:not(.admin-body) #site-sidebar>.main-nav.is-open{
+    display:grid!important;
+  }
+  body:not(.admin-body) #site-sidebar>.main-nav a[data-nav]:not([data-nav="cart"]):not([data-nav="account"]){
+    width:100%!important;
+    min-width:0!important;
+    min-height:76px!important;
+    height:100%!important;
+    padding:9px 10px!important;
+    gap:9px!important;
+    font:700 clamp(14px,1.3vw,17px)/1.18 Georgia,'Times New Roman',serif!important;
+    text-align:left!important;
+    overflow:hidden!important;
+  }
+  body:not(.admin-body) #site-sidebar>.main-nav a[data-nav] img.nav-sticker,
+  body:not(.admin-body) #site-sidebar>.main-nav a[data-nav] img.figurines-nav-sticker{
+    flex:0 0 42px!important;
+    width:42px!important;
+    min-width:42px!important;
+    max-width:42px!important;
+    height:42px!important;
+  }
+  body:not(.admin-body) #site-sidebar>.main-nav a[data-nav]:not([data-nav="cart"]):not([data-nav="account"])>span:not(.cart-count){
+    min-width:0!important;
+    overflow-wrap:break-word!important;
+  }
+}
+@media (min-width:851px) and (max-width:1140px){
+  body:not(.admin-body) #site-sidebar>.main-nav{
+    width:min(520px,calc(100vw - 28px))!important;
+    grid-template-columns:repeat(2,minmax(0,1fr))!important;
+    grid-auto-rows:minmax(68px,auto)!important;
+    gap:8px!important;
+  }
+  body:not(.admin-body) #site-sidebar>.main-nav a[data-nav]:not([data-nav="cart"]):not([data-nav="account"]){
+    min-height:68px!important;
+    font-size:16px!important;
+  }
+}

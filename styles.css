@@ -8117,3 +8117,28 @@ body[data-collection="halloween"] main.halloween-collection-page .halloween-coll
   --season-feature-edge:#8355ad;
   --season-feature-ink:#43265b;
 }
+
+
+/* Homepage stitch consistency: the rotating Christmas/featured tile must use
+   precisely the same dashed inset as the five ordinary collection cards. */
+.page-main .home-shortcuts a[href]::before,
+.page-main .home-shortcuts a#home-featured-season[data-featured-season]::before,
+.page-main .home-shortcuts a#home-featured-season:not([data-featured-season])::before{
+  content:""!important;
+  position:absolute!important;
+  inset:7px!important;
+  border:2px dashed rgba(255,255,255,.82)!important;
+  border-radius:16px!important;
+  filter:none!important;
+  opacity:1!important;
+  pointer-events:none!important;
+}
+@media(max-width:650px){
+  .page-main .home-shortcuts a[href]::before,
+  .page-main .home-shortcuts a#home-featured-season[data-featured-season]::before,
+  .page-main .home-shortcuts a#home-featured-season:not([data-featured-season])::before{
+    inset:6px!important;
+    border-width:1px!important;
+    border-radius:13px!important;
+  }
+}

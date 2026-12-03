@@ -6440,3 +6440,65 @@ body.customer-body .account-collection-page .account-collection-hero{
 .page-main > .color-page .ja-color-discovery{
   background-image:linear-gradient(145deg,#f9f6ff,#eee8ff 55%,#e0d9f6)!important;
 }
+
+
+/* Plushies strawberry-milk refresh: match the actual bunny/bow/heart sticker.
+   Pink is the dominant hero color; warm ivory replaces the unrelated mint. */
+body:has(>.gingham-strip + #site-sidebar + .plushie-collection-page){
+  background:#fff8f6!important;
+}
+.page-main.plushie-collection-page{
+  --ja-gradient-top:#fffaf7;
+  --ja-gradient-mid:#fff0f3;
+  --ja-gradient-end:#fff7fa;
+  --ja-hero-a:#f7bfd4;
+  --ja-hero-b:#f2abc8;
+  --ja-hero-c:#eaa0be;
+  --ja-hero-edge:#d688a8;
+  --ja-panel-edge:#e8bfd0;
+  --ja-panel-shadow:#f7e3e9;
+  --plush-ink:#684054!important;
+  --plush-edge:#d688a8!important;
+  --plush-pink:#f2abc8!important;
+  --ja-cta:#985371;
+  --ja-cta-hover:#773c57;
+  background:linear-gradient(180deg,#fffaf7 0%,#fff0f3 58%,#fff7fa 100%)!important;
+}
+.page-main.plushie-collection-page .plushie-hero{
+  background:linear-gradient(140deg,#f7bfd4 0%,#f2abc8 54%,#eaa0be 100%)!important;
+  border-color:#d688a8!important;
+  color:#684054!important;
+  box-shadow:0 7px 0 #f5d7e2,0 15px 25px rgba(104,64,84,.12)!important;
+}
+.page-main.plushie-collection-page .plushie-eyebrow,
+.page-main.plushie-collection-page .plushie-hero :is(h1,p){
+  color:#684054!important;
+}
+.page-main.plushie-collection-page .plushie-collection-panel{
+  background:#fffefd!important;
+  border-color:#e8bfd0!important;
+  box-shadow:0 6px 0 #f7e3e9!important;
+  color:#684054!important;
+}
+.page-main.plushie-collection-page .plushie-panel-intro :is(h2,p){
+  color:#684054!important;
+}
+.page-main.plushie-collection-page a.plushie-visit-link{
+  background:#985371!important;
+  border-color:#985371!important;
+  color:#fff!important;
+}
+.page-main.plushie-collection-page a.plushie-visit-link:is(:hover,:focus-visible){
+  background:#773c57!important;
+  border-color:#773c57!important;
+}
+#site-sidebar .main-nav a[data-nav="plushies"]{
+  --nav-hero-mid:#f2abc8;
+  --nav-page-fill:#f2abc8;
+  --nav-page-edge:#d688a8;
+  --nav-page-ink:#684054;
+  --sticker-bg:#f2abc8;
+  --sticker-edge:#d688a8;
+  --sticker-ink:#684054;
+}
+/* Preserve the matching single-hue tonal nav gradient on desktop/mobile. */

@@ -11687,24 +11687,22 @@ body[data-collection="statement"]:has(#catalog-grid) main.inner-page{
   --nav-page-ink:var(--ja-christmas-ink);
 }
 
-/* Summer sticker: larger artwork while retaining responsive containment. */
+/* Summer sticker: consistent card and hero size, no image overlap. */
 body[data-collection="summer"] main.summer-collection-page .summer-hero-sticker{
-  width:clamp(260px,36vw,355px)!important;
-  max-width:96%!important;
+  display:block!important;
+  width:clamp(210px,29vw,280px)!important;
+  height:auto!important;
+  max-width:86%!important;
+  transform:none!important;
+  margin:4px auto!important;
 }
 .page-main .seasonal-page .seasonal-grid .season-card.summer .season-artwork{
-  transform:scale(1.4);
-  transform-origin:center;
+  transform:none!important;
+  transform-origin:center!important;
 }
 @media(max-width:640px){
   body[data-collection="summer"] main.summer-collection-page .summer-hero-sticker{
-    width:clamp(265px,76vw,335px)!important;
+    width:clamp(205px,61vw,275px)!important;
+    max-width:86%!important;
   }
-}
-
-/* Summer hero: compensate for extra transparent image padding. */
-body[data-collection="summer"] main.summer-collection-page .summer-hero-sticker{
-  transform:scale(1.25)!important;
-  transform-origin:center!important;
-  margin:20px auto!important;
 }

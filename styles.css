@@ -11725,22 +11725,8 @@ body:not(.admin-body) .page-main.seasonal-collection-page .seasonal-collection-h
   }
 }
 
-/* Seasonal tree artwork: compensate for the transparent margins in the new PNG. */
-#site-sidebar .main-nav a[data-nav="seasonal"] img.nav-sticker{
-  scale:1.20;
-  transform-origin:center;
-  padding:0!important;
-}
+/* Seasonal tree: enlarge the artwork inside the standard icon bubble, not the bubble. */
+#site-sidebar .main-nav a[data-nav="seasonal"] img.nav-sticker,
 .page-main .home-shortcuts a[href="seasonal.html"] img.card-icon{
-  scale:1.20;
-  transform-origin:center;
-  padding:0!important;
-}
-@media(min-width:851px){
-  body:not(.admin-body) #site-sidebar>.main-nav a[data-nav="seasonal"] img.nav-sticker{
-    flex:0 0 50px!important;
-    width:50px!important;height:50px!important;
-    min-width:50px!important;max-width:50px!important;
-    scale:1;
-  }
+  content:url("images/seasonal-tree-compact.svg");
 }

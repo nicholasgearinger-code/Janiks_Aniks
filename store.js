@@ -24,7 +24,7 @@
     spring:{label:'Spring collection',image:'images/Kawaii%20Bunny%20with%20Pastel%20Flowers.png'},
     summer:{label:'Summer collection',image:'images/Kawaii%20Summer%20Sun%20Sticker%20%281%29.png'},
     fall:{label:'Fall collection',image:'images/fall-black-outline.png'},
-    halloween:{label:'Halloween collection',image:'images/Kawaii%20Purple%20Pumpkin%20Candy%20Sticker.png'},
+    halloween:{label:'Halloween collection',image:'images/Kawaii%20Purple%20Pumpkin%20Candy%20Sticker%20%281%29.png'},
     christmas:{label:'Christmas',image:'images/IMG_6043.png'}
   };
   function updateSeasonalNav(){

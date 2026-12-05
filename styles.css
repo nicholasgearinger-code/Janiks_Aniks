@@ -6274,44 +6274,44 @@ body.customer-body .account-collection-page .account-collection-hero{
   color:var(--nav-page-ink)!important;
 }
 #site-sidebar .main-nav a[data-nav="shop"]{
-  --nav-hero-start:#ffe4c7;--nav-hero-mid:#f7c5ab;--nav-hero-end:#f2adad;
-  --nav-page-edge:#d99a9b;--nav-page-ink:#6c3e43;
+  --nav-hero-start:#ffe4c7;--nav-hero-mid:var(--ja-shop-accent);--nav-hero-end:#f2adad;
+  --nav-page-edge:var(--ja-shop-edge);--nav-page-ink:var(--ja-shop-ink);
 }
 #site-sidebar .main-nav a[data-nav="statement"]{
-  --nav-hero-start:#d0e0ff;--nav-hero-mid:#9dbbf7;--nav-hero-end:#c8d8fd;
-  --nav-page-edge:#6487d3;--nav-page-ink:#253c78;
+  --nav-hero-start:#d0e0ff;--nav-hero-mid:var(--ja-statement-accent);--nav-hero-end:#c8d8fd;
+  --nav-page-edge:var(--ja-statement-edge);--nav-page-ink:var(--ja-statement-ink);
 }
 #site-sidebar .main-nav a[data-nav="seasonal"]{
-  --nav-hero-start:#ddf3df;--nav-hero-mid:#a9d8bd;--nav-hero-end:#d5eecf;
-  --nav-page-edge:#78ad91;--nav-page-ink:#295a4b;
+  --nav-hero-start:#ddf3df;--nav-hero-mid:var(--ja-seasonal-accent);--nav-hero-end:#d5eecf;
+  --nav-page-edge:var(--ja-seasonal-edge);--nav-page-ink:var(--ja-seasonal-ink);
 }
 #site-sidebar .main-nav a[data-nav="plushies"]{
-  --nav-hero-start:#dbf4e8;--nav-hero-mid:#a8dcc5;--nav-hero-end:#f1c5d5;
-  --nav-page-edge:#83bda8;--nav-page-ink:#275b4b;
+  --nav-hero-start:#dbf4e8;--nav-hero-mid:var(--ja-plushies-accent);--nav-hero-end:#f1c5d5;
+  --nav-page-edge:var(--ja-plushies-edge);--nav-page-ink:var(--ja-plushies-ink);
 }
 #site-sidebar .main-nav a[data-nav="figurines"]{
-  --nav-hero-start:#ead9fb;--nav-hero-mid:#d8b9ef;--nav-hero-end:#f6c3d7;
-  --nav-page-edge:#c998cf;--nav-page-ink:#633f57;
+  --nav-hero-start:#ead9fb;--nav-hero-mid:var(--ja-figurines-accent);--nav-hero-end:#f6c3d7;
+  --nav-page-edge:var(--ja-figurines-edge);--nav-page-ink:var(--ja-figurines-ink);
 }
 #site-sidebar .main-nav a[data-nav="payments"]{
-  --nav-hero-start:#ffefbe;--nav-hero-mid:#f5d17f;--nav-hero-end:#f4b9b9;
-  --nav-page-edge:#d4aa59;--nav-page-ink:#62471e;
+  --nav-hero-start:#ffefbe;--nav-hero-mid:var(--ja-payments-accent);--nav-hero-end:#f4b9b9;
+  --nav-page-edge:var(--ja-payments-edge);--nav-page-ink:var(--ja-payments-ink);
 }
 #site-sidebar .main-nav a[data-nav="visit"]{
-  --nav-hero-start:#ffe0d4;--nav-hero-mid:#f1a7b2;--nav-hero-end:#f7c9b8;
-  --nav-page-edge:#d99ba9;--nav-page-ink:#713d52;
+  --nav-hero-start:#ffe0d4;--nav-hero-mid:var(--ja-visit-accent);--nav-hero-end:#f7c9b8;
+  --nav-page-edge:var(--ja-visit-edge);--nav-page-ink:var(--ja-visit-ink);
 }
 #site-sidebar .main-nav a[data-nav="contact"]{
-  --nav-hero-start:#ffe5cf;--nav-hero-mid:#f7c7a3;--nav-hero-end:#ddb5db;
-  --nav-page-edge:#d7a5b9;--nav-page-ink:#65405d;
+  --nav-hero-start:#ffe5cf;--nav-hero-mid:var(--ja-contact-accent);--nav-hero-end:#ddb5db;
+  --nav-page-edge:var(--ja-contact-edge);--nav-page-ink:var(--ja-contact-ink);
 }
 #site-sidebar .main-nav a[data-nav="cart"]{
-  --nav-hero-start:#fbd9e5;--nav-hero-mid:#e78cab;--nav-hero-end:#f4bfd1;
-  --nav-page-edge:#bd6787;--nav-page-ink:#612d42;
+  --nav-hero-start:#fbd9e5;--nav-hero-mid:var(--ja-cart-accent);--nav-hero-end:#f4bfd1;
+  --nav-page-edge:var(--ja-cart-edge);--nav-page-ink:var(--ja-cart-ink);
 }
 #site-sidebar .main-nav a[data-nav="account"]{
-  --nav-hero-start:#f7e0ef;--nav-hero-mid:#e7c8dc;--nav-hero-end:#f5c2d5;
-  --nav-page-edge:#c69bb9;--nav-page-ink:#65415a;
+  --nav-hero-start:#f7e0ef;--nav-hero-mid:var(--ja-account-accent);--nav-hero-end:#f5c2d5;
+  --nav-page-edge:var(--ja-account-edge);--nav-page-ink:var(--ja-account-ink);
 }
 /* The rotating seasonal button must follow the featured season, while
    preserving the current seasonal hero colors when no feature is selected. */
@@ -6493,10 +6493,10 @@ body:has(>.gingham-strip + #site-sidebar + .plushie-collection-page){
   border-color:#773c57!important;
 }
 #site-sidebar .main-nav a[data-nav="plushies"]{
-  --nav-hero-mid:#f2abc8;
+  --nav-hero-mid:var(--ja-plushies-accent);
   --nav-page-fill:#f2abc8;
-  --nav-page-edge:#d688a8;
-  --nav-page-ink:#684054;
+  --nav-page-edge:var(--ja-plushies-edge);
+  --nav-page-ink:var(--ja-plushies-ink);
   --sticker-bg:#f2abc8;
   --sticker-edge:#d688a8;
   --sticker-ink:#684054;
@@ -6528,11 +6528,11 @@ body:has(>.gingham-strip + #site-sidebar + .plushie-collection-page){
   --home-card-edge:#c998cf;--home-card-ink:#633f57;
 }
 /* Match nav and homepage fills exactly on the same collection links. */
-#site-sidebar .main-nav a[data-nav="shop"]{--nav-hero-mid:#f7c5ab;}
-#site-sidebar .main-nav a[data-nav="statement"]{--nav-hero-mid:#9dbbf7;}
-#site-sidebar .main-nav a[data-nav="seasonal"]{--nav-hero-mid:#a9d8bd;}
-#site-sidebar .main-nav a[data-nav="plushies"]{--nav-hero-mid:#f2abc8;}
-#site-sidebar .main-nav a[data-nav="figurines"]{--nav-hero-mid:#d8b9ef;}
+#site-sidebar .main-nav a[data-nav="shop"]{--nav-hero-mid:var(--ja-shop-accent);}
+#site-sidebar .main-nav a[data-nav="statement"]{--nav-hero-mid:var(--ja-statement-accent);}
+#site-sidebar .main-nav a[data-nav="seasonal"]{--nav-hero-mid:var(--ja-seasonal-accent);}
+#site-sidebar .main-nav a[data-nav="plushies"]{--nav-hero-mid:var(--ja-plushies-accent);}
+#site-sidebar .main-nav a[data-nav="figurines"]{--nav-hero-mid:var(--ja-figurines-accent);}
 /* Apply the same gentle single-hue gradient to the home tiles as the nav. */
 .page-main .home-shortcuts a[href="shop.html"],
 .page-main .home-shortcuts a[href="category.html?category=statement"],
@@ -8179,38 +8179,64 @@ body[data-collection="halloween"] main.halloween-collection-page .halloween-coll
 }
 
 
+/* Janiks Aniks canonical palette tokens — shared navigation + boutique canvases.
+   Holiday variants other than Christmas remain seasonally dynamic. */
+:root{
+  --ja-shop-accent:#f7c5ab;--ja-shop-edge:#d99a9b;--ja-shop-ink:#6c3e43;
+  --ja-statement-accent:#9dbbf7;--ja-statement-edge:#6487d3;--ja-statement-ink:#253c78;
+  --ja-christmas-accent:#b54558;--ja-christmas-edge:#982b41;--ja-christmas-ink:#fff9ed;
+  --ja-seasonal-accent:#a9d8bd;--ja-seasonal-edge:#78ad91;--ja-seasonal-ink:#295a4b;
+  --ja-plushies-accent:#f2abc8;--ja-plushies-edge:#d688a8;--ja-plushies-ink:#684054;
+  --ja-figurines-accent:#d8b9ef;--ja-figurines-edge:#c998cf;--ja-figurines-ink:#633f57;
+  --ja-payments-accent:#e9d5a7;--ja-payments-edge:#c9ac70;--ja-payments-ink:#634a27;
+  --ja-visit-accent:#b5d7c7;--ja-visit-edge:#84b49f;--ja-visit-ink:#315a4c;
+  --ja-contact-accent:#e6a09c;--ja-contact-edge:#c77880;--ja-contact-ink:#602c3b;
+  --ja-cart-accent:#bad2ec;--ja-cart-edge:#89acd0;--ja-cart-ink:#2e5073;
+  --ja-account-accent:#d9c9e1;--ja-account-edge:#b69ac4;--ja-account-ink:#5b4368;
+  --ja-shop-canvas-top:#fffdfb;--ja-shop-canvas-mid:#fff1e9;--ja-shop-canvas-end:#fff9f5;
+  --ja-statement-canvas-top:#fcfdff;--ja-statement-canvas-mid:#eff3ff;--ja-statement-canvas-end:#f9faff;
+  --ja-seasonal-canvas-top:#fcfefc;--ja-seasonal-canvas-mid:#edf7ef;--ja-seasonal-canvas-end:#f8fcf8;
+  --ja-plushies-canvas-top:#fffdfd;--ja-plushies-canvas-mid:#fff0f5;--ja-plushies-canvas-end:#fff9fb;
+  --ja-figurines-canvas-top:#fefcff;--ja-figurines-canvas-mid:#f5effb;--ja-figurines-canvas-end:#fbf8fe;
+  --ja-payments-canvas-top:#fffefa;--ja-payments-canvas-mid:#f8f1e4;--ja-payments-canvas-end:#fffbf3;
+  --ja-visit-canvas-top:#fcfefc;--ja-visit-canvas-mid:#edf6f1;--ja-visit-canvas-end:#f8fcfa;
+  --ja-contact-canvas-top:#fffdfd;--ja-contact-canvas-mid:#fbf0f1;--ja-contact-canvas-end:#fff9f9;
+  --ja-cart-canvas-top:#fcfdff;--ja-cart-canvas-mid:#eff5fd;--ja-cart-canvas-end:#f9fbff;
+  --ja-account-canvas-top:#fefcff;--ja-account-canvas-mid:#f4eff9;--ja-account-canvas-end:#fbf9fd;
+}
+
 /* Homepage-verified collection palette — nav mirrors the same exact midpoint,
    border, and foreground as the stitched home tiles. The featured tile rotates
    by the existing seasonal script, so its nav palette rotates with it. */
 #site-sidebar .main-nav a[data-nav="shop"]{
-  --nav-hero-mid:#f7c5ab;
-  --nav-page-edge:#d99a9b;
-  --nav-page-ink:#6c3e43;
+  --nav-hero-mid:var(--ja-shop-accent);
+  --nav-page-edge:var(--ja-shop-edge);
+  --nav-page-ink:var(--ja-shop-ink);
 }
 #site-sidebar .main-nav a[data-nav="seasonal"]{
-  --nav-hero-mid:#a9d8bd;
-  --nav-page-edge:#78ad91;
-  --nav-page-ink:#295a4b;
+  --nav-hero-mid:var(--ja-seasonal-accent);
+  --nav-page-edge:var(--ja-seasonal-edge);
+  --nav-page-ink:var(--ja-seasonal-ink);
 }
 #site-sidebar .main-nav a[data-nav="plushies"]{
-  --nav-hero-mid:#f2abc8;
-  --nav-page-edge:#d688a8;
-  --nav-page-ink:#684054;
+  --nav-hero-mid:var(--ja-plushies-accent);
+  --nav-page-edge:var(--ja-plushies-edge);
+  --nav-page-ink:var(--ja-plushies-ink);
 }
 #site-sidebar .main-nav a[data-nav="figurines"]{
-  --nav-hero-mid:#d8b9ef;
-  --nav-page-edge:#c998cf;
-  --nav-page-ink:#633f57;
+  --nav-hero-mid:var(--ja-figurines-accent);
+  --nav-page-edge:var(--ja-figurines-edge);
+  --nav-page-ink:var(--ja-figurines-ink);
 }
 #site-sidebar .main-nav a[data-nav="statement"]{
-  --nav-hero-mid:#9dbbf7;
-  --nav-page-edge:#6487d3;
-  --nav-page-ink:#253c78;
+  --nav-hero-mid:var(--ja-statement-accent);
+  --nav-page-edge:var(--ja-statement-edge);
+  --nav-page-ink:var(--ja-statement-ink);
 }
 #site-sidebar .main-nav a[data-nav="fall"]:is([data-featured-season="christmas"],:not([data-featured-season])){
-  --nav-hero-mid:#c54e61;
-  --nav-page-edge:#982b41;
-  --nav-page-ink:#fff9ed;
+  --nav-hero-mid:var(--ja-christmas-accent);
+  --nav-page-edge:var(--ja-christmas-edge);
+  --nav-page-ink:var(--ja-christmas-ink);
 }
 /* Preserve full palette matching as the rotating holiday changes. */
 #site-sidebar .main-nav a[data-nav="fall"][data-featured-season="valentines"]{
@@ -8266,29 +8292,29 @@ body[data-collection="halloween"] main.halloween-collection-page .halloween-coll
    six homepage-matched collection hues instead of competing with them.
    Keep tonal gradients, illustrated stickers, shared stitching and season rotation. */
 #site-sidebar .main-nav a[data-nav="payments"]{
-  --nav-hero-mid:#e9d5a7;
-  --nav-page-edge:#c9ac70;
-  --nav-page-ink:#634a27;
+  --nav-hero-mid:var(--ja-payments-accent);
+  --nav-page-edge:var(--ja-payments-edge);
+  --nav-page-ink:var(--ja-payments-ink);
 }
 #site-sidebar .main-nav a[data-nav="visit"]{
-  --nav-hero-mid:#b5d7c7;
-  --nav-page-edge:#84b49f;
-  --nav-page-ink:#315a4c;
+  --nav-hero-mid:var(--ja-visit-accent);
+  --nav-page-edge:var(--ja-visit-edge);
+  --nav-page-ink:var(--ja-visit-ink);
 }
 #site-sidebar .main-nav a[data-nav="contact"]{
-  --nav-hero-mid:#efc4ac;
-  --nav-page-edge:#d4a085;
-  --nav-page-ink:#704534;
+  --nav-hero-mid:var(--ja-contact-accent);
+  --nav-page-edge:var(--ja-contact-edge);
+  --nav-page-ink:var(--ja-contact-ink);
 }
 #site-sidebar .main-nav a[data-nav="cart"]{
-  --nav-hero-mid:#bad2ec;
-  --nav-page-edge:#89acd0;
-  --nav-page-ink:#2e5073;
+  --nav-hero-mid:var(--ja-cart-accent);
+  --nav-page-edge:var(--ja-cart-edge);
+  --nav-page-ink:var(--ja-cart-ink);
 }
 #site-sidebar .main-nav a[data-nav="account"]{
-  --nav-hero-mid:#d9c9e1;
-  --nav-page-edge:#b69ac4;
-  --nav-page-ink:#5b4368;
+  --nav-hero-mid:var(--ja-account-accent);
+  --nav-page-edge:var(--ja-account-edge);
+  --nav-page-ink:var(--ja-account-ink);
 }
 /* Consistent softer saturation and clear text: applies on all breakpoints and
    interaction states so older overrides cannot bring back harsh colors. */
@@ -8547,9 +8573,9 @@ body.customer-body .account-collection-page .customer-card :is(button[type="subm
 /* Contact coral-rose: deliberately separate from Shop Mugs' peach.
    Matching hue on the mobile/desktop nav and the complete contact page. */
 #site-sidebar .main-nav a[data-nav="contact"]{
-  --nav-hero-mid:#e6a09c;
-  --nav-page-edge:#c77880;
-  --nav-page-ink:#703b49;
+  --nav-hero-mid:var(--ja-contact-accent);
+  --nav-page-edge:var(--ja-contact-edge);
+  --nav-page-ink:var(--ja-contact-ink);
 }
 body.contact-theme .page-main.contact-collection-page{
   --contact-ink:#703b49!important;
@@ -11326,39 +11352,39 @@ body[data-collection="statement"]:has(#catalog-grid) main.inner-page{
    Use one restrained, page-matched wash behind the existing stitched heroes,
    white product panels and navigation. Holiday collection palettes are untouched. */
 body:not(.admin-body) .page-main.mug-collection-page{
-  background:linear-gradient(180deg,#fffdfb 0%,#fff1e9 56%,#fff9f5 100%)!important;
+  background:linear-gradient(180deg,var(--ja-shop-canvas-top) 0%,var(--ja-shop-canvas-mid) 56%,var(--ja-shop-canvas-end) 100%)!important;
 }
 body:not(.admin-body) .page-main.seasonal-collection-page{
-  background:linear-gradient(180deg,#fcfefc 0%,#edf7ef 56%,#f8fcf8 100%)!important;
+  background:linear-gradient(180deg,var(--ja-seasonal-canvas-top) 0%,var(--ja-seasonal-canvas-mid) 56%,var(--ja-seasonal-canvas-end) 100%)!important;
 }
 body:not(.admin-body) .page-main.plushie-collection-page{
-  background:linear-gradient(180deg,#fffdfd 0%,#fff0f5 56%,#fff9fb 100%)!important;
+  background:linear-gradient(180deg,var(--ja-plushies-canvas-top) 0%,var(--ja-plushies-canvas-mid) 56%,var(--ja-plushies-canvas-end) 100%)!important;
 }
 body:not(.admin-body) .page-main.figurine-collection-page{
-  background:linear-gradient(180deg,#fefcff 0%,#f5effb 56%,#fbf8fe 100%)!important;
+  background:linear-gradient(180deg,var(--ja-figurines-canvas-top) 0%,var(--ja-figurines-canvas-mid) 56%,var(--ja-figurines-canvas-end) 100%)!important;
 }
 body:not(.admin-body) .page-main.payment-collection-page{
-  background:linear-gradient(180deg,#fffefa 0%,#f8f1e4 56%,#fffbf3 100%)!important;
+  background:linear-gradient(180deg,var(--ja-payments-canvas-top) 0%,var(--ja-payments-canvas-mid) 56%,var(--ja-payments-canvas-end) 100%)!important;
 }
 body:not(.admin-body) .page-main.about-collection-page{
-  background:linear-gradient(180deg,#fcfefc 0%,#edf6f1 56%,#f8fcfa 100%)!important;
+  background:linear-gradient(180deg,var(--ja-visit-canvas-top) 0%,var(--ja-visit-canvas-mid) 56%,var(--ja-visit-canvas-end) 100%)!important;
 }
 body:not(.admin-body).contact-theme .page-main.contact-collection-page{
-  background:linear-gradient(180deg,#fffdfd 0%,#fbf0f1 56%,#fff9f9 100%)!important;
+  background:linear-gradient(180deg,var(--ja-contact-canvas-top) 0%,var(--ja-contact-canvas-mid) 56%,var(--ja-contact-canvas-end) 100%)!important;
 }
 body:not(.admin-body) main.inner-page.cart-page.cart-collection-page{
-  background:linear-gradient(180deg,#fcfdff 0%,#eff5fd 56%,#f9fbff 100%)!important;
+  background:linear-gradient(180deg,var(--ja-cart-canvas-top) 0%,var(--ja-cart-canvas-mid) 56%,var(--ja-cart-canvas-end) 100%)!important;
 }
 body.customer-body .customer-main.account-collection-page{
-  background:linear-gradient(180deg,#fefcff 0%,#f4eff9 56%,#fbf9fd 100%)!important;
+  background:linear-gradient(180deg,var(--ja-account-canvas-top) 0%,var(--ja-account-canvas-mid) 56%,var(--ja-account-canvas-end) 100%)!important;
 }
 /* Statement Mugs uses a whisper of its periwinkle accent rather than the
    former peach wash. Applies only to Statement, not rotating holiday themes. */
 body[data-collection="statement"] main.inner-page,
 body[data-collection="statement"] main.inner-page.cream,
 body[data-collection="statement"]:has(#catalog-grid) main.inner-page{
-  background-color:#f9fbff!important;
-  background-image:linear-gradient(180deg,#fcfdff 0%,#eff3ff 56%,#f9faff 100%)!important;
+  background-color:var(--ja-statement-canvas-top)!important;
+  background-image:linear-gradient(180deg,var(--ja-statement-canvas-top) 0%,var(--ja-statement-canvas-mid) 56%,var(--ja-statement-canvas-end) 100%)!important;
 }
 
 
@@ -11646,4 +11672,17 @@ body[data-collection="statement"]:has(#catalog-grid) main.inner-page{
     min-width:0!important;
     flex:1 1 auto!important;
   }
+}
+
+/* Final harmonization: text colors satisfy a >=4.5:1 contrast target on
+   the central nav tile color. Leave seasonal variants and page heroes intact. */
+#site-sidebar .main-nav a[data-nav="contact"]{
+  --nav-hero-mid:var(--ja-contact-accent);
+  --nav-page-edge:var(--ja-contact-edge);
+  --nav-page-ink:var(--ja-contact-ink);
+}
+#site-sidebar .main-nav a[data-nav="fall"]:is([data-featured-season="christmas"],:not([data-featured-season])){
+  --nav-hero-mid:var(--ja-christmas-accent);
+  --nav-page-edge:var(--ja-christmas-edge);
+  --nav-page-ink:var(--ja-christmas-ink);
 }

@@ -11725,8 +11725,3 @@ body:not(.admin-body) .page-main.seasonal-collection-page .seasonal-collection-h
   }
 }
 
-/* Seasonal tree: enlarge the artwork inside the standard icon bubble, not the bubble. */
-#site-sidebar .main-nav a[data-nav="seasonal"] img.nav-sticker,
-.page-main .home-shortcuts a[href="seasonal.html"] img.card-icon{
-  content:url("images/seasonal-tree-compact.svg");
-}

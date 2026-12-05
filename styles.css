@@ -11686,3 +11686,18 @@ body[data-collection="statement"]:has(#catalog-grid) main.inner-page{
   --nav-page-edge:var(--ja-christmas-edge);
   --nav-page-ink:var(--ja-christmas-ink);
 }
+
+/* Summer black-outline sticker: restore the visual scale of the prior artwork. */
+body[data-collection="summer"] main.summer-collection-page .summer-hero-sticker{
+  width:clamp(205px,30vw,290px)!important;
+  max-width:92%!important;
+}
+.page-main .seasonal-page .seasonal-grid .season-card.summer .season-artwork{
+  transform:scale(1.22);
+  transform-origin:center;
+}
+@media(max-width:640px){
+  body[data-collection="summer"] main.summer-collection-page .summer-hero-sticker{
+    width:clamp(205px,62vw,268px)!important;
+  }
+}

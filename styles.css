@@ -11701,3 +11701,10 @@ body[data-collection="summer"] main.summer-collection-page .summer-hero-sticker{
     width:clamp(265px,76vw,335px)!important;
   }
 }
+
+/* Summer hero: compensate for extra transparent image padding. */
+body[data-collection="summer"] main.summer-collection-page .summer-hero-sticker{
+  transform:scale(1.25)!important;
+  transform-origin:center!important;
+  margin:20px auto!important;
+}

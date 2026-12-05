@@ -45,8 +45,8 @@
     valentines: { title: "Valentine's Collection", description: 'Sweetheart gifts and lovely little surprises', image: 'images/Kawaii%20Valentine%20Heart%20Sticker.png' },
     spring: { title: 'Spring Collection', description: 'Fresh colors and cheerful favorites', image: 'images/Janiks_Aniks_Spring_Bunny_Sticker.png' },
     summer: { title: 'Summer Collection', description: 'Sunny treats and playful treasures', image: 'images/Janiks_Aniks_Summer_Sun_Sticker.png' },
-    fall: { title: 'Fall Collection', description: 'Cozy autumn favorites', image: 'images/Kawaii%20Pumpkin%20with%20Pink%20Bow%20and%20Scarf.png' },
-    halloween: { title: 'Halloween Collection', description: 'Spooky-cute surprises and little treats', image: 'images/halloween-lavender-pumpkin.webp' },
+    fall: { title: 'Fall Collection', description: 'Cozy autumn favorites', image: 'images/fall-black-outline.png' },
+    halloween: { title: 'Halloween Collection', description: 'Spooky-cute surprises and little treats', image: 'images/halloween-black-outline.png' },
     christmas: { title: 'Christmas Collection', description: 'Festive gifts and holiday favorites', image: 'images/IMG_6043.png' }
   };
 

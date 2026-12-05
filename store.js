@@ -23,8 +23,8 @@
     valentines:{label:"Valentine's collection",image:'images/Kawaii%20Valentine%20Heart%20Sticker.png'},
     spring:{label:'Spring collection',image:'images/Janiks_Aniks_Spring_Bunny_Sticker.png'},
     summer:{label:'Summer collection',image:'images/Janiks_Aniks_Summer_Sun_Sticker.png'},
-    fall:{label:'Fall collection',image:'images/Kawaii%20Pumpkin%20with%20Pink%20Bow%20and%20Scarf.png'},
-    halloween:{label:'Halloween collection',image:'images/halloween-lavender-pumpkin.webp'},
+    fall:{label:'Fall collection',image:'images/fall-black-outline.png'},
+    halloween:{label:'Halloween collection',image:'images/halloween-black-outline.png'},
     christmas:{label:'Christmas',image:'images/IMG_6043.png'}
   };
   function updateSeasonalNav(){

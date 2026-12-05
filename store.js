@@ -21,7 +21,7 @@
   }
   var seasonalNavigation={
     valentines:{label:"Valentine's collection",image:'images/ChatGPT%20Image%20Dec%205%2C%202026%20at%2003_17_27%20PM.png'},
-    spring:{label:'Spring collection',image:'images/Janiks_Aniks_Spring_Bunny_Sticker.png'},
+    spring:{label:'Spring collection',image:'images/Kawaii%20Bunny%20with%20Pastel%20Flowers.png'},
     summer:{label:'Summer collection',image:'images/Kawaii%20Summer%20Sun%20Sticker%20%281%29.png'},
     fall:{label:'Fall collection',image:'images/fall-black-outline.png'},
     halloween:{label:'Halloween collection',image:'images/Kawaii%20Purple%20Pumpkin%20Candy%20Sticker.png'},

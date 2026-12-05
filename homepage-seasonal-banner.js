@@ -43,7 +43,7 @@
 
   const cardDetails = {
     valentines: { title: "Valentine's Collection", description: 'Sweetheart gifts and lovely little surprises', image: 'images/ChatGPT%20Image%20Dec%205%2C%202026%20at%2003_17_27%20PM.png' },
-    spring: { title: 'Spring Collection', description: 'Fresh colors and cheerful favorites', image: 'images/Janiks_Aniks_Spring_Bunny_Sticker.png' },
+    spring: { title: 'Spring Collection', description: 'Fresh colors and cheerful favorites', image: 'images/Kawaii%20Bunny%20with%20Pastel%20Flowers.png' },
     summer: { title: 'Summer Collection', description: 'Sunny treats and playful treasures', image: 'images/Kawaii%20Summer%20Sun%20Sticker%20%281%29.png' },
     fall: { title: 'Fall Collection', description: 'Cozy autumn favorites', image: 'images/fall-black-outline.png' },
     halloween: { title: 'Halloween Collection', description: 'Spooky-cute surprises and little treats', image: 'images/Kawaii%20Purple%20Pumpkin%20Candy%20Sticker.png' },

@@ -6992,7 +6992,7 @@ body[data-collection="valentines"] main.valentines-collection-page .valentines-c
 }
 body[data-collection="valentines"] main.valentines-collection-page .valentines-hero-sticker{
   display:block!important;
-  width:clamp(150px,24vw,225px)!important;
+  width:clamp(180px,29vw,270px)!important;
   height:auto!important;
   max-width:80%!important;
   margin:0 auto!important;
@@ -7110,7 +7110,7 @@ body[data-collection="valentines"] main.valentines-collection-page .valentines-c
     gap:12px!important;
   }
   body[data-collection="valentines"] main.valentines-collection-page .valentines-hero-sticker{
-    width:clamp(155px,48vw,205px)!important;
+    width:clamp(185px,58vw,245px)!important;
   }
   body[data-collection="valentines"] main.valentines-collection-page .valentines-collection-panel{
     padding:26px 19px!important;

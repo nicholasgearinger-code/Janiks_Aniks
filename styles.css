@@ -11712,3 +11712,15 @@ body[data-collection="summer"] main.summer-collection-page .summer-hero-sticker{
   scale:1.12;
   transform-origin:center;
 }
+
+/* Seasonal hero tree: compensate for transparent padding in revised artwork. */
+body:not(.admin-body) .page-main.seasonal-collection-page .seasonal-collection-hero-sticker{
+  width:clamp(190px,30vw,285px)!important;
+  max-width:90%!important;
+  height:auto!important;
+}
+@media(max-width:850px){
+  body:not(.admin-body) .page-main.seasonal-collection-page .seasonal-collection-hero-sticker{
+    width:clamp(195px,60vw,260px)!important;
+  }
+}

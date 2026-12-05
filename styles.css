@@ -11706,3 +11706,9 @@ body[data-collection="summer"] main.summer-collection-page .summer-hero-sticker{
     max-width:86%!important;
   }
 }
+
+/* Valentine seasonal card: slightly enlarge artwork without changing card geometry. */
+.page-main .seasonal-page .seasonal-grid .season-card.valentines .season-artwork{
+  scale:1.12;
+  transform-origin:center;
+}

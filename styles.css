@@ -6008,7 +6008,7 @@ body:has(>.gingham-strip + #site-sidebar + .figurine-collection-page){
   --nav-page-fill:#badf9e;--nav-page-edge:#8bb972;--nav-page-ink:#3b5e35;
 }
 #site-sidebar .main-nav a[data-nav="fall"][data-featured-season="summer"]{
-  --nav-page-fill:#f5c67e;--nav-page-edge:#dc9e53;--nav-page-ink:#744d2a;
+  --nav-page-fill:#ffd3ae;--nav-page-edge:#d88f73;--nav-page-ink:#773e30;
 }
 #site-sidebar .main-nav a[data-nav]:is(:hover,:focus-visible,[aria-current="page"]){
   background:linear-gradient(145deg,
@@ -6337,8 +6337,8 @@ body.customer-body .account-collection-page .account-collection-hero{
   --nav-page-edge:#8bb972;--nav-page-ink:#3b5e35;
 }
 #site-sidebar .main-nav a[data-nav="fall"][data-featured-season="summer"]{
-  --nav-hero-start:#ffebbe;--nav-hero-mid:#f5c67e;--nav-hero-end:#ffd59c;
-  --nav-page-edge:#dc9e53;--nav-page-ink:#744d2a;
+  --nav-hero-start:#ffe4d2;--nav-hero-mid:#ffd3ae;--nav-hero-end:#ffd59c;
+  --nav-page-edge:#d88f73;--nav-page-ink:#773e30;
 }
 /* Match on both desktop and mobile even where older responsive rules applied
    their own gradient background-image. Preserve the stitched overlay. */
@@ -7345,18 +7345,18 @@ body[data-collection="spring"] main.spring-collection-page .spring-collection-pa
    collection hubs. Existing category appearance is intentionally
    bypassed; the original Summer sun sticker is displayed. */
 body[data-collection="summer"]{
-  background:#fffaf2!important;
+  background:#fff7f2!important;
 }
 body[data-collection="summer"] main.inner-page.summer-collection-page{
-  --summer-ink:#744d2a;
-  --summer-gold:#f5c67e;
-  --summer-edge:#dc9e53;
+  --summer-ink:#773e30;
+  --summer-gold:#ffd3ae;
+  --summer-edge:#d88f73;
   width:100%!important;
   max-width:none!important;
   min-height:65vh!important;
   margin:0!important;
   padding:clamp(20px,3.8vw,44px) clamp(15px,3.8vw,42px) 66px!important;
-  background:linear-gradient(180deg,#fffdf7 0%,#fff1d8 58%,#fff8ea 100%)!important;
+  background:linear-gradient(180deg,#fffaf7 0%,#ffeadf 58%,#fff4ed 100%)!important;
   color:var(--summer-ink)!important;
 }
 body[data-collection="summer"] main.summer-collection-page .summer-collection-shell{
@@ -7397,11 +7397,11 @@ body[data-collection="summer"] main.summer-collection-page .summer-collection-he
   margin:0!important;
   padding:clamp(26px,4vw,46px) clamp(22px,4vw,50px)!important;
   overflow:hidden!important;
-  background:linear-gradient(140deg,#ffebbe 0%,#f5c67e 54%,#eeb96c 100%)!important;
+  background:linear-gradient(140deg,#ffe4d2 0%,#ffd3ae 54%,#f4b38f 100%)!important;
   border:3px solid var(--summer-edge)!important;
   border-radius:26px!important;
-  box-shadow:0 7px 0 #f9e2bd,0 15px 25px rgba(113,39,60,.14)!important;
-  color:#744d2a!important;
+  box-shadow:0 7px 0 #f8dfd2,0 15px 25px rgba(113,39,60,.14)!important;
+  color:#773e30!important;
 }
 body[data-collection="summer"] main.summer-collection-page .summer-collection-hero::before{
   content:""!important;
@@ -7425,14 +7425,14 @@ body[data-collection="summer"] main.summer-collection-page .summer-collection-he
 body[data-collection="summer"] main.summer-collection-page .summer-collection-eyebrow{
   font:700 11px/1.4 "Quicksand",sans-serif!important;
   letter-spacing:.16em!important;
-  color:#744d2a!important;
+  color:#773e30!important;
 }
 body[data-collection="summer"] main.summer-collection-page .summer-collection-hero #category-title{
   margin:0!important;
   font:700 clamp(34px,5vw,50px)/1.13 "Quicksand",sans-serif!important;
   letter-spacing:-.035em!important;
-  color:#744d2a!important;
-  -webkit-text-fill-color:#744d2a!important;
+  color:#773e30!important;
+  -webkit-text-fill-color:#773e30!important;
   text-shadow:none!important;
   text-wrap:balance;
 }
@@ -7452,7 +7452,7 @@ body[data-collection="summer"] main.summer-collection-page .summer-collection-he
   max-width:49ch!important;
   margin:0 auto!important;
   font:600 clamp(15px,2vw,18px)/1.65 "Quicksand",sans-serif!important;
-  color:#744d2a!important;
+  color:#773e30!important;
   text-shadow:none!important;
 }
 body[data-collection="summer"] main.summer-collection-page .summer-collection-panel{
@@ -7463,9 +7463,9 @@ body[data-collection="summer"] main.summer-collection-page .summer-collection-pa
   margin:0!important;
   padding:clamp(24px,4vw,42px)!important;
   background:#fffefe!important;
-  border:2px solid #e8c99a!important;
+  border:2px solid #e9bda9!important;
   border-radius:24px!important;
-  box-shadow:0 6px 0 #fff0d9!important;
+  box-shadow:0 6px 0 #fff0e8!important;
   color:var(--summer-ink)!important;
 }
 body[data-collection="summer"] main.summer-collection-page .summer-panel-intro{
@@ -7488,10 +7488,10 @@ body[data-collection="summer"] main.summer-collection-page .summer-collection-pa
   margin:0!important;
 }
 body[data-collection="summer"] main.summer-collection-page .summer-collection-panel .catalog-card{
-  border:2px solid #e8c99a!important;
-  background:#fffdf8!important;
+  border:2px solid #e9bda9!important;
+  background:#fffaf7!important;
   border-radius:20px!important;
-  box-shadow:0 5px 0 #f8ead4,0 12px 20px rgba(111,54,71,.08)!important;
+  box-shadow:0 5px 0 #fae5da,0 12px 20px rgba(111,54,71,.08)!important;
 }
 body[data-collection="summer"] main.summer-collection-page .summer-collection-panel #empty-state{
   display:block;
@@ -7499,8 +7499,8 @@ body[data-collection="summer"] main.summer-collection-page .summer-collection-pa
   max-width:750px!important;
   margin:0 auto!important;
   padding:clamp(20px,3vw,32px)!important;
-  background:#fffdf8!important;
-  border:1px solid #f2dfbf!important;
+  background:#fffaf7!important;
+  border:1px solid #f3d7c9!important;
   border-radius:20px!important;
   box-shadow:none!important;
   text-align:center!important;
@@ -7530,15 +7530,15 @@ body[data-collection="summer"] main.summer-collection-page .summer-collection-pa
   margin:0 auto 12px!important;
 }
 body[data-collection="summer"] main.summer-collection-page .summer-collection-panel :is(.page-links .btn,.catalog-card-actions .btn,.catalog-card-actions button){
-  background:#95602c!important;
-  border-color:#95602c!important;
+  background:#a6523e!important;
+  border-color:#a6523e!important;
   color:#fff!important;
   border-radius:999px!important;
-  box-shadow:0 4px 0 #f3dfbf!important;
+  box-shadow:0 4px 0 #f6d9ca!important;
 }
 body[data-collection="summer"] main.summer-collection-page .summer-collection-panel :is(.page-links .btn,.catalog-card-actions .btn,.catalog-card-actions button):is(:hover,:focus-visible){
-  background:#73471f!important;
-  border-color:#73471f!important;
+  background:#803d30!important;
+  border-color:#803d30!important;
 }
 body[data-collection="summer"] main.summer-collection-page .summer-collection-panel .catalog-add-button:disabled{
   background:#e5ded1!important;
@@ -8040,14 +8040,14 @@ body[data-collection="halloween"] main.halloween-collection-page .halloween-coll
   --season-button-hover:#8bb972;
 }
 .page-main .seasonal-page .seasonal-grid .season-card.summer{
-  --season-page-color:#f5c67e;
-  --season-page-edge:#dc9e53;
-  --season-page-ink:#744d2a;
-  --season-page-shadow:#f9e2bd;
+  --season-page-color:#ffd3ae;
+  --season-page-edge:#d88f73;
+  --season-page-ink:#773e30;
+  --season-page-shadow:#f8dfd2;
   --season-title-bg:rgba(255,255,255,.77);
-  --season-button-bg:#744d2a;
+  --season-button-bg:#773e30;
   --season-button-ink:#ffffff;
-  --season-button-hover:#dc9e53;
+  --season-button-hover:#d88f73;
 }
 .page-main .seasonal-page .seasonal-grid .season-card.fall{
   --season-page-color:#f1b279;
@@ -8103,9 +8103,9 @@ body[data-collection="halloween"] main.halloween-collection-page .halloween-coll
   --season-feature-ink:#3b5e35;
 }
 .page-main .home-shortcuts a#home-featured-season[data-featured-season="summer"]{
-  --season-feature-color:#f5c67e;
-  --season-feature-edge:#dc9e53;
-  --season-feature-ink:#744d2a;
+  --season-feature-color:#ffd3ae;
+  --season-feature-edge:#d88f73;
+  --season-feature-ink:#773e30;
 }
 .page-main .home-shortcuts a#home-featured-season[data-featured-season="fall"]{
   --season-feature-color:#f1b279;
@@ -8246,7 +8246,7 @@ body[data-collection="halloween"] main.halloween-collection-page .halloween-coll
   --nav-hero-mid:#badf9e;--nav-page-edge:#8bb972;--nav-page-ink:#3b5e35;
 }
 #site-sidebar .main-nav a[data-nav="fall"][data-featured-season="summer"]{
-  --nav-hero-mid:#f5c67e;--nav-page-edge:#dc9e53;--nav-page-ink:#744d2a;
+  --nav-hero-mid:#ffd3ae;--nav-page-edge:#d88f73;--nav-page-ink:#773e30;
 }
 #site-sidebar .main-nav a[data-nav="fall"][data-featured-season="fall"]{
   --nav-hero-mid:#f1b279;--nav-page-edge:#cb8956;--nav-page-ink:#75462f;

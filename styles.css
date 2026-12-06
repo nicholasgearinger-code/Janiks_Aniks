@@ -8188,9 +8188,9 @@ body[data-collection="halloween"] main.halloween-collection-page .halloween-coll
   --ja-seasonal-accent:#eed88e;--ja-seasonal-edge:#c9a94f;--ja-seasonal-ink:#6b5523;
   --ja-plushies-accent:#f2abc8;--ja-plushies-edge:#d688a8;--ja-plushies-ink:#684054;
   --ja-figurines-accent:#d8b9ef;--ja-figurines-edge:#c998cf;--ja-figurines-ink:#633f57;
-  --ja-payments-accent:#e9d5a7;--ja-payments-edge:#c9ac70;--ja-payments-ink:#634a27;
-  --ja-visit-accent:#b5d7c7;--ja-visit-edge:#84b49f;--ja-visit-ink:#315a4c;
-  --ja-contact-accent:#e6a09c;--ja-contact-edge:#c77880;--ja-contact-ink:#602c3b;
+  --ja-payments-accent:#bfd9cf;--ja-payments-edge:#82ad9b;--ja-payments-ink:#365f53;
+  --ja-visit-accent:#d0ddeb;--ja-visit-edge:#9bacbf;--ja-visit-ink:#425c76;
+  --ja-contact-accent:#e8aaa5;--ja-contact-edge:#ca8082;--ja-contact-ink:#773d47;
   --ja-cart-accent:#a5e3ed;--ja-cart-edge:#65b9c9;--ja-cart-ink:#286775;
   --ja-account-accent:#d9c9e1;--ja-account-edge:#b69ac4;--ja-account-ink:#5b4368;
   --ja-shop-canvas-top:#fffdfb;--ja-shop-canvas-mid:#fff1e9;--ja-shop-canvas-end:#fff9f5;
@@ -8198,8 +8198,8 @@ body[data-collection="halloween"] main.halloween-collection-page .halloween-coll
   --ja-seasonal-canvas-top:#fffdf6;--ja-seasonal-canvas-mid:#fbf3d9;--ja-seasonal-canvas-end:#fffbeF;
   --ja-plushies-canvas-top:#fffdfd;--ja-plushies-canvas-mid:#fff0f5;--ja-plushies-canvas-end:#fff9fb;
   --ja-figurines-canvas-top:#fefcff;--ja-figurines-canvas-mid:#f5effb;--ja-figurines-canvas-end:#fbf8fe;
-  --ja-payments-canvas-top:#fffefa;--ja-payments-canvas-mid:#f8f1e4;--ja-payments-canvas-end:#fffbf3;
-  --ja-visit-canvas-top:#fcfefc;--ja-visit-canvas-mid:#edf6f1;--ja-visit-canvas-end:#f8fcfa;
+  --ja-payments-canvas-top:#f9fdfb;--ja-payments-canvas-mid:#edf6f1;--ja-payments-canvas-end:#f8fcfa;
+  --ja-visit-canvas-top:#fcfdff;--ja-visit-canvas-mid:#eef4fa;--ja-visit-canvas-end:#f8fbff;
   --ja-contact-canvas-top:#fffdfd;--ja-contact-canvas-mid:#fbf0f1;--ja-contact-canvas-end:#fff9f9;
   --ja-cart-canvas-top:#f3fbfd;--ja-cart-canvas-mid:#e5f7fa;--ja-cart-canvas-end:#f0fafc;
   --ja-account-canvas-top:#fefcff;--ja-account-canvas-mid:#f4eff9;--ja-account-canvas-end:#fbf9fd;
@@ -8355,91 +8355,91 @@ body[data-collection="halloween"] main.halloween-collection-page .halloween-coll
    corresponding navigation buttons. Preserve their existing markup,
    illustrations, forms, cart, and account behaviors. */
 .page-main.payment-collection-page{
-  --payment-ink:#634a27!important;--payment-edge:#c9ac70!important;
-  --ja-hero-b:#e9d5a7!important;
-  --ja-hero-edge:#c9ac70!important;
-  --ja-panel-edge:#e6d8b6!important;
-  --ja-panel-shadow:#f5ecd9!important;
-  --ja-cta:#80613a;--ja-cta-hover:#674b2c;
-  background:linear-gradient(180deg,#fefcf6 0%,#f6eedb 58%,#fffaf0 100%)!important;
+  --payment-ink:#365f53!important;--payment-edge:#82ad9b!important;
+  --ja-hero-b:#bfd9cf!important;
+  --ja-hero-edge:#82ad9b!important;
+  --ja-panel-edge:#c6dfd5!important;
+  --ja-panel-shadow:#e2f0e9!important;
+  --ja-cta:#376b59;--ja-cta-hover:#295444;
+  background:linear-gradient(180deg,#f9fdfb 0%,#edf6f1 58%,#f8fcfa 100%)!important;
 }
 .page-main.payment-collection-page .payment-collection-hero{
   background:linear-gradient(140deg,
-    color-mix(in srgb,#e9d5a7 80%,white),#e9d5a7 54%,
-    color-mix(in srgb,#e9d5a7 94%,black))!important;
-  border-color:#c9ac70!important;
-  box-shadow:0 7px 0 #f3e8cc,0 15px 25px rgba(99,74,39,.12)!important;
-  color:#634a27!important;
+    color-mix(in srgb,#bfd9cf 80%,white),#bfd9cf 54%,
+    color-mix(in srgb,#bfd9cf 94%,black))!important;
+  border-color:#82ad9b!important;
+  box-shadow:0 7px 0 #dceee4,0 15px 25px rgba(54,95,83,.12)!important;
+  color:#365f53!important;
 }
 .page-main.payment-collection-page .payment-collection-hero :is(h1,p,.payment-collection-eyebrow){
-  color:#634a27!important;
+  color:#365f53!important;
 }
 .page-main.payment-collection-page > .payment-collection-shell > .payments-page{
-  background:#fff!important;border-color:#e6d8b6!important;
-  box-shadow:0 6px 0 #f5ecd9!important;
+  background:#fff!important;border-color:#c6dfd5!important;
+  box-shadow:0 6px 0 #e2f0e9!important;
 }
 .page-main.payment-collection-page .payments-page > .pay.pink{
-  background:#fbf6e9!important;border-color:#e6d8b6!important;
-  color:#634a27!important;
+  background:#f0f8f4!important;border-color:#c6dfd5!important;
+  color:#365f53!important;
 }
 .page-main.payment-collection-page .payments-page :is(.pay h2,.pay-list h3){
-  color:#634a27!important;
+  color:#365f53!important;
 }
 .page-main.payment-collection-page .payments-page .pay-list li{
-  border-color:#e6d8b6!important;box-shadow:0 4px 0 #f5ecd9!important;
+  border-color:#c6dfd5!important;box-shadow:0 4px 0 #e2f0e9!important;
 }
 .page-main.payment-collection-page .payments-page :is(.pay-list p,.pay .fine){
-  color:#68573f!important;
+  color:#436657!important;
 }
 .page-main.payment-collection-page .payments-page > a.btn{
-  background:#80613a!important;border-color:#80613a!important;color:#fff!important;
+  background:#376b59!important;border-color:#376b59!important;color:#fff!important;
 }
 .page-main.payment-collection-page .payments-page > a.btn:is(:hover,:focus-visible){
-  background:#674b2c!important;border-color:#674b2c!important;
+  background:#295444!important;border-color:#295444!important;
 }
 
-/* About Us — eucalyptus, matching the green navigation tile. */
+/* About Us — dusty blue, matching the navigation tile. */
 .page-main.about-collection-page{
-  --about-ink:#315a4c!important;--about-edge:#84b49f!important;
-  --ja-hero-b:#b5d7c7!important;--ja-hero-edge:#84b49f!important;
-  --ja-panel-edge:#c5dfd2!important;--ja-panel-shadow:#e1f0e8!important;
-  --ja-cta:#376b59;--ja-cta-hover:#295444;
-  background:linear-gradient(180deg,#f9fdfb 0%,#eaf5ef 58%,#f5fbf7 100%)!important;
+  --about-ink:#425c76!important;--about-edge:#9bacbf!important;
+  --ja-hero-b:#d0ddeb!important;--ja-hero-edge:#9bacbf!important;
+  --ja-panel-edge:#d1deeb!important;--ja-panel-shadow:#e5edf6!important;
+  --ja-cta:#496781;--ja-cta-hover:#344e68;
+  background:linear-gradient(180deg,#fcfdff 0%,#eef4fa 58%,#f8fbff 100%)!important;
 }
 .page-main.about-collection-page .about-collection-hero{
   background:linear-gradient(140deg,
-    color-mix(in srgb,#b5d7c7 80%,white),#b5d7c7 54%,
-    color-mix(in srgb,#b5d7c7 94%,black))!important;
-  border-color:#84b49f!important;
-  box-shadow:0 7px 0 #dceee4,0 15px 25px rgba(49,90,76,.12)!important;
-  color:#315a4c!important;
+    color-mix(in srgb,#d0ddeb 80%,white),#d0ddeb 54%,
+    color-mix(in srgb,#d0ddeb 94%,black))!important;
+  border-color:#9bacbf!important;
+  box-shadow:0 7px 0 #dce7f2,0 15px 25px rgba(66,92,118,.12)!important;
+  color:#425c76!important;
 }
 .page-main.about-collection-page .about-collection-hero :is(h1,p,.about-collection-eyebrow),
 .page-main.about-collection-page :is(.about-story h2,.about-visit-panel h2,.about-pickup-note h2,.about-section-kicker){
-  color:#315a4c!important;
+  color:#425c76!important;
 }
 .page-main.about-collection-page .about-content{
-  background:#fff!important;border-color:#c5dfd2!important;
-  box-shadow:0 6px 0 #e1f0e8!important;
+  background:#fff!important;border-color:#d1deeb!important;
+  box-shadow:0 6px 0 #e5edf6!important;
 }
 .page-main.about-collection-page :is(.about-story,.about-visit-panel){
-  background:linear-gradient(155deg,#fff,#edf7f1)!important;
-  border-color:#c5dfd2!important;
+  background:linear-gradient(155deg,#fff,#f0f5fb)!important;
+  border-color:#d1deeb!important;
 }
 .page-main.about-collection-page :is(.about-story p,.about-visit-panel p,.about-pickup-note p){
-  color:#436657!important;
+  color:#4b6278!important;
 }
 .page-main.about-collection-page .about-pickup-note{
-  background:#f8fcf9!important;border-color:#c5dfd2!important;
+  background:#f8fbff!important;border-color:#d1deeb!important;
 }
 .page-main.about-collection-page .about-visit-actions a.btn:not(.about-secondary-button){
-  background:#376b59!important;border-color:#376b59!important;color:#fff!important;
+  background:#496781!important;border-color:#496781!important;color:#fff!important;
 }
 .page-main.about-collection-page .about-visit-actions a.btn:not(.about-secondary-button):is(:hover,:focus-visible){
-  background:#295444!important;border-color:#295444!important;
+  background:#344e68!important;border-color:#344e68!important;
 }
 .page-main.about-collection-page .about-visit-actions a.about-secondary-button{
-  background:#fff!important;border-color:#84b49f!important;color:#315a4c!important;
+  background:#fff!important;border-color:#9bacbf!important;color:#425c76!important;
 }
 
 /* Contact — warmer peach matching its navigation tile. */
@@ -8578,10 +8578,10 @@ body.customer-body .account-collection-page .customer-card :is(button[type="subm
   --nav-page-ink:var(--ja-contact-ink);
 }
 body.contact-theme .page-main.contact-collection-page{
-  --contact-ink:#703b49!important;
-  --contact-edge:#c77880!important;
-  --ja-hero-b:#e6a09c!important;
-  --ja-hero-edge:#c77880!important;
+  --contact-ink:#773d47!important;
+  --contact-edge:#ca8082!important;
+  --ja-hero-b:#e8aaa5!important;
+  --ja-hero-edge:#ca8082!important;
   --ja-panel-edge:#e8bcc0!important;
   --ja-panel-shadow:#f6dfe2!important;
   --ja-cta:#954d5c;
@@ -8590,15 +8590,15 @@ body.contact-theme .page-main.contact-collection-page{
 }
 body.contact-theme .page-main.contact-collection-page .contact-collection-hero{
   background:linear-gradient(140deg,
-    color-mix(in srgb,#e6a09c 80%,white) 0%,
-    #e6a09c 54%,
-    color-mix(in srgb,#e6a09c 94%,black) 100%)!important;
-  border-color:#c77880!important;
+    color-mix(in srgb,#e8aaa5 80%,white) 0%,
+    #e8aaa5 54%,
+    color-mix(in srgb,#e8aaa5 94%,black) 100%)!important;
+  border-color:#ca8082!important;
   box-shadow:0 7px 0 #f3d5da,0 15px 25px rgba(112,59,73,.12)!important;
-  color:#703b49!important;
+  color:#773d47!important;
 }
 body.contact-theme .page-main.contact-collection-page .contact-collection-hero :is(h1,p,.contact-collection-eyebrow){
-  color:#703b49!important;
+  color:#773d47!important;
 }
 body.contact-theme .page-main.contact-collection-page .contact-wrap{
   border-color:#e8bcc0!important;
@@ -8607,14 +8607,14 @@ body.contact-theme .page-main.contact-collection-page .contact-wrap{
 body.contact-theme .page-main.contact-collection-page :is(.contact-info,.contact-panel){
   background:linear-gradient(155deg,#fff,#fff0f1)!important;
   border-color:#e8bcc0!important;
-  color:#703b49!important;
+  color:#773d47!important;
 }
 body.contact-theme .page-main.contact-collection-page :is(.contact-info h2,.contact-panel h2,.contact-info p,.contact-heart,.contact-panel label){
-  color:#703b49!important;
+  color:#773d47!important;
 }
 body.contact-theme .page-main.contact-collection-page .contact-panel :is(input,select,textarea){
   border-color:#d8a5ad!important;
-  color:#703b49!important;
+  color:#773d47!important;
 }
 body.contact-theme .page-main.contact-collection-page .contact-panel :is(input,select,textarea):focus-visible{
   outline-color:#954d5c!important;
@@ -11813,3 +11813,7 @@ body:not(.admin-body) .page-main .home-shortcuts a:is([href="shop.html"],[href="
 body:not(.admin-body) .page-main .home-shortcuts a:is([href="shop.html"],[href="category.html?category=statement"],[href="seasonal.html"],[href="plushies.html"],[href="figurines.html"]):not(#home-featured-season)>:is(strong,small){color:var(--home-card-ink)!important;}
 body:not(.admin-body) .page-main .home-shortcuts a#home-featured-season[data-featured-season]{background-color:var(--season-feature-color)!important;background-image:linear-gradient(140deg,color-mix(in srgb,var(--season-feature-color) 80%,white),var(--season-feature-color) 54%,color-mix(in srgb,var(--season-feature-color) 94%,black))!important;border-color:var(--season-feature-edge)!important;}
 body:not(.admin-body) .page-main .home-shortcuts a#home-featured-season[data-featured-season]>:is(strong,small){color:var(--season-feature-ink)!important;}
+
+/* Utility page palette finishing touches, December 6. */
+.page-main.payment-collection-page .payments-page .pay .fine{background:#f8fcfa!important;border-color:#c6dfd5!important;}
+.page-main.payment-collection-page .payments-page>.section-lead a{color:#365f53!important;}

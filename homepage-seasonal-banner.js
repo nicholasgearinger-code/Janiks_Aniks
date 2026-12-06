@@ -47,7 +47,7 @@
     summer: { title: 'Summer Collection', description: 'Sunny treats and playful treasures', image: 'images/Kawaii%20Sunshine%20Drink%20Sticker.png' },
     fall: { title: 'Fall Collection', description: 'Cozy autumn favorites', image: 'images/Kawaii%20Pumpkin%20Scarf%20Badge%20Sticker.png' },
     halloween: { title: 'Halloween Collection', description: 'Spooky-cute surprises and little treats', image: 'images/Kawaii%20Pumpkin%20Candy%20Scalloped%20Sticker.png' },
-    christmas: { title: 'Christmas Collection', description: 'Festive gifts and holiday favorites', image: 'images/IMG_6043.png' }
+    christmas: { title: 'Christmas Collection', description: 'Festive gifts and holiday favorites', image: 'images/Kawaii%20Santa%20Christmas%20Badge%20(1).png' }
   };
 
   // Retail seasonal dates are evaluated in the store's Asia/Manila timezone.

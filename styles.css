@@ -8185,7 +8185,7 @@ body[data-collection="halloween"] main.halloween-collection-page .halloween-coll
   --ja-shop-accent:#f7c5ab;--ja-shop-edge:#d99a9b;--ja-shop-ink:#6c3e43;
   --ja-statement-accent:#9dbbf7;--ja-statement-edge:#6487d3;--ja-statement-ink:#253c78;
   --ja-christmas-accent:#b54558;--ja-christmas-edge:#982b41;--ja-christmas-ink:#fff9ed;
-  --ja-seasonal-accent:#a9d8bd;--ja-seasonal-edge:#78ad91;--ja-seasonal-ink:#295a4b;
+  --ja-seasonal-accent:#bcdda4;--ja-seasonal-edge:#8cb777;--ja-seasonal-ink:#375832;
   --ja-plushies-accent:#f2abc8;--ja-plushies-edge:#d688a8;--ja-plushies-ink:#684054;
   --ja-figurines-accent:#d8b9ef;--ja-figurines-edge:#c998cf;--ja-figurines-ink:#633f57;
   --ja-payments-accent:#e9d5a7;--ja-payments-edge:#c9ac70;--ja-payments-ink:#634a27;
@@ -8195,7 +8195,7 @@ body[data-collection="halloween"] main.halloween-collection-page .halloween-coll
   --ja-account-accent:#d9c9e1;--ja-account-edge:#b69ac4;--ja-account-ink:#5b4368;
   --ja-shop-canvas-top:#fffdfb;--ja-shop-canvas-mid:#fff1e9;--ja-shop-canvas-end:#fff9f5;
   --ja-statement-canvas-top:#fcfdff;--ja-statement-canvas-mid:#eff3ff;--ja-statement-canvas-end:#f9faff;
-  --ja-seasonal-canvas-top:#fcfefc;--ja-seasonal-canvas-mid:#edf7ef;--ja-seasonal-canvas-end:#f8fcf8;
+  --ja-seasonal-canvas-top:#fcfef9;--ja-seasonal-canvas-mid:#f2f8eb;--ja-seasonal-canvas-end:#f9fcf5;
   --ja-plushies-canvas-top:#fffdfd;--ja-plushies-canvas-mid:#fff0f5;--ja-plushies-canvas-end:#fff9fb;
   --ja-figurines-canvas-top:#fefcff;--ja-figurines-canvas-mid:#f5effb;--ja-figurines-canvas-end:#fbf8fe;
   --ja-payments-canvas-top:#fffefa;--ja-payments-canvas-mid:#f8f1e4;--ja-payments-canvas-end:#fffbf3;
@@ -11749,4 +11749,34 @@ body:not(.admin-body) main.inner-page.cart-page.cart-collection-page{
 body:not(.admin-body) .cart-collection-page .cart-collection-hero{
   background:linear-gradient(145deg,#d5f3f8,#a5e3ed)!important;
   border-color:var(--ja-cart-edge)!important;
+}
+
+/* Seasonal main collection — coordinated pistachio sticker palette. Individual holiday cards retain their own colors. */
+body:not(.admin-body) #site-sidebar .main-nav a[data-nav="seasonal"]{
+ --nav-hero-start:#e3f3cf;--nav-hero-mid:var(--ja-seasonal-accent);--nav-hero-end:#b2d399;
+ --nav-page-edge:var(--ja-seasonal-edge);--nav-page-ink:var(--ja-seasonal-ink);
+ --mobile-nav-fill:var(--ja-seasonal-accent);--mobile-nav-edge:var(--ja-seasonal-edge);--mobile-nav-ink:var(--ja-seasonal-ink);
+ background:linear-gradient(140deg,#d4eac3,var(--ja-seasonal-accent) 54%,#b2d399)!important;
+ border-color:var(--ja-seasonal-edge)!important;color:var(--ja-seasonal-ink)!important;
+ box-shadow:0 3px 0 var(--ja-seasonal-edge),0 6px 12px rgba(55,88,50,.10)!important;
+}
+body:not(.admin-body) #site-sidebar .main-nav a[data-nav="seasonal"]>span{color:var(--ja-seasonal-ink)!important;}
+body:not(.admin-body) .page-main .home-shortcuts a[href="seasonal.html"]{
+ --home-card-base:var(--ja-seasonal-accent);--home-card-hover:#b2d399;--home-card-edge:var(--ja-seasonal-edge);--home-card-ink:var(--ja-seasonal-ink);
+ background:linear-gradient(140deg,#d4eac3,var(--ja-seasonal-accent) 54%,#b2d399)!important;
+ border-color:var(--ja-seasonal-edge)!important;color:var(--ja-seasonal-ink)!important;
+}
+body:not(.admin-body) .page-main.seasonal-collection-page{
+ --seasonal-ink:var(--ja-seasonal-ink)!important;--seasonal-edge:var(--ja-seasonal-edge)!important;
+ --ja-hero-a:#d4eac3;--ja-hero-b:var(--ja-seasonal-accent);--ja-hero-c:#b2d399;
+ --ja-hero-edge:var(--ja-seasonal-edge);--ja-panel-edge:#c9dfb9;--ja-panel-shadow:#e3efd9;
+}
+body:not(.admin-body) .page-main.seasonal-collection-page .seasonal-collection-hero{
+ background:linear-gradient(140deg,#d4eac3,var(--ja-seasonal-accent) 54%,#b2d399)!important;
+ border-color:var(--ja-seasonal-edge)!important;color:var(--ja-seasonal-ink)!important;
+ box-shadow:0 7px 0 #dbeacd,0 15px 25px rgba(55,88,50,.12)!important;
+}
+body:not(.admin-body) .page-main.seasonal-collection-page :is(.seasonal-collection-eyebrow,.seasonal-collection-hero h1,.seasonal-collection-hero p,.seasonal-breadcrumb,.seasonal-breadcrumb a){color:var(--ja-seasonal-ink)!important;}
+body:not(.admin-body) .page-main.seasonal-collection-page .standalone-section.seasonal-page>.seasonal.cream{
+ background:#fff!important;border-color:#c9dfb9!important;box-shadow:0 6px 0 #e3efd9!important;color:var(--ja-seasonal-ink)!important;
 }

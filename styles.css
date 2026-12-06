@@ -8191,7 +8191,7 @@ body[data-collection="halloween"] main.halloween-collection-page .halloween-coll
   --ja-payments-accent:#e9d5a7;--ja-payments-edge:#c9ac70;--ja-payments-ink:#634a27;
   --ja-visit-accent:#b5d7c7;--ja-visit-edge:#84b49f;--ja-visit-ink:#315a4c;
   --ja-contact-accent:#e6a09c;--ja-contact-edge:#c77880;--ja-contact-ink:#602c3b;
-  --ja-cart-accent:#bad2ec;--ja-cart-edge:#89acd0;--ja-cart-ink:#2e5073;
+  --ja-cart-accent:#a7e8df;--ja-cart-edge:#61b8ab;--ja-cart-ink:#275f59;
   --ja-account-accent:#d9c9e1;--ja-account-edge:#b69ac4;--ja-account-ink:#5b4368;
   --ja-shop-canvas-top:#fffdfb;--ja-shop-canvas-mid:#fff1e9;--ja-shop-canvas-end:#fff9f5;
   --ja-statement-canvas-top:#fcfdff;--ja-statement-canvas-mid:#eff3ff;--ja-statement-canvas-end:#f9faff;
@@ -8201,7 +8201,7 @@ body[data-collection="halloween"] main.halloween-collection-page .halloween-coll
   --ja-payments-canvas-top:#fffefa;--ja-payments-canvas-mid:#f8f1e4;--ja-payments-canvas-end:#fffbf3;
   --ja-visit-canvas-top:#fcfefc;--ja-visit-canvas-mid:#edf6f1;--ja-visit-canvas-end:#f8fcfa;
   --ja-contact-canvas-top:#fffdfd;--ja-contact-canvas-mid:#fbf0f1;--ja-contact-canvas-end:#fff9f9;
-  --ja-cart-canvas-top:#fcfdff;--ja-cart-canvas-mid:#eff5fd;--ja-cart-canvas-end:#f9fbff;
+  --ja-cart-canvas-top:#f3fcfa;--ja-cart-canvas-mid:#e1f5ef;--ja-cart-canvas-end:#effbf7;
   --ja-account-canvas-top:#fefcff;--ja-account-canvas-mid:#f4eff9;--ja-account-canvas-end:#fbf9fd;
 }
 
@@ -9738,7 +9738,7 @@ body[data-collection="halloween"] main.halloween-collection-page .halloween-hero
                0 10px 17px rgba(84,31,53,.16)!important;
   }
   #site-sidebar .desktop-quick-links .desktop-quick-cart{
-    --quick-bg:#c4eee7;--quick-edge:#72bfb2;--quick-ink:#275f59;
+    --quick-bg:var(--ja-cart-accent);--quick-edge:var(--ja-cart-edge);--quick-ink:var(--ja-cart-ink);
   }
   #site-sidebar .desktop-quick-links .desktop-quick-account{
     --quick-bg:#d9c9e1;--quick-edge:#b69ac4;--quick-ink:#5b4368;
@@ -10051,7 +10051,7 @@ body[data-collection="halloween"] main.halloween-collection-page .halloween-hero
     pointer-events:none!important;
   }
   body:not(.admin-body) #site-sidebar .desktop-quick-links .desktop-quick-cart{
-    --quick-bg:#c4eee7;--quick-edge:#72bfb2;--quick-ink:#275f59;
+    --quick-bg:var(--ja-cart-accent);--quick-edge:var(--ja-cart-edge);--quick-ink:var(--ja-cart-ink);
   }
   body:not(.admin-body) #site-sidebar .desktop-quick-links .desktop-quick-account{
     --quick-bg:#d9c9e1;--quick-edge:#b69ac4;--quick-ink:#5b4368;
@@ -11731,4 +11731,22 @@ body:not(.admin-body) #site-sidebar .main-nav a[data-nav="figurines"] img.figuri
   box-shadow:none!important;
   padding:0!important;
   border-radius:0!important;
+}
+
+/* Cart sticker palette — final cross-device background coordination. */
+body:not(.admin-body) #site-sidebar .desktop-quick-links .desktop-quick-cart,
+body:not(.admin-body) #site-sidebar .main-nav a[data-nav="cart"]{
+  --quick-bg:var(--ja-cart-accent);--quick-edge:var(--ja-cart-edge);--quick-ink:var(--ja-cart-ink);
+  background:linear-gradient(145deg,#d5f6ef,#a7e8df)!important;
+  border-color:var(--ja-cart-edge)!important;
+  box-shadow:0 3px 0 #87cfc3,0 6px 12px rgba(39,95,89,.12)!important;
+}
+body:not(.admin-body):has(.cart-collection-page),
+body:not(.admin-body):has(.cart-collection-page) .page-main,
+body:not(.admin-body) main.inner-page.cart-page.cart-collection-page{
+  background:linear-gradient(180deg,var(--ja-cart-canvas-top),var(--ja-cart-canvas-mid) 56%,var(--ja-cart-canvas-end))!important;
+}
+body:not(.admin-body) .cart-collection-page .cart-collection-hero{
+  background:linear-gradient(145deg,#d5f6ef,#a7e8df)!important;
+  border-color:var(--ja-cart-edge)!important;
 }

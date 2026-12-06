@@ -11817,3 +11817,14 @@ body:not(.admin-body) .page-main .home-shortcuts a#home-featured-season[data-fea
 /* Utility page palette finishing touches, December 6. */
 .page-main.payment-collection-page .payments-page .pay .fine{background:#f8fcfa!important;border-color:#c6dfd5!important;}
 .page-main.payment-collection-page .payments-page>.section-lead a{color:#365f53!important;}
+
+/* About Us: same dusty-blue family for homepage tile, navigation and page. */
+body:not(.admin-body) .page-main .home-shortcuts a[href="visit.html"]{
+ --home-card-base:var(--ja-visit-accent)!important;--home-card-edge:var(--ja-visit-edge)!important;--home-card-ink:var(--ja-visit-ink)!important;--home-card-hover:color-mix(in srgb,var(--ja-visit-accent) 94%,black)!important;
+ background-color:var(--home-card-base)!important;background-image:linear-gradient(140deg,color-mix(in srgb,var(--home-card-base) 80%,white),var(--home-card-base) 54%,color-mix(in srgb,var(--home-card-base) 94%,black))!important;border-color:var(--home-card-edge)!important;
+}
+body:not(.admin-body) .page-main .home-shortcuts a[href="visit.html"]>:is(strong,small){color:var(--home-card-ink)!important;}
+body:not(.admin-body) .page-main.about-collection-page .about-collection-hero{background:linear-gradient(140deg,color-mix(in srgb,var(--ja-visit-accent) 80%,white),var(--ja-visit-accent) 54%,color-mix(in srgb,var(--ja-visit-accent) 94%,black))!important;border-color:var(--ja-visit-edge)!important;}
+body:not(.admin-body) .page-main.about-collection-page :is(.about-story,.about-visit-panel){background:linear-gradient(155deg,#fff,#eef4fa)!important;border-color:#d1deeb!important;}
+body:not(.admin-body) .page-main.about-collection-page .about-pickup-note a{color:var(--ja-visit-ink)!important;}
+.page-main .ja-story-visit{color:var(--ja-visit-ink);}

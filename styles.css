@@ -4195,7 +4195,7 @@ body[data-collection="statement"]:has(#catalog-grid) main.inner-page{
   background-image:linear-gradient(180deg,#e7efff 0%,#dbe7ff 62%,#e8efff 100%)!important;
 }
 body[data-collection="statement"] main.inner-page > header.page-heading{
-  background:linear-gradient(150deg,#d0e0ff 0%,#9dbbf7 100%)!important;
+  background:linear-gradient(150deg,#d0e0ff 0%,#a6b9ec 100%)!important;
   border-color:#6487d3!important;
 }
 
@@ -5893,7 +5893,7 @@ body:has(>.gingham-strip + #site-sidebar + .figurine-collection-page){
   background:linear-gradient(180deg,#fbf6ff 0%,#f4e9fa 58%,#fff2f7 100%)!important;
 }
 .page-main.figurine-collection-page .figurine-hero{
-  background:linear-gradient(140deg,#ead9fb 0%,#d8b9ef 54%,#f6c3d7 100%)!important;
+  background:linear-gradient(140deg,#ead9fb 0%,#ceade4 54%,#f6c3d7 100%)!important;
   border-color:#c998cf!important;
   color:#633f57!important;
   box-shadow:0 7px 0 #e9d7f2,0 15px 25px rgba(101,63,87,.13)!important;
@@ -5971,7 +5971,7 @@ body:has(>.gingham-strip + #site-sidebar + .figurine-collection-page){
   --nav-page-fill:#efb9ca;--nav-page-edge:#d5a2b3;--nav-page-ink:#684556;
 }
 #site-sidebar .main-nav a[data-nav="figurines"]{
-  --nav-page-fill:#d8b9ef;--nav-page-edge:#c998cf;--nav-page-ink:#633f57;
+  --nav-page-fill:#ceade4;--nav-page-edge:#c998cf;--nav-page-ink:#633f57;
 }
 #site-sidebar .main-nav a[data-nav="payments"]{
   --nav-page-fill:#edacc7;--nav-page-edge:#d690ad;--nav-page-ink:#67394e;
@@ -6135,7 +6135,7 @@ body:has(>.gingham-strip + #site-sidebar + .figurine-collection-page){
   --ja-gradient-mid:#f7e8f2;
   --ja-gradient-end:#fff1f7;
   --ja-hero-a:#f5d9e9;
-  --ja-hero-b:#d8b9ef;
+  --ja-hero-b:#ceade4;
   --ja-hero-c:#f6c3d7;
   --ja-hero-edge:#c998cf;
   --ja-panel-edge:#e3bedb;
@@ -6155,7 +6155,7 @@ body:has(>.gingham-strip + #site-sidebar + .figurine-collection-page){
 }
 .page-main.figurine-collection-page{
   --ja-gradient-top:#fbf6ff;--ja-gradient-mid:#f4e9fa;--ja-gradient-end:#fff2f7;
-  --ja-hero-a:#ead9fb;--ja-hero-b:#d8b9ef;--ja-hero-c:#f6c3d7;
+  --ja-hero-a:#ead9fb;--ja-hero-b:#ceade4;--ja-hero-c:#f6c3d7;
   --ja-hero-edge:#c998cf;--ja-panel-edge:#e3bedb;--ja-panel-shadow:#f3dfea;
 }
 .page-main.seasonal-collection-page{
@@ -6452,20 +6452,20 @@ body:has(>.gingham-strip + #site-sidebar + .plushie-collection-page){
   --ja-gradient-mid:#fff0f3;
   --ja-gradient-end:#fff7fa;
   --ja-hero-a:#f7bfd4;
-  --ja-hero-b:#f2abc8;
+  --ja-hero-b:#edb2ca;
   --ja-hero-c:#eaa0be;
   --ja-hero-edge:#d688a8;
   --ja-panel-edge:#e8bfd0;
   --ja-panel-shadow:#f7e3e9;
   --plush-ink:#684054!important;
   --plush-edge:#d688a8!important;
-  --plush-pink:#f2abc8!important;
+  --plush-pink:#edb2ca!important;
   --ja-cta:#985371;
   --ja-cta-hover:#773c57;
   background:linear-gradient(180deg,#fffaf7 0%,#fff0f3 58%,#fff7fa 100%)!important;
 }
 .page-main.plushie-collection-page .plushie-hero{
-  background:linear-gradient(140deg,#f7bfd4 0%,#f2abc8 54%,#eaa0be 100%)!important;
+  background:linear-gradient(140deg,#f7bfd4 0%,#edb2ca 54%,#eaa0be 100%)!important;
   border-color:#d688a8!important;
   color:#684054!important;
   box-shadow:0 7px 0 #f5d7e2,0 15px 25px rgba(104,64,84,.12)!important;
@@ -6494,10 +6494,10 @@ body:has(>.gingham-strip + #site-sidebar + .plushie-collection-page){
 }
 #site-sidebar .main-nav a[data-nav="plushies"]{
   --nav-hero-mid:var(--ja-plushies-accent);
-  --nav-page-fill:#f2abc8;
+  --nav-page-fill:#edb2ca;
   --nav-page-edge:var(--ja-plushies-edge);
   --nav-page-ink:var(--ja-plushies-ink);
-  --sticker-bg:#f2abc8;
+  --sticker-bg:#edb2ca;
   --sticker-edge:#d688a8;
   --sticker-ink:#684054;
 }
@@ -6512,7 +6512,7 @@ body:has(>.gingham-strip + #site-sidebar + .plushie-collection-page){
   --home-card-edge:#d99a9b;--home-card-ink:#6c3e43;
 }
 .page-main .home-shortcuts a[href="category.html?category=statement"]{
-  --home-card-base:#9dbbf7!important;--home-card-hover:#89adf1!important;
+  --home-card-base:#a6b9ec!important;--home-card-hover:#89adf1!important;
   --home-card-edge:#6487d3!important;--home-card-ink:#253c78!important;
 }
 .page-main .home-shortcuts a[href="seasonal.html"]{
@@ -6520,11 +6520,11 @@ body:has(>.gingham-strip + #site-sidebar + .plushie-collection-page){
   --home-card-edge:#78ad91;--home-card-ink:#295a4b;
 }
 .page-main .home-shortcuts a[href="plushies.html"]{
-  --home-card-base:#f2abc8;--home-card-hover:#e99fbd;
+  --home-card-base:#edb2ca;--home-card-hover:#e99fbd;
   --home-card-edge:#d688a8;--home-card-ink:#684054;
 }
 .page-main .home-shortcuts a[href="figurines.html"]{
-  --home-card-base:#d8b9ef;--home-card-hover:#cfa8e9;
+  --home-card-base:#ceade4;--home-card-hover:#cfa8e9;
   --home-card-edge:#c998cf;--home-card-ink:#633f57;
 }
 /* Match nav and homepage fills exactly on the same collection links. */
@@ -8183,21 +8183,21 @@ body[data-collection="halloween"] main.halloween-collection-page .halloween-coll
    Holiday variants other than Christmas remain seasonally dynamic. */
 :root{
   --ja-shop-accent:#f7c5ab;--ja-shop-edge:#d99a9b;--ja-shop-ink:#6c3e43;
-  --ja-statement-accent:#9dbbf7;--ja-statement-edge:#6487d3;--ja-statement-ink:#253c78;
+  --ja-statement-accent:#a6b9ec;--ja-statement-edge:#6487d3;--ja-statement-ink:#253c78;
   --ja-christmas-accent:#b54558;--ja-christmas-edge:#982b41;--ja-christmas-ink:#fff9ed;
   --ja-seasonal-accent:#eed88e;--ja-seasonal-edge:#c9a94f;--ja-seasonal-ink:#6b5523;
-  --ja-plushies-accent:#f2abc8;--ja-plushies-edge:#d688a8;--ja-plushies-ink:#684054;
-  --ja-figurines-accent:#d8b9ef;--ja-figurines-edge:#c998cf;--ja-figurines-ink:#633f57;
+  --ja-plushies-accent:#edb2ca;--ja-plushies-edge:#d688a8;--ja-plushies-ink:#684054;
+  --ja-figurines-accent:#ceade4;--ja-figurines-edge:#c998cf;--ja-figurines-ink:#633f57;
   --ja-payments-accent:#bfd9cf;--ja-payments-edge:#82ad9b;--ja-payments-ink:#365f53;
   --ja-visit-accent:#b3c7de;--ja-visit-edge:#859eb9;--ja-visit-ink:#425c76;
   --ja-contact-accent:#e8aaa5;--ja-contact-edge:#ca8082;--ja-contact-ink:#773d47;
   --ja-cart-accent:#c0e0e6;--ja-cart-edge:#83b5c1;--ja-cart-ink:#365d68;
   --ja-account-accent:#d9c9e1;--ja-account-edge:#b69ac4;--ja-account-ink:#5b4368;
   --ja-shop-canvas-top:#fffdfb;--ja-shop-canvas-mid:#fff1e9;--ja-shop-canvas-end:#fff9f5;
-  --ja-statement-canvas-top:#fcfdff;--ja-statement-canvas-mid:#eff3ff;--ja-statement-canvas-end:#f9faff;
+  --ja-statement-canvas-top:#fcfdff;--ja-statement-canvas-mid:#f0f3fc;--ja-statement-canvas-end:#f9faff;
   --ja-seasonal-canvas-top:#fffdf6;--ja-seasonal-canvas-mid:#fbf3d9;--ja-seasonal-canvas-end:#fffbeF;
-  --ja-plushies-canvas-top:#fffdfd;--ja-plushies-canvas-mid:#fff0f5;--ja-plushies-canvas-end:#fff9fb;
-  --ja-figurines-canvas-top:#fefcff;--ja-figurines-canvas-mid:#f5effb;--ja-figurines-canvas-end:#fbf8fe;
+  --ja-plushies-canvas-top:#fffdfd;--ja-plushies-canvas-mid:#fcf0f5;--ja-plushies-canvas-end:#fff9fb;
+  --ja-figurines-canvas-top:#fefcff;--ja-figurines-canvas-mid:#f3ebfa;--ja-figurines-canvas-end:#fbf8fe;
   --ja-payments-canvas-top:#f9fdfb;--ja-payments-canvas-mid:#edf6f1;--ja-payments-canvas-end:#f8fcfa;
   --ja-visit-canvas-top:#fcfdff;--ja-visit-canvas-mid:#e7eff7;--ja-visit-canvas-end:#f8fbff;
   --ja-contact-canvas-top:#fffdfd;--ja-contact-canvas-mid:#fbf0f1;--ja-contact-canvas-end:#fff9f9;
@@ -11828,3 +11828,6 @@ body:not(.admin-body) .page-main.about-collection-page .about-collection-hero{ba
 body:not(.admin-body) .page-main.about-collection-page :is(.about-story,.about-visit-panel){background:linear-gradient(155deg,#fff,#eef4fa)!important;border-color:#d1deeb!important;}
 body:not(.admin-body) .page-main.about-collection-page .about-pickup-note a{color:var(--ja-visit-ink)!important;}
 .page-main .ja-story-visit{color:var(--ja-visit-ink);}
+
+/* Synchronize refined collection hero gradients with the shared card palettes. */
+body:not(.admin-body) .page-main.figurine-collection-page .figurine-hero{background:linear-gradient(140deg,color-mix(in srgb,var(--ja-figurines-accent) 80%,white),var(--ja-figurines-accent) 54%,color-mix(in srgb,var(--ja-figurines-accent) 94%,black))!important;}

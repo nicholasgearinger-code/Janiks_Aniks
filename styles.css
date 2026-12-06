@@ -5996,16 +5996,16 @@ body:has(>.gingham-strip + #site-sidebar + .figurine-collection-page){
   --nav-page-fill:#c54e61;--nav-page-edge:#982b41;--nav-page-ink:#fff9ed;
 }
 #site-sidebar .main-nav a[data-nav="fall"][data-featured-season="fall"]{
-  --nav-page-fill:#f1b279;--nav-page-edge:#cb8956;--nav-page-ink:#75462f;
+  --nav-page-fill:#f2bf94;--nav-page-edge:#cb8956;--nav-page-ink:#75462f;
 }
 #site-sidebar .main-nav a[data-nav="fall"][data-featured-season="halloween"]{
-  --nav-page-fill:#b58cd7;--nav-page-edge:#8355ad;--nav-page-ink:#43265b;
+  --nav-page-fill:#c5a3e4;--nav-page-edge:#8355ad;--nav-page-ink:#43265b;
 }
 #site-sidebar .main-nav a[data-nav="fall"][data-featured-season="valentines"]{
-  --nav-page-fill:#f29bbe;--nav-page-edge:#d56796;--nav-page-ink:#702d4c;
+  --nav-page-fill:#f2abc6;--nav-page-edge:#d56796;--nav-page-ink:#702d4c;
 }
 #site-sidebar .main-nav a[data-nav="fall"][data-featured-season="spring"]{
-  --nav-page-fill:#badf9e;--nav-page-edge:#8bb972;--nav-page-ink:#3b5e35;
+  --nav-page-fill:#c3e3ac;--nav-page-edge:#8bb972;--nav-page-ink:#3b5e35;
 }
 #site-sidebar .main-nav a[data-nav="fall"][data-featured-season="summer"]{
   --nav-page-fill:#a8decf;--nav-page-edge:#65a99b;--nav-page-ink:#215b54;
@@ -6321,19 +6321,19 @@ body.customer-body .account-collection-page .account-collection-hero{
   --nav-page-edge:#982b41;--nav-page-ink:#fff9ed;
 }
 #site-sidebar .main-nav a[data-nav="fall"][data-featured-season="fall"]{
-  --nav-hero-start:#ffdfbf;--nav-hero-mid:#f1b279;--nav-hero-end:#e8a17a;
+  --nav-hero-start:#ffdfbf;--nav-hero-mid:#f2bf94;--nav-hero-end:#e8a17a;
   --nav-page-edge:#cb8956;--nav-page-ink:#75462f;
 }
 #site-sidebar .main-nav a[data-nav="fall"][data-featured-season="halloween"]{
-  --nav-hero-start:#dbc0eb;--nav-hero-mid:#b58cd7;--nav-hero-end:#c9a0e6;
+  --nav-hero-start:#dbc0eb;--nav-hero-mid:#c5a3e4;--nav-hero-end:#c9a0e6;
   --nav-page-edge:#8355ad;--nav-page-ink:#43265b;
 }
 #site-sidebar .main-nav a[data-nav="fall"][data-featured-season="valentines"]{
-  --nav-hero-start:#ffd9e8;--nav-hero-mid:#f29bbe;--nav-hero-end:#f6b4cf;
+  --nav-hero-start:#ffd9e8;--nav-hero-mid:#f2abc6;--nav-hero-end:#f6b4cf;
   --nav-page-edge:#d56796;--nav-page-ink:#702d4c;
 }
 #site-sidebar .main-nav a[data-nav="fall"][data-featured-season="spring"]{
-  --nav-hero-start:#e1f6d4;--nav-hero-mid:#badf9e;--nav-hero-end:#d0edc2;
+  --nav-hero-start:#e1f6d4;--nav-hero-mid:#c3e3ac;--nav-hero-end:#d0edc2;
   --nav-page-edge:#8bb972;--nav-page-ink:#3b5e35;
 }
 #site-sidebar .main-nav a[data-nav="fall"][data-featured-season="summer"]{
@@ -6903,7 +6903,7 @@ body[data-collection="valentines"]{
 }
 body[data-collection="valentines"] main.inner-page.valentines-collection-page{
   --valentines-ink:#702d4c;
-  --valentines-red:#f29bbe;
+  --valentines-red:#f2abc6;
   --valentines-edge:#d56796;
   width:100%!important;
   max-width:none!important;
@@ -6951,7 +6951,7 @@ body[data-collection="valentines"] main.valentines-collection-page .valentines-c
   margin:0!important;
   padding:clamp(26px,4vw,46px) clamp(22px,4vw,50px)!important;
   overflow:hidden!important;
-  background:linear-gradient(140deg,#ffd5e7 0%,#f29bbe 54%,#e987ad 100%)!important;
+  background:linear-gradient(140deg,#ffd5e7 0%,#f2abc6 54%,#e987ad 100%)!important;
   border:3px solid var(--valentines-edge)!important;
   border-radius:26px!important;
   box-shadow:0 7px 0 #f8d9e6,0 15px 25px rgba(113,39,60,.14)!important;
@@ -7126,7 +7126,7 @@ body[data-collection="spring"]{
 }
 body[data-collection="spring"] main.inner-page.spring-collection-page{
   --spring-ink:#3b5e35;
-  --spring-red:#badf9e;
+  --spring-red:#c3e3ac;
   --spring-edge:#8bb972;
   width:100%!important;
   max-width:none!important;
@@ -7174,7 +7174,7 @@ body[data-collection="spring"] main.spring-collection-page .spring-collection-he
   margin:0!important;
   padding:clamp(26px,4vw,46px) clamp(22px,4vw,50px)!important;
   overflow:hidden!important;
-  background:linear-gradient(140deg,#e1f6d4 0%,#badf9e 54%,#a8d38d 100%)!important;
+  background:linear-gradient(140deg,#e1f6d4 0%,#c3e3ac 54%,#a8d38d 100%)!important;
   border:3px solid var(--spring-edge)!important;
   border-radius:26px!important;
   box-shadow:0 7px 0 #dfefcf,0 15px 25px rgba(113,39,60,.14)!important;
@@ -7572,7 +7572,7 @@ body:has(> .gingham-strip + #site-sidebar + main.fall-collection-page){
 .page-main.fall-collection-page{
   --fall-ink:#75462f;
   --fall-edge:#cb8956;
-  --fall-main:#f1b279;
+  --fall-main:#f2bf94;
   display:block!important;
   width:100%!important;
   max-width:none!important;
@@ -7617,7 +7617,7 @@ body:has(> .gingham-strip + #site-sidebar + main.fall-collection-page){
   margin:0!important;
   padding:clamp(26px,4vw,46px) clamp(22px,4vw,50px)!important;
   overflow:hidden!important;
-  background:linear-gradient(140deg,#ffdfbf 0%,#f1b279 54%,#e8a17a 100%)!important;
+  background:linear-gradient(140deg,#ffdfbf 0%,#f2bf94 54%,#e8a17a 100%)!important;
   border:3px solid var(--fall-edge)!important;
   border-radius:26px!important;
   box-shadow:0 7px 0 #f6dec8,0 15px 25px rgba(119,72,45,.12)!important;
@@ -7749,7 +7749,7 @@ body[data-collection="halloween"]{
 }
 body[data-collection="halloween"] main.inner-page.halloween-collection-page{
   --halloween-ink:#43265b;
-  --halloween-purple:#b58cd7;
+  --halloween-purple:#c5a3e4;
   --halloween-edge:#8355ad;
   width:100%!important;
   max-width:none!important;
@@ -7797,7 +7797,7 @@ body[data-collection="halloween"] main.halloween-collection-page .halloween-coll
   margin:0!important;
   padding:clamp(26px,4vw,46px) clamp(22px,4vw,50px)!important;
   overflow:hidden!important;
-  background:linear-gradient(140deg,#dbc0eb 0%,#b58cd7 54%,#a374c6 100%)!important;
+  background:linear-gradient(140deg,#dbc0eb 0%,#c5a3e4 54%,#a374c6 100%)!important;
   border:3px solid var(--halloween-edge)!important;
   border-radius:26px!important;
   box-shadow:0 7px 0 #ead7f5,0 15px 25px rgba(113,39,60,.14)!important;
@@ -8020,7 +8020,7 @@ body[data-collection="halloween"] main.halloween-collection-page .halloween-coll
   --season-button-hover:#ffe8dc;
 }
 .page-main .seasonal-page .seasonal-grid .season-card.valentines{
-  --season-page-color:#f29bbe;
+  --season-page-color:#f2abc6;
   --season-page-edge:#d56796;
   --season-page-ink:#702d4c;
   --season-page-shadow:#f8d9e6;
@@ -8030,7 +8030,7 @@ body[data-collection="halloween"] main.halloween-collection-page .halloween-coll
   --season-button-hover:#d56796;
 }
 .page-main .seasonal-page .seasonal-grid .season-card.spring{
-  --season-page-color:#badf9e;
+  --season-page-color:#c3e3ac;
   --season-page-edge:#8bb972;
   --season-page-ink:#3b5e35;
   --season-page-shadow:#dfefcf;
@@ -8050,7 +8050,7 @@ body[data-collection="halloween"] main.halloween-collection-page .halloween-coll
   --season-button-hover:#65a99b;
 }
 .page-main .seasonal-page .seasonal-grid .season-card.fall{
-  --season-page-color:#f1b279;
+  --season-page-color:#f2bf94;
   --season-page-edge:#cb8956;
   --season-page-ink:#75462f;
   --season-page-shadow:#f6dec8;
@@ -8060,7 +8060,7 @@ body[data-collection="halloween"] main.halloween-collection-page .halloween-coll
   --season-button-hover:#cb8956;
 }
 .page-main .seasonal-page .seasonal-grid .season-card.halloween{
-  --season-page-color:#b58cd7;
+  --season-page-color:#c5a3e4;
   --season-page-edge:#8355ad;
   --season-page-ink:#43265b;
   --season-page-shadow:#ead7f5;
@@ -8093,12 +8093,12 @@ body[data-collection="halloween"] main.halloween-collection-page .halloween-coll
   --season-feature-ink:#fff9ed;
 }
 .page-main .home-shortcuts a#home-featured-season[data-featured-season="valentines"]{
-  --season-feature-color:#f29bbe;
+  --season-feature-color:#f2abc6;
   --season-feature-edge:#d56796;
   --season-feature-ink:#702d4c;
 }
 .page-main .home-shortcuts a#home-featured-season[data-featured-season="spring"]{
-  --season-feature-color:#badf9e;
+  --season-feature-color:#c3e3ac;
   --season-feature-edge:#8bb972;
   --season-feature-ink:#3b5e35;
 }
@@ -8108,12 +8108,12 @@ body[data-collection="halloween"] main.halloween-collection-page .halloween-coll
   --season-feature-ink:#215b54;
 }
 .page-main .home-shortcuts a#home-featured-season[data-featured-season="fall"]{
-  --season-feature-color:#f1b279;
+  --season-feature-color:#f2bf94;
   --season-feature-edge:#cb8956;
   --season-feature-ink:#75462f;
 }
 .page-main .home-shortcuts a#home-featured-season[data-featured-season="halloween"]{
-  --season-feature-color:#b58cd7;
+  --season-feature-color:#c5a3e4;
   --season-feature-edge:#8355ad;
   --season-feature-ink:#43265b;
 }
@@ -8240,19 +8240,19 @@ body[data-collection="halloween"] main.halloween-collection-page .halloween-coll
 }
 /* Preserve full palette matching as the rotating holiday changes. */
 #site-sidebar .main-nav a[data-nav="fall"][data-featured-season="valentines"]{
-  --nav-hero-mid:#f29bbe;--nav-page-edge:#d56796;--nav-page-ink:#702d4c;
+  --nav-hero-mid:#f2abc6;--nav-page-edge:#d56796;--nav-page-ink:#702d4c;
 }
 #site-sidebar .main-nav a[data-nav="fall"][data-featured-season="spring"]{
-  --nav-hero-mid:#badf9e;--nav-page-edge:#8bb972;--nav-page-ink:#3b5e35;
+  --nav-hero-mid:#c3e3ac;--nav-page-edge:#8bb972;--nav-page-ink:#3b5e35;
 }
 #site-sidebar .main-nav a[data-nav="fall"][data-featured-season="summer"]{
   --nav-hero-mid:#a8decf;--nav-page-edge:#65a99b;--nav-page-ink:#215b54;
 }
 #site-sidebar .main-nav a[data-nav="fall"][data-featured-season="fall"]{
-  --nav-hero-mid:#f1b279;--nav-page-edge:#cb8956;--nav-page-ink:#75462f;
+  --nav-hero-mid:#f2bf94;--nav-page-edge:#cb8956;--nav-page-ink:#75462f;
 }
 #site-sidebar .main-nav a[data-nav="fall"][data-featured-season="halloween"]{
-  --nav-hero-mid:#b58cd7;--nav-page-edge:#8355ad;--nav-page-ink:#43265b;
+  --nav-hero-mid:#c5a3e4;--nav-page-edge:#8355ad;--nav-page-ink:#43265b;
 }
 /* Constrain these six navigation tiles to the identical single-hue gradient
    used by the homepage buttons, regardless of older hover/mobile rules. */

@@ -8189,7 +8189,7 @@ body[data-collection="halloween"] main.halloween-collection-page .halloween-coll
   --ja-plushies-accent:#f2abc8;--ja-plushies-edge:#d688a8;--ja-plushies-ink:#684054;
   --ja-figurines-accent:#d8b9ef;--ja-figurines-edge:#c998cf;--ja-figurines-ink:#633f57;
   --ja-payments-accent:#bfd9cf;--ja-payments-edge:#82ad9b;--ja-payments-ink:#365f53;
-  --ja-visit-accent:#d0ddeb;--ja-visit-edge:#9bacbf;--ja-visit-ink:#425c76;
+  --ja-visit-accent:#b3c7de;--ja-visit-edge:#859eb9;--ja-visit-ink:#425c76;
   --ja-contact-accent:#e8aaa5;--ja-contact-edge:#ca8082;--ja-contact-ink:#773d47;
   --ja-cart-accent:#c0e0e6;--ja-cart-edge:#83b5c1;--ja-cart-ink:#365d68;
   --ja-account-accent:#d9c9e1;--ja-account-edge:#b69ac4;--ja-account-ink:#5b4368;
@@ -8199,7 +8199,7 @@ body[data-collection="halloween"] main.halloween-collection-page .halloween-coll
   --ja-plushies-canvas-top:#fffdfd;--ja-plushies-canvas-mid:#fff0f5;--ja-plushies-canvas-end:#fff9fb;
   --ja-figurines-canvas-top:#fefcff;--ja-figurines-canvas-mid:#f5effb;--ja-figurines-canvas-end:#fbf8fe;
   --ja-payments-canvas-top:#f9fdfb;--ja-payments-canvas-mid:#edf6f1;--ja-payments-canvas-end:#f8fcfa;
-  --ja-visit-canvas-top:#fcfdff;--ja-visit-canvas-mid:#eef4fa;--ja-visit-canvas-end:#f8fbff;
+  --ja-visit-canvas-top:#fcfdff;--ja-visit-canvas-mid:#e7eff7;--ja-visit-canvas-end:#f8fbff;
   --ja-contact-canvas-top:#fffdfd;--ja-contact-canvas-mid:#fbf0f1;--ja-contact-canvas-end:#fff9f9;
   --ja-cart-canvas-top:#f3fbfd;--ja-cart-canvas-mid:#edf6f8;--ja-cart-canvas-end:#f0fafc;
   --ja-account-canvas-top:#fefcff;--ja-account-canvas-mid:#f4eff9;--ja-account-canvas-end:#fbf9fd;
@@ -8400,17 +8400,17 @@ body[data-collection="halloween"] main.halloween-collection-page .halloween-coll
 
 /* About Us — dusty blue, matching the navigation tile. */
 .page-main.about-collection-page{
-  --about-ink:#425c76!important;--about-edge:#9bacbf!important;
-  --ja-hero-b:#d0ddeb!important;--ja-hero-edge:#9bacbf!important;
+  --about-ink:#425c76!important;--about-edge:#859eb9!important;
+  --ja-hero-b:#b3c7de!important;--ja-hero-edge:#859eb9!important;
   --ja-panel-edge:#d1deeb!important;--ja-panel-shadow:#e5edf6!important;
   --ja-cta:#496781;--ja-cta-hover:#344e68;
   background:linear-gradient(180deg,#fcfdff 0%,#eef4fa 58%,#f8fbff 100%)!important;
 }
 .page-main.about-collection-page .about-collection-hero{
   background:linear-gradient(140deg,
-    color-mix(in srgb,#d0ddeb 80%,white),#d0ddeb 54%,
-    color-mix(in srgb,#d0ddeb 94%,black))!important;
-  border-color:#9bacbf!important;
+    color-mix(in srgb,#b3c7de 80%,white),#b3c7de 54%,
+    color-mix(in srgb,#b3c7de 94%,black))!important;
+  border-color:#859eb9!important;
   box-shadow:0 7px 0 #dce7f2,0 15px 25px rgba(66,92,118,.12)!important;
   color:#425c76!important;
 }
@@ -8439,7 +8439,7 @@ body[data-collection="halloween"] main.halloween-collection-page .halloween-coll
   background:#344e68!important;border-color:#344e68!important;
 }
 .page-main.about-collection-page .about-visit-actions a.about-secondary-button{
-  background:#fff!important;border-color:#9bacbf!important;color:#425c76!important;
+  background:#fff!important;border-color:#859eb9!important;color:#425c76!important;
 }
 
 /* Contact — warmer peach matching its navigation tile. */

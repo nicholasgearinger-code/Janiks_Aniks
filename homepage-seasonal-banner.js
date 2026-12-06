@@ -44,7 +44,7 @@
   const cardDetails = {
     valentines: { title: "Valentine's Collection", description: 'Sweetheart gifts and lovely little surprises', image: 'images/Kawaii%20Valentine%20Heart%20Badge.png' },
     spring: { title: 'Spring Collection', description: 'Fresh colors and cheerful favorites', image: 'images/Pastel%20Green%20Bunny%20Tulip%20Sticker.png' },
-    summer: { title: 'Summer Collection', description: 'Sunny treats and playful treasures', image: 'images/Peachy%20Sunshine%20Summer%20Sticker.png' },
+    summer: { title: 'Summer Collection', description: 'Sunny treats and playful treasures', image: 'images/Tropical%20Aqua%20Summer%20Sticker.png' },
     fall: { title: 'Fall Collection', description: 'Cozy autumn favorites', image: 'images/Kawaii%20Pumpkin%20Scarf%20Badge%20Sticker.png' },
     halloween: { title: 'Halloween Collection', description: 'Spooky-cute surprises and little treats', image: 'images/Kawaii%20Pumpkin%20Candy%20Scalloped%20Sticker.png' },
     christmas: { title: 'Christmas Collection', description: 'Festive gifts and holiday favorites', image: 'images/Kawaii%20Santa%20Holly%20Holiday%20Sticker.png' }

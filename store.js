@@ -25,7 +25,7 @@
     summer:{label:'Summer collection',image:'images/Kawaii%20Sunshine%20Drink%20Sticker.png'},
     fall:{label:'Fall collection',image:'images/Kawaii%20Pumpkin%20Scarf%20Badge%20Sticker.png'},
     halloween:{label:'Halloween collection',image:'images/Kawaii%20Pumpkin%20Candy%20Scalloped%20Sticker.png'},
-    christmas:{label:'Christmas',image:'images/Kawaii%20Santa%20Christmas%20Badge%20(1).png'}
+    christmas:{label:'Christmas',image:'images/Kawaii%20Santa%20Christmas%20Badge%20Sticker.png'}
   };
   function updateSeasonalNav(){
     var nav=document.querySelector('.main-nav [data-nav="fall"]');

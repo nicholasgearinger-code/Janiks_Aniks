@@ -2885,10 +2885,10 @@ footer .footer-brand img{
   --mug-light:#bda1ed;--mug-deep:#8a65bf;--mug-border:#65438f;--mug-ink:#573378;
 }
 .page-main .shop-page .mug-style-grid .mug-style-card.character{
-  --mug-light:#ffd477;--mug-deep:#d99c36;--mug-border:#966324;--mug-ink:#714917;
+  --mug-light:#F9E39F;--mug-deep:#E5BF64;--mug-border:#D3B26A;--mug-ink:#6C5225;
 }
 .page-main .shop-page .mug-style-grid .mug-style-card.dimensional{
-  --mug-light:#84c9a3;--mug-deep:#448d72;--mug-border:#2e6d56;--mug-ink:#265c49;
+  --mug-light:#BCE3AC;--mug-deep:#91C67E;--mug-border:#83B477;--mug-ink:#315B39;
 }
 @media(min-width:900px){
   .page-main .shop-page .mug-style-grid{grid-template-columns:repeat(3,minmax(0,1fr))!important;}
@@ -8635,8 +8635,8 @@ body.contact-theme .page-main.contact-collection-page #contact-submit:not(:disab
 body[data-collection="cute"]{--mug-style-primary:#f49abb;--mug-style-edge:#d5719a;--mug-style-ink:#75304e;--mug-style-wash:#fce7ef;--mug-style-soft:#f7d6e4;}
 body[data-collection="coquette"]{--mug-style-primary:#d9a5ce;--mug-style-edge:#ad77aa;--mug-style-ink:#623859;--mug-style-wash:#f4e5f2;--mug-style-soft:#efd5ea;}
 body[data-collection="whimsy"]{--mug-style-primary:#b9a0e4;--mug-style-edge:#9175c5;--mug-style-ink:#49336d;--mug-style-wash:#eee7fa;--mug-style-soft:#e0d4f3;}
-body[data-collection="character"]{--mug-style-primary:#f4ce82;--mug-style-edge:#d2a55c;--mug-style-ink:#684922;--mug-style-wash:#fdf1d8;--mug-style-soft:#f7e4bb;}
-body[data-collection="3d"]{--mug-style-primary:#a8d7bf;--mug-style-edge:#75ae92;--mug-style-ink:#2d604f;--mug-style-wash:#e5f4eb;--mug-style-soft:#d4ebde;}
+body[data-collection="character"]{--mug-style-primary:#F9E39F;--mug-style-edge:#D3B26A;--mug-style-ink:#6C5225;--mug-style-wash:#FDF4DD;--mug-style-soft:#F7E8BF;}
+body[data-collection="3d"]{--mug-style-primary:#BCE3AC;--mug-style-edge:#83B477;--mug-style-ink:#315B39;--mug-style-wash:#EDF8E7;--mug-style-soft:#DCEFD3;}
 body:has(> main.mug-style-collection-page){background:#fffafc!important;}
 body[data-collection] main.inner-page.mug-style-collection-page{
   width:100%!important;max-width:none!important;min-height:65vh!important;
@@ -8788,10 +8788,10 @@ body[data-collection] main.mug-style-collection-page .mug-style-collection-panel
   --mug-light:#b9a0e4;--mug-border:#9175c5;--mug-ink:#49336d;
 }
 .page-main .shop-page .mug-style-grid .mug-style-card.character{
-  --mug-light:#f4ce82;--mug-border:#d2a55c;--mug-ink:#684922;
+  --mug-light:#F9E39F;--mug-deep:#E5BF64;--mug-border:#D3B26A;--mug-ink:#6C5225;
 }
 .page-main .shop-page .mug-style-grid .mug-style-card.dimensional{
-  --mug-light:#a8d7bf;--mug-border:#75ae92;--mug-ink:#2d604f;
+  --mug-light:#BCE3AC;--mug-deep:#91C67E;--mug-border:#83B477;--mug-ink:#315B39;
 }
 .page-main .shop-page .mug-style-grid .mug-style-card small{
   color:var(--mug-ink)!important;

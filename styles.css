@@ -11725,3 +11725,15 @@ body:not(.admin-body) .page-main.seasonal-collection-page .seasonal-collection-h
   }
 }
 
+
+/* Let navigation sticker artwork provide its own scalloped frame on every screen. */
+body:not(.admin-body) #site-sidebar .main-nav a[data-nav] img.nav-sticker,
+body:not(.admin-body) #site-sidebar .main-nav a[data-nav]:not([data-nav="cart"]):not([data-nav="account"]) img.nav-sticker,
+body:not(.admin-body) #site-sidebar .main-nav a[data-nav="figurines"] img.figurines-nav-sticker{
+  background:none!important;
+  border:0!important;
+  outline:0!important;
+  box-shadow:none!important;
+  padding:0!important;
+  border-radius:0!important;
+}

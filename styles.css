@@ -8189,7 +8189,7 @@ body[data-collection="halloween"] main.halloween-collection-page .halloween-coll
   --ja-plushies-accent:#edb2ca;--ja-plushies-edge:#d688a8;--ja-plushies-ink:#684054;
   --ja-figurines-accent:#ceade4;--ja-figurines-edge:#a886c7;--ja-figurines-ink:#633f57;
   --ja-payments-accent:#b2d6c8;--ja-payments-edge:#82ad9b;--ja-payments-ink:#365f53;
-  --ja-visit-accent:#b3c7de;--ja-visit-edge:#859eb9;--ja-visit-ink:#425c76;
+  --ja-visit-accent:#dcc9b5;--ja-visit-edge:#b69b83;--ja-visit-ink:#60493b;
   --ja-contact-accent:#e8aaa5;--ja-contact-edge:#ca8082;--ja-contact-ink:#773d47;
   --ja-cart-accent:#c0e0e6;--ja-cart-edge:#83b5c1;--ja-cart-ink:#365d68;
   --ja-account-accent:#d9c9e1;--ja-account-edge:#b69ac4;--ja-account-ink:#5b4368;
@@ -8199,7 +8199,7 @@ body[data-collection="halloween"] main.halloween-collection-page .halloween-coll
   --ja-plushies-canvas-top:#fffdfd;--ja-plushies-canvas-mid:#fcf0f5;--ja-plushies-canvas-end:#fff9fb;
   --ja-figurines-canvas-top:#fefcff;--ja-figurines-canvas-mid:#f3ebfa;--ja-figurines-canvas-end:#fbf8fe;
   --ja-payments-canvas-top:#f9fdfb;--ja-payments-canvas-mid:#edf6f1;--ja-payments-canvas-end:#f8fcfa;
-  --ja-visit-canvas-top:#fcfdff;--ja-visit-canvas-mid:#e7eff7;--ja-visit-canvas-end:#f8fbff;
+  --ja-visit-canvas-top:#fbf6ef;--ja-visit-canvas-mid:#f1e6d9;--ja-visit-canvas-end:#fbf6ef;
   --ja-contact-canvas-top:#fffdfd;--ja-contact-canvas-mid:#fbf0f1;--ja-contact-canvas-end:#fff9f9;
   --ja-cart-canvas-top:#f3fbfd;--ja-cart-canvas-mid:#edf6f8;--ja-cart-canvas-end:#f0fafc;
   --ja-account-canvas-top:#fefcff;--ja-account-canvas-mid:#f4eff9;--ja-account-canvas-end:#fbf9fd;
@@ -8398,48 +8398,48 @@ body[data-collection="halloween"] main.halloween-collection-page .halloween-coll
   background:#295444!important;border-color:#295444!important;
 }
 
-/* About Us — dusty blue, matching the navigation tile. */
+/* About Us — vanilla latte, matching the navigation tile. */
 .page-main.about-collection-page{
-  --about-ink:#425c76!important;--about-edge:#859eb9!important;
-  --ja-hero-b:#b3c7de!important;--ja-hero-edge:#859eb9!important;
-  --ja-panel-edge:#d1deeb!important;--ja-panel-shadow:#e5edf6!important;
-  --ja-cta:#496781;--ja-cta-hover:#344e68;
-  background:linear-gradient(180deg,#fcfdff 0%,#eef4fa 58%,#f8fbff 100%)!important;
+  --about-ink:#60493b!important;--about-edge:#b69b83!important;
+  --ja-hero-b:#dcc9b5!important;--ja-hero-edge:#b69b83!important;
+  --ja-panel-edge:#dfcebd!important;--ja-panel-shadow:#eee2d5!important;
+  --ja-cta:#80634e;--ja-cta-hover:#60493b;
+  background:linear-gradient(180deg,#fbf6ef 0%,#f1e6d9 58%,#fbf6ef 100%)!important;
 }
 .page-main.about-collection-page .about-collection-hero{
   background:linear-gradient(140deg,
-    color-mix(in srgb,#b3c7de 80%,white),#b3c7de 54%,
-    color-mix(in srgb,#b3c7de 94%,black))!important;
-  border-color:#859eb9!important;
-  box-shadow:0 7px 0 #dce7f2,0 15px 25px rgba(66,92,118,.12)!important;
-  color:#425c76!important;
+    color-mix(in srgb,#dcc9b5 80%,white),#dcc9b5 54%,
+    color-mix(in srgb,#dcc9b5 94%,black))!important;
+  border-color:#b69b83!important;
+  box-shadow:0 7px 0 #e9dacb,0 15px 25px rgba(96,73,59,.12)!important;
+  color:#60493b!important;
 }
 .page-main.about-collection-page .about-collection-hero :is(h1,p,.about-collection-eyebrow),
 .page-main.about-collection-page :is(.about-story h2,.about-visit-panel h2,.about-pickup-note h2,.about-section-kicker){
-  color:#425c76!important;
+  color:#60493b!important;
 }
 .page-main.about-collection-page .about-content{
-  background:#fff!important;border-color:#d1deeb!important;
-  box-shadow:0 6px 0 #e5edf6!important;
+  background:#fff!important;border-color:#dfcebd!important;
+  box-shadow:0 6px 0 #eee2d5!important;
 }
 .page-main.about-collection-page :is(.about-story,.about-visit-panel){
-  background:linear-gradient(155deg,#fff,#f0f5fb)!important;
-  border-color:#d1deeb!important;
+  background:linear-gradient(155deg,#fff,#f7efe6)!important;
+  border-color:#dfcebd!important;
 }
 .page-main.about-collection-page :is(.about-story p,.about-visit-panel p,.about-pickup-note p){
-  color:#4b6278!important;
+  color:#60493b!important;
 }
 .page-main.about-collection-page .about-pickup-note{
-  background:#f8fbff!important;border-color:#d1deeb!important;
+  background:#fbf6ef!important;border-color:#dfcebd!important;
 }
 .page-main.about-collection-page .about-visit-actions a.btn:not(.about-secondary-button){
-  background:#496781!important;border-color:#496781!important;color:#fff!important;
+  background:#80634e!important;border-color:#80634e!important;color:#fff!important;
 }
 .page-main.about-collection-page .about-visit-actions a.btn:not(.about-secondary-button):is(:hover,:focus-visible){
-  background:#344e68!important;border-color:#344e68!important;
+  background:#60493b!important;border-color:#60493b!important;
 }
 .page-main.about-collection-page .about-visit-actions a.about-secondary-button{
-  background:#fff!important;border-color:#859eb9!important;color:#425c76!important;
+  background:#fff!important;border-color:#b69b83!important;color:#60493b!important;
 }
 
 /* Contact — warmer peach matching its navigation tile. */
@@ -11825,7 +11825,7 @@ body:not(.admin-body) .page-main .home-shortcuts a[href="visit.html"]{
 }
 body:not(.admin-body) .page-main .home-shortcuts a[href="visit.html"]>:is(strong,small){color:var(--home-card-ink)!important;}
 body:not(.admin-body) .page-main.about-collection-page .about-collection-hero{background:linear-gradient(140deg,color-mix(in srgb,var(--ja-visit-accent) 80%,white),var(--ja-visit-accent) 54%,color-mix(in srgb,var(--ja-visit-accent) 94%,black))!important;border-color:var(--ja-visit-edge)!important;}
-body:not(.admin-body) .page-main.about-collection-page :is(.about-story,.about-visit-panel){background:linear-gradient(155deg,#fff,#eef4fa)!important;border-color:#d1deeb!important;}
+body:not(.admin-body) .page-main.about-collection-page :is(.about-story,.about-visit-panel){background:linear-gradient(155deg,#fff,#f7efe6)!important;border-color:#dfcebd!important;}
 body:not(.admin-body) .page-main.about-collection-page .about-pickup-note a{color:var(--ja-visit-ink)!important;}
 .page-main .ja-story-visit{color:var(--ja-visit-ink);}
 
@@ -11840,3 +11840,7 @@ body:not(.admin-body) .page-main .home-shortcuts a#home-featured-season:is([data
 .page-main .seasonal-page .seasonal-grid .season-card.christmas{--season-page-color:var(--ja-christmas-accent);--season-page-edge:var(--ja-christmas-edge);--season-page-ink:var(--ja-christmas-ink);--season-title-bg:#f5d4d9;--season-button-ink:var(--ja-christmas-ink);}
 body[data-collection="christmas"] main.christmas-collection-page .christmas-collection-hero{--christmas-edge:var(--ja-christmas-edge);background:linear-gradient(140deg,#e0a1ac,#d88391 54%,#cb7b88)!important;border-color:var(--ja-christmas-edge)!important;color:var(--ja-christmas-ink)!important;}
 body[data-collection="christmas"] main.christmas-collection-page .christmas-collection-hero :is(#category-title,#category-description,.christmas-collection-eyebrow){color:var(--ja-christmas-ink)!important;-webkit-text-fill-color:var(--ja-christmas-ink)!important;}
+
+/* About Us: matching sticker, homepage, and navigation palette. */
+body:not(.admin-body) #site-sidebar>.main-nav a[data-nav="visit"],body:not(.admin-body) .page-main .home-shortcuts a[href="visit.html"],body:not(.admin-body) .page-main.about-collection-page .about-collection-hero{background:var(--ja-visit-accent)!important;border-color:var(--ja-visit-edge)!important;color:var(--ja-visit-ink)!important;}
+body:not(.admin-body) #site-sidebar>.main-nav a[data-nav="visit"]:is(:hover,:focus-visible),body:not(.admin-body) .page-main .home-shortcuts a[href="visit.html"]:is(:hover,:focus-visible){background:#cdb69f!important;}

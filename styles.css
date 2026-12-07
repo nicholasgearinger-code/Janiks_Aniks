@@ -8185,7 +8185,7 @@ body[data-collection="halloween"] main.halloween-collection-page .halloween-coll
   --ja-shop-accent:#f7c5ab;--ja-shop-edge:#d99a9b;--ja-shop-ink:#6c3e43;
   --ja-statement-accent:#a6b9ec;--ja-statement-edge:#8198cd;--ja-statement-ink:#253c78;
   --ja-christmas-accent:#d88391;--ja-christmas-edge:#982b41;--ja-christmas-ink:#fff9ed;
-  --ja-seasonal-accent:#eed88e;--ja-seasonal-edge:#c9a94f;--ja-seasonal-ink:#6b5523;
+  --ja-seasonal-accent:#f1dea9;--ja-seasonal-edge:#cfb477;--ja-seasonal-ink:#6b5523;
   --ja-plushies-accent:#edb2ca;--ja-plushies-edge:#d688a8;--ja-plushies-ink:#684054;
   --ja-figurines-accent:#ceade4;--ja-figurines-edge:#a886c7;--ja-figurines-ink:#633f57;
   --ja-payments-accent:#b2d6c8;--ja-payments-edge:#82ad9b;--ja-payments-ink:#365f53;
@@ -8195,7 +8195,7 @@ body[data-collection="halloween"] main.halloween-collection-page .halloween-coll
   --ja-account-accent:#d9c9e1;--ja-account-edge:#b69ac4;--ja-account-ink:#5b4368;
   --ja-shop-canvas-top:#fffdfb;--ja-shop-canvas-mid:#fff1e9;--ja-shop-canvas-end:#fff9f5;
   --ja-statement-canvas-top:#fcfdff;--ja-statement-canvas-mid:#f0f3fc;--ja-statement-canvas-end:#f9faff;
-  --ja-seasonal-canvas-top:#fffdf6;--ja-seasonal-canvas-mid:#fbf3d9;--ja-seasonal-canvas-end:#fffbeF;
+  --ja-seasonal-canvas-top:#fffdf6;--ja-seasonal-canvas-mid:#fcf5e3;--ja-seasonal-canvas-end:#fffbeF;
   --ja-plushies-canvas-top:#fffdfd;--ja-plushies-canvas-mid:#fcf0f5;--ja-plushies-canvas-end:#fff9fb;
   --ja-figurines-canvas-top:#fefcff;--ja-figurines-canvas-mid:#f3ebfa;--ja-figurines-canvas-end:#fbf8fe;
   --ja-payments-canvas-top:#f9fdfb;--ja-payments-canvas-mid:#edf6f1;--ja-payments-canvas-end:#f8fcfa;
@@ -11753,26 +11753,26 @@ body:not(.admin-body) .cart-collection-page .cart-collection-hero{
 
 /* Seasonal main collection — coordinated pastel gold sticker palette. Individual holiday cards retain their own colors. */
 body:not(.admin-body) #site-sidebar .main-nav a[data-nav="seasonal"]{
- --nav-hero-start:#fff1cc;--nav-hero-mid:var(--ja-seasonal-accent);--nav-hero-end:#e5cc78;
+ --nav-hero-start:#faf0d5;--nav-hero-mid:var(--ja-seasonal-accent);--nav-hero-end:#e5ce93;
  --nav-page-edge:var(--ja-seasonal-edge);--nav-page-ink:var(--ja-seasonal-ink);
  --mobile-nav-fill:var(--ja-seasonal-accent);--mobile-nav-edge:var(--ja-seasonal-edge);--mobile-nav-ink:var(--ja-seasonal-ink);
- background:linear-gradient(140deg,#f9e8af,var(--ja-seasonal-accent) 54%,#e5cc78)!important;
+ background:linear-gradient(140deg,#f7e8c2,var(--ja-seasonal-accent) 54%,#e5ce93)!important;
  border-color:var(--ja-seasonal-edge)!important;color:var(--ja-seasonal-ink)!important;
  box-shadow:0 3px 0 var(--ja-seasonal-edge),0 6px 12px rgba(107,85,35,.10)!important;
 }
 body:not(.admin-body) #site-sidebar .main-nav a[data-nav="seasonal"]>span{color:var(--ja-seasonal-ink)!important;}
 body:not(.admin-body) .page-main .home-shortcuts a[href="seasonal.html"]{
- --home-card-base:var(--ja-seasonal-accent);--home-card-hover:#e5cc78;--home-card-edge:var(--ja-seasonal-edge);--home-card-ink:var(--ja-seasonal-ink);
- background:linear-gradient(140deg,#f9e8af,var(--ja-seasonal-accent) 54%,#e5cc78)!important;
+ --home-card-base:var(--ja-seasonal-accent);--home-card-hover:#e5ce93;--home-card-edge:var(--ja-seasonal-edge);--home-card-ink:var(--ja-seasonal-ink);
+ background:linear-gradient(140deg,#f7e8c2,var(--ja-seasonal-accent) 54%,#e5ce93)!important;
  border-color:var(--ja-seasonal-edge)!important;color:var(--ja-seasonal-ink)!important;
 }
 body:not(.admin-body) .page-main.seasonal-collection-page{
  --seasonal-ink:var(--ja-seasonal-ink)!important;--seasonal-edge:var(--ja-seasonal-edge)!important;
- --ja-hero-a:#f9e8af;--ja-hero-b:var(--ja-seasonal-accent);--ja-hero-c:#e5cc78;
+ --ja-hero-a:#f7e8c2;--ja-hero-b:var(--ja-seasonal-accent);--ja-hero-c:#e5ce93;
  --ja-hero-edge:var(--ja-seasonal-edge);--ja-panel-edge:#e3d19b;--ja-panel-shadow:#f4e8c2;
 }
 body:not(.admin-body) .page-main.seasonal-collection-page .seasonal-collection-hero{
- background:linear-gradient(140deg,#f9e8af,var(--ja-seasonal-accent) 54%,#e5cc78)!important;
+ background:linear-gradient(140deg,#f7e8c2,var(--ja-seasonal-accent) 54%,#e5ce93)!important;
  border-color:var(--ja-seasonal-edge)!important;color:var(--ja-seasonal-ink)!important;
  box-shadow:0 7px 0 #f4e8c2,0 15px 25px rgba(107,85,35,.12)!important;
 }

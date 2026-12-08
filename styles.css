@@ -11845,10 +11845,10 @@ body[data-collection="christmas"] main.christmas-collection-page .christmas-coll
 body:not(.admin-body) #site-sidebar>.main-nav a[data-nav="visit"],body:not(.admin-body) .page-main .home-shortcuts a[href="visit.html"],body:not(.admin-body) .page-main.about-collection-page .about-collection-hero{background:var(--ja-visit-accent)!important;border-color:var(--ja-visit-edge)!important;color:var(--ja-visit-ink)!important;}
 body:not(.admin-body) #site-sidebar>.main-nav a[data-nav="visit"]:is(:hover,:focus-visible),body:not(.admin-body) .page-main .home-shortcuts a[href="visit.html"]:is(:hover,:focus-visible){background:#c2ce94!important;}
 
-/* Seasonal — soft rainbow palette, December 8. */
+/* Seasonal — bright rainbow palette, December 8. */
 :root{
- --ja-seasonal-accent:#f3dbe6;--ja-seasonal-edge:#cdb9c7;--ja-seasonal-ink:#6f5870;
- --ja-seasonal-gradient:linear-gradient(140deg,#f7d6e6 0%,#f8edbf 25%,#dce8c8 50%,#d7e6f7 75%,#ddd2f4 100%);
+ --ja-seasonal-accent:#f3dbe6;--ja-seasonal-edge:#aa8cc7;--ja-seasonal-ink:#59434f;
+ --ja-seasonal-gradient:linear-gradient(140deg,#f3b6cd 0%,#f8ccaa 20%,#f8e49b 40%,#c4dda2 60%,#afccef 80%,#d3b5eb 100%);
  --ja-seasonal-wash:linear-gradient(140deg,#fff8fb 0%,#fffaf0 25%,#f8fbf2 50%,#f7fbff 75%,#faf7ff 100%);
 }
 body:not(.admin-body) #site-sidebar>.main-nav a[data-nav="seasonal"],
@@ -11877,6 +11877,18 @@ body:not(.admin-body) .page-main.seasonal-collection-page .standalone-section.se
  border-color:#dfd3dd!important;box-shadow:0 6px 0 #eee6ee!important;
 }
 
+
+/* Rainbow edging uses layered backgrounds to retain rounded corners and stitching. */
+:root{--ja-seasonal-border:linear-gradient(110deg,#d58ba8 0%,#d9ae63 25%,#9dbb77 50%,#83a8d5 75%,#aa8cc7 100%);}
+body:not(.admin-body) #site-sidebar>.main-nav a[data-nav="seasonal"],
+body:not(.admin-body) .page-main .home-shortcuts a[href="seasonal.html"]:not(#home-featured-season),
+body:not(.admin-body) .page-main.seasonal-collection-page .seasonal-collection-hero,
+body:not(.admin-body) #site-sidebar>.main-nav a[data-nav="seasonal"]:is(:hover,:focus-visible),
+body:not(.admin-body) .page-main .home-shortcuts a[href="seasonal.html"]:not(#home-featured-season):is(:hover,:focus-visible){
+ background:var(--ja-seasonal-gradient) padding-box,var(--ja-seasonal-border) border-box!important;
+ border-color:transparent!important;
+ --home-card-edge:#aa8cc7;--home-card-ink:#59434f;--nav-page-edge:#aa8cc7;--nav-page-ink:#59434f;
+}
 /* Dedicated collection URLs: synchronize card and navigation palettes. */
 :root{
  --ja-statement-accent:#a6b9ec;--ja-statement-edge:#8198cd;--ja-statement-ink:#253c78;

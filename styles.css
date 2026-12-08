@@ -12028,11 +12028,11 @@ body:not(.admin-body) .page-main.seasonal-collection-page .seasonal-page .season
  position:relative!important;z-index:2!important;display:block!important;
  font-family:"Fraunces",Georgia,serif!important;font-weight:900!important;
  font-variation-settings:"SOFT" 100,"WONK" 1!important;
- font-size:clamp(18px,8.3cqi,64px)!important;line-height:1.08!important;letter-spacing:-.035em!important;
+ font-size:clamp(20px,9.4cqi,70px)!important;line-height:1.08!important;letter-spacing:-.035em!important;
  text-align:center!important;white-space:normal!important;overflow-wrap:normal!important;max-width:none!important;
  margin:0!important;padding:0!important;background:none!important;border:0!important;box-shadow:none!important;
  color:var(--ja-ribbon-ink)!important;-webkit-text-fill-color:var(--ja-ribbon-ink)!important;
- -webkit-text-stroke:clamp(2.5px,1.25cqi,9px) #fffaf3!important;paint-order:stroke fill;
+ -webkit-text-stroke:clamp(3px,1.45cqi,10px) #fffaf3!important;paint-order:stroke fill;
  text-shadow:0 2px 0 rgba(100,65,48,.11)!important;
 }
 body:not(.admin-body) .page-main .home-welcome .home-shortcuts>a[href] > small,
@@ -12041,11 +12041,11 @@ body:not(.admin-body) .page-main.seasonal-collection-page .seasonal-page .season
  grid-column:2!important;grid-row:2!important;align-self:start!important;justify-self:stretch!important;
  position:relative!important;z-index:2!important;display:block!important;
  width:100%!important;max-width:none!important;box-sizing:border-box!important;
- font:700 clamp(10px,3.55cqi,25px)/1.25 "Quicksand",sans-serif!important;
+ font:800 clamp(11px,3.9cqi,26px)/1.16 "Nunito", "Quicksand",sans-serif!important;
  text-align:center!important;white-space:normal!important;overflow-wrap:normal!important;
- color:var(--ja-ribbon-ink)!important;background:#fff6eb!important;opacity:1!important;
- padding:5px 6%!important;margin:0!important;border:0!important;border-radius:0!important;
- clip-path:polygon(0 0,100% 0,96% 50%,100% 100%,0 100%,4% 50%);
+ color:var(--ja-ribbon-ink)!important;background:transparent!important;opacity:1!important;
+ padding:8px 6%!important;margin:0!important;border:0!important;border-radius:0!important;
+ clip-path:none!important;
 }
 body:not(.admin-body) .page-main .home-welcome .home-shortcuts>a[href]>img.card-icon,
 body:not(.admin-body) .page-main.mug-collection-page .shop-page .mug-style-grid>a.mug-style-card>img.mug-style-sticker,
@@ -12080,20 +12080,37 @@ body:not(.admin-body) .page-main.mug-collection-page .shop-page .mug-style-grid>
 body:not(.admin-body) .page-main.seasonal-collection-page .seasonal-page .seasonal-grid>a.season-card{aspect-ratio:auto!important;min-height:118px!important;grid-template-rows:auto auto!important;}
  body:not(.admin-body) .page-main .home-welcome .home-shortcuts>a[href] > strong,
 body:not(.admin-body) .page-main.mug-collection-page .shop-page .mug-style-grid>a.mug-style-card > strong,
-body:not(.admin-body) .page-main.seasonal-collection-page .seasonal-page .seasonal-grid>a.season-card > strong{font-size:clamp(18px,8.3cqi,44px)!important;}
+body:not(.admin-body) .page-main.seasonal-collection-page .seasonal-page .seasonal-grid>a.season-card > strong{font-size:clamp(20px,9.4cqi,48px)!important;}
 }
 /* Longer seasonal labels need a slightly smaller display size. */
-body:not(.admin-body) .page-main.seasonal-collection-page .seasonal-page .seasonal-grid>a.season-card>strong{font-size:clamp(17px,6.1cqi,48px)!important;}
+body:not(.admin-body) .page-main.seasonal-collection-page .seasonal-page .seasonal-grid>a.season-card>strong{font-size:clamp(18px,7.2cqi,54px)!important;}
 
-/* Reference ribbon: compact single-line captions, softly rounded notched ends. */
+
+/* Reference ribbon — rounded swallowtail notches, separate raised paper layer. */
 body:not(.admin-body) .page-main .home-welcome .home-shortcuts>a[href]>small,
 body:not(.admin-body) .page-main.mug-collection-page .shop-page .mug-style-grid>a.mug-style-card>small,
 body:not(.admin-body) .page-main.seasonal-collection-page .seasonal-page .seasonal-grid>a.season-card>small{
- white-space:nowrap!important;border-radius:8px!important;
- filter:drop-shadow(0 2px 2px rgba(80,50,36,.14));
+ isolation:isolate!important;white-space:normal!important;min-height:clamp(27px,8cqi,54px)!important;
+ display:flex!important;align-items:center!important;justify-content:center!important;
+ background:transparent!important;clip-path:none!important;filter:none!important;
+ padding:clamp(5px,1.5cqi,10px) 7%!important;
+ font-weight:800!important;letter-spacing:0!important;
 }
+body:not(.admin-body) .page-main .home-welcome .home-shortcuts>a[href]>small::before,
+body:not(.admin-body) .page-main.mug-collection-page .shop-page .mug-style-grid>a.mug-style-card>small::before,
+body:not(.admin-body) .page-main.seasonal-collection-page .seasonal-page .seasonal-grid>a.season-card>small::before{
+ content:""!important;position:absolute!important;inset:0!important;z-index:-1!important;
+ background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20400%2050%22%20preserveAspectRatio%3D%22none%22%3E%3Cpath%20fill%3D%22%23fff1e4%22%20d%3D%22M12%201H388Q400%201%20396%2011L385%2025L396%2039Q400%2049%20388%2049H12Q0%2049%204%2039L15%2025L4%2011Q0%201%2012%201Z%22%2F%3E%3C%2Fsvg%3E") center/100% 100% no-repeat!important;
+ filter:drop-shadow(0 3px 3px rgba(88,53,35,.22))!important;
+ pointer-events:none!important;
+}
+body:not(.admin-body) .page-main .home-welcome .home-shortcuts>a[href]>strong,
+body:not(.admin-body) .page-main.mug-collection-page .shop-page .mug-style-grid>a.mug-style-card>strong,
+body:not(.admin-body) .page-main.seasonal-collection-page .seasonal-page .seasonal-grid>a.season-card>strong{text-wrap:balance!important;overflow:visible!important;}
+body:not(.admin-body) .page-main .home-welcome .home-shortcuts>a[href]:is([href="statement-mugs.html"],#home-featured-season)>strong,
+body:not(.admin-body) .page-main.mug-collection-page .shop-page .mug-style-grid>a.mug-style-card:is(.character,.coquette)>strong{font-size:clamp(19px,8cqi,60px)!important;}
 @media(max-width:360px){
  body:not(.admin-body) .page-main .home-welcome .home-shortcuts>a[href]>small,
- body:not(.admin-body) .page-main.mug-collection-page .shop-page .mug-style-grid>a.mug-style-card>small,
- body:not(.admin-body) .page-main.seasonal-collection-page .seasonal-page .seasonal-grid>a.season-card>small{white-space:normal!important;}
+body:not(.admin-body) .page-main.mug-collection-page .shop-page .mug-style-grid>a.mug-style-card>small,
+body:not(.admin-body) .page-main.seasonal-collection-page .seasonal-page .seasonal-grid>a.season-card>small{font-size:clamp(10px,3.6cqi,14px)!important;}
 }

@@ -11875,8 +11875,8 @@ body:not(.admin-body) .page-main.seasonal-collection-page .standalone-section.se
 /* Dedicated collection URLs: synchronize card and navigation palettes. */
 :root{
  --ja-statement-accent:#a6b9ec;--ja-statement-edge:#8198cd;--ja-statement-ink:#253c78;
- --ja-plain-accent:#d9dce0;--ja-plain-edge:#a3a8b0;--ja-plain-ink:#484d56;
- --ja-plain-gradient:linear-gradient(140deg,#eceef0,#d9dce0 54%,#cdd1d6);
+ --ja-plain-accent:#e9d8c6;--ja-plain-edge:#bea38b;--ja-plain-ink:#654e3e;
+ --ja-plain-gradient:linear-gradient(140deg,#f5ebe0,#e9d8c6 54%,#dfc9b3);
 }
 body:not(.admin-body) #site-sidebar>.main-nav a:is([data-nav="statement"],[href="statement-mugs.html"]),
 body:not(.admin-body) .page-main .home-shortcuts a:is([href="statement-mugs.html"],[href="category.html?category=statement"]):not(#home-featured-season){
@@ -11887,14 +11887,14 @@ body:not(.admin-body) .page-main .home-shortcuts a:is([href="statement-mugs.html
 body:not(.admin-body) #site-sidebar>.main-nav a[data-nav="statement"]>span:not(.cart-count){color:var(--ja-statement-ink)!important;}
 body[data-collection="plain"]{
  --mug-style-primary:var(--ja-plain-accent);--mug-style-edge:var(--ja-plain-edge);
- --mug-style-ink:var(--ja-plain-ink);--mug-style-wash:#f4f5f6;--mug-style-soft:#e5e7ea;
+ --mug-style-ink:var(--ja-plain-ink);--mug-style-wash:#faf5ef;--mug-style-soft:#f0e5d9;
 }
 .page-main .shop-page .mug-style-grid .mug-style-card.plain{--mug-light:var(--ja-plain-accent);--mug-border:var(--ja-plain-edge);--mug-ink:var(--ja-plain-ink);}
 body:not(.admin-body) .page-main .home-shortcuts a:is([href="plain-mugs.html"],[href="category.html?category=plain"]),
 body:not(.admin-body) #site-sidebar>.main-nav a:is([data-nav="plain"],[href="plain-mugs.html"]){
- --home-card-base:var(--ja-plain-accent)!important;--home-card-hover:#cbd0d5!important;--home-card-edge:var(--ja-plain-edge)!important;--home-card-ink:var(--ja-plain-ink)!important;
- background:var(--ja-plain-gradient)!important;border-color:var(--ja-plain-edge)!important;color:var(--ja-plain-ink)!important;box-shadow:0 6px 0 #bfc4cb,0 13px 24px rgba(65,72,82,.13)!important;
+ --home-card-base:var(--ja-plain-accent)!important;--home-card-hover:#dfc9b3!important;--home-card-edge:var(--ja-plain-edge)!important;--home-card-ink:var(--ja-plain-ink)!important;
+ background:var(--ja-plain-gradient)!important;border-color:var(--ja-plain-edge)!important;color:var(--ja-plain-ink)!important;box-shadow:0 6px 0 #cdb49e,0 13px 24px rgba(101,78,62,.13)!important;
 }
 body:not(.admin-body) .page-main .home-shortcuts a:is([href="plain-mugs.html"],[href="category.html?category=plain"])>:is(strong,small),
 body:not(.admin-body) #site-sidebar>.main-nav a:is([data-nav="plain"],[href="plain-mugs.html"])>span:not(.cart-count){color:var(--ja-plain-ink)!important;}
-body:not(.admin-body) .page-main .home-shortcuts a:is([href="plain-mugs.html"],[href="category.html?category=plain"]):is(:hover,:focus-visible){border-color:#858c96!important;box-shadow:0 8px 0 #bfc4cb,0 15px 26px rgba(65,72,82,.18)!important;}
+body:not(.admin-body) .page-main .home-shortcuts a:is([href="plain-mugs.html"],[href="category.html?category=plain"]):is(:hover,:focus-visible){border-color:#a88a70!important;box-shadow:0 8px 0 #cdb49e,0 15px 26px rgba(101,78,62,.18)!important;}

@@ -1,3 +1,4 @@
+@import url("https://fonts.googleapis.com/css2?family=Fraunces:SOFT,WONK,opsz,wght@100,1,72,900&display=swap");
 /* Janiks Aniks storefront — consolidated stylesheet. Cascade order preserved. */
 *{box-sizing:border-box}
 :root{--red:#B3122E;--pink:#F9C6D3;--cream:#FFF4F0;--wine:#5A0F1F}
@@ -12113,4 +12114,23 @@ body:not(.admin-body) .page-main.mug-collection-page .shop-page .mug-style-grid>
  body:not(.admin-body) .page-main .home-welcome .home-shortcuts>a[href]>small,
 body:not(.admin-body) .page-main.mug-collection-page .shop-page .mug-style-grid>a.mug-style-card>small,
 body:not(.admin-body) .page-main.seasonal-collection-page .seasonal-page .seasonal-grid>a.season-card>small{font-size:clamp(10px,3.6cqi,14px)!important;}
+}
+
+/* Signature navigation lettering — same illustrated title treatment, no ribbons. */
+body:not(.admin-body) #site-sidebar>.main-nav a[data-nav]>span:not(.cart-count):not(.ja-seasonal-rainbow-shadow){
+ font-family:"Fraunces",Georgia,serif!important;
+ font-weight:900!important;
+ font-variation-settings:"SOFT" 100,"WONK" 1!important;
+ font-size:inherit!important;
+ line-height:1.12!important;
+ letter-spacing:-.035em!important;
+ -webkit-text-stroke:2px #fffaf3!important;
+ paint-order:stroke fill;
+ text-shadow:0 1px 0 rgba(100,65,48,.11)!important;
+ text-wrap:balance;
+}
+@media(min-width:851px){
+ body:not(.admin-body) #site-sidebar>.main-nav a[data-nav]>span:not(.cart-count):not(.ja-seasonal-rainbow-shadow){
+ font-size:clamp(16px,1.45vw,20px)!important;
+ }
 }

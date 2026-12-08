@@ -11946,3 +11946,24 @@ body.contact-theme .page-main.contact-collection-page .contact-panel :is(input,s
 body.contact-theme .page-main.contact-collection-page .contact-panel :is(input,select,textarea):focus-visible{outline-color:#806021!important;}
 body.contact-theme .page-main.contact-collection-page #contact-submit{background:#806021!important;border-color:#806021!important;color:#fff!important;}
 body.contact-theme .page-main.contact-collection-page #contact-submit:not(:disabled):is(:hover,:focus-visible){background:#684b17!important;border-color:#684b17!important;}
+
+/* Seasonal rainbow frame: continuous colored rim and raised lower edge. */
+body:not(.admin-body) #site-sidebar>.main-nav a[data-nav="seasonal"][data-nav],
+body:not(.admin-body) .page-main .home-shortcuts a[href="seasonal.html"][href]:not(#home-featured-season),
+body:not(.admin-body) .page-main.seasonal-collection-page .seasonal-collection-hero{
+ --ja-seasonal-border:linear-gradient(140deg,#d58ba8 0%,#d9a174 20%,#d2b653 40%,#91b66b 60%,#789fd4 80%,#aa83c8 100%);
+ background-image:var(--ja-seasonal-gradient),var(--ja-seasonal-border)!important;
+ background-origin:padding-box,border-box!important;
+ background-clip:padding-box,border-box!important;
+ border:3px solid transparent!important;
+ border-bottom-width:8px!important;
+ box-shadow:0 3px 0 rgba(100,78,100,.13),0 8px 16px rgba(100,78,100,.11)!important;
+}
+body:not(.admin-body) #site-sidebar>.main-nav a[data-nav="seasonal"][data-nav]:is(:hover,:focus-visible,[aria-current="page"]),
+body:not(.admin-body) .page-main .home-shortcuts a[href="seasonal.html"][href]:not(#home-featured-season):is(:hover,:focus-visible){
+ background-image:var(--ja-seasonal-gradient),var(--ja-seasonal-border)!important;
+ background-origin:padding-box,border-box!important;
+ background-clip:padding-box,border-box!important;
+ border-color:transparent!important;
+ box-shadow:0 3px 0 rgba(100,78,100,.13),0 9px 18px rgba(100,78,100,.16)!important;
+}

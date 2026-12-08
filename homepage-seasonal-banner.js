@@ -10,17 +10,17 @@
 
   const promotions = {
     valentines: {
-      href: 'category.html?category=valentines',
+      href: 'valentines.html',
       label: "Explore Valentine's collection",
       description: 'Sweetheart gifts, pretty bows, and little things to love.'
     },
     spring: {
-      href: 'category.html?category=spring',
+      href: 'spring.html',
       label: 'Explore the spring collection',
       description: 'Fresh colors, cheerful finds, and sweet gifts for the season.'
     },
     summer: {
-      href: 'category.html?category=summer',
+      href: 'summer.html',
       label: 'Explore the summer collection',
       description: 'Sunny colors, playful treasures, and bright little surprises.'
     },
@@ -30,12 +30,12 @@
       description: 'Cozy colors, charming finds, and sweet autumn favorites.'
     },
     halloween: {
-      href: 'category.html?category=halloween',
+      href: 'halloween.html',
       label: 'Explore the Halloween collection',
       description: 'A little spooky, a little sweet, and full of seasonal charm.'
     },
     christmas: {
-      href: 'category.html?category=christmas',
+      href: 'christmas.html',
       label: 'Explore the Christmas Collection',
       description: 'Festive favorites, thoughtful gifts, and a little holiday magic.'
     }

@@ -69,9 +69,9 @@
     if(toggle)header.insertBefore(area,toggle);
     else header.appendChild(area);
   }
-  // Match homepage option 3 while keeping utility links at the end.
+  // Arrange navigation by rainbow-inspired color flow; retain quick links.
   function reorderStorefrontNav(nav){
-    var order=['fall','visit','shop','statement','plushies','figurines','seasonal','payments','contact','cart','account'];
+    var order=['fall','plushies','contact','shop','visit','payments','statement','figurines','seasonal','cart','account'];
     order.forEach(function(key){
       var link=nav.querySelector('a[data-nav="'+key+'"]');
       if(link&&link.parentNode===nav)nav.appendChild(link);

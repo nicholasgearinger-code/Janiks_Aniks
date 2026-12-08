@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Product details from Janiks Aniks."><title>Product | Janiks Aniks</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Pinyon+Script&family=Quicksand:wght@500;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="styles.css?v=seasonal-buttercream-20261207"><meta name="robots" content="noindex,follow"></head><body><div class="gingham-strip" aria-hidden="true"></div>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Product details from Janiks Aniks."><title>Product | Janiks Aniks</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Pinyon+Script&family=Quicksand:wght@500;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="styles.css?v=seasonal-buttercream-20261207"><meta name="robots" content="index,follow"></head><body><div class="gingham-strip" aria-hidden="true"></div>
 <header class="top" id="site-sidebar">
 <a class="brand" href="/" aria-label="Janiks Aniks home"><img src="images/IMG_5052.png" alt="Red cherries with a pink bow" width="100" height="100"></a>
 <div class="header-wordmark"><img src="images/janiks-aniks-logo-horizontal-notag.png" alt="Janiks Aniks" width="300" height="90"></div>
@@ -55,4 +55,21 @@
     <div id="product-related" class="ja-product-related-grid"></div>
   </section>
 </main><footer><div class="footer-brand"><img src="images/PNG%20image.png" alt="Janiks Aniks" width="240" height="100"></div><p>Ayala Mall, Legazpi City<br>Albay, Philippines</p></footer><script src="supabase-config.js"></script><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="catalog.js?v=gallery-1"></script><script src="customer-favorites.js?v=product-template-1" defer></script><script src="cart-sync.js?v=2" defer></script><script src="store.js?v=account-heart-20261206" defer></script><script src="product-page.js?v=sold-out-1" defer></script><script src="https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit" async defer></script><script src="product-reviews.js?v=1" defer></script><script src="photo-lightbox.js?v=1" defer></script><script src="animations.js" defer></script>
-<script src="homepage-seasonal-banner.js?v=spring-summer-stickers-20261205" defer></script></body></html>
+<script src="homepage-seasonal-banner.js?v=spring-summer-stickers-20261205" defer></script><script>
+/* Search metadata only; purchase and inventory behavior remain owned by existing scripts. */
+document.addEventListener('DOMContentLoaded',function(){
+ Promise.resolve(window.JANIKS_PRODUCTS_READY).then(function(){
+  const q=new URLSearchParams(location.search),slug=q.get('slug'),p=(window.JANIKS_PRODUCTS_BY_SLUG||{})[slug];
+  const robots=document.querySelector('meta[name="robots"]');
+  if(q.has('preview')||!slug||!p||p.published!==true||!p.name||!p.image||!(Number(p.price)>0)||(!p.available&&p.stockQuantity!==0)){robots.content='noindex,follow';return;}
+  const url='https://janiksaniks.com/product.html?slug='+encodeURIComponent(slug);
+  const title=p.name+' | Janiks Aniks';
+  const description=(p.description||p.name).trim()+' — Janiks Aniks, Legazpi City, Albay. Scheduled store pickup only.';
+  const image=new URL(p.image,location.origin).href;
+  const canonical=document.createElement('link');canonical.rel='canonical';canonical.href=url;document.head.append(canonical);
+  document.querySelector('meta[name="description"]').content=description;
+  for(const [key,value] of Object.entries({'og:type':'product','og:title':title,'og:description':description,'og:url':url,'og:image':image,'og:site_name':'Janiks Aniks'})){const m=document.createElement('meta');m.setAttribute('property',key);m.content=value;document.head.append(m);}
+  const schema=document.createElement('script');schema.type='application/ld+json';schema.textContent=JSON.stringify({'@context':'https://schema.org','@type':'Product',name:p.name,image:[image],description:p.description||p.name,url,offers:{'@type':'Offer',url,priceCurrency:'PHP',price:Number(p.price).toFixed(2),availability:p.available?'https://schema.org/InStock':'https://schema.org/OutOfStock',seller:{'@type':'Organization',name:'Janiks Aniks'}}});document.head.append(schema);
+ }).catch(function(){document.querySelector('meta[name="robots"]').content='noindex,follow';});
+});
+</script></body></html>

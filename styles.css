@@ -11844,3 +11844,30 @@ body[data-collection="christmas"] main.christmas-collection-page .christmas-coll
 /* About Us: matching sticker, homepage, and navigation palette. */
 body:not(.admin-body) #site-sidebar>.main-nav a[data-nav="visit"],body:not(.admin-body) .page-main .home-shortcuts a[href="visit.html"],body:not(.admin-body) .page-main.about-collection-page .about-collection-hero{background:var(--ja-visit-accent)!important;border-color:var(--ja-visit-edge)!important;color:var(--ja-visit-ink)!important;}
 body:not(.admin-body) #site-sidebar>.main-nav a[data-nav="visit"]:is(:hover,:focus-visible),body:not(.admin-body) .page-main .home-shortcuts a[href="visit.html"]:is(:hover,:focus-visible){background:#cdb69f!important;}
+
+/* Seasonal rainbow: shared pastel palette, December 8. */
+:root{
+ --ja-seasonal-accent:#e7d8d8;--ja-seasonal-edge:#b89b9d;--ja-seasonal-ink:#604d46;
+ --ja-seasonal-gradient:linear-gradient(140deg,#f6c9da 0%,#d5e9bc 20%,#f9e7af 40%,#f4c6a3 60%,#d9c9ef 80%,#e9b4b8 100%);
+ --ja-seasonal-wash:linear-gradient(140deg,#fff7fa,#f5faef,#fffaf0,#fff5ee,#f8f4fd,#fff4f5);
+}
+body:not(.admin-body) #site-sidebar>.main-nav a[data-nav="seasonal"],
+body:not(.admin-body) .page-main .home-shortcuts a[href="seasonal.html"]:not(#home-featured-season),
+body:not(.admin-body) .page-main.seasonal-collection-page .seasonal-collection-hero{
+ background:var(--ja-seasonal-gradient)!important;
+ border-color:var(--ja-seasonal-edge)!important;color:var(--ja-seasonal-ink)!important;
+}
+body:not(.admin-body) #site-sidebar>.main-nav a[data-nav="seasonal"]:is(:hover,:focus-visible),
+body:not(.admin-body) .page-main .home-shortcuts a[href="seasonal.html"]:not(#home-featured-season):is(:hover,:focus-visible){
+ background:var(--ja-seasonal-gradient)!important;
+}
+body:not(.admin-body) .page-main.seasonal-collection-page{
+ background:var(--ja-seasonal-wash)!important;
+ --ja-panel-edge:#dfcdd4;--ja-panel-shadow:#eee1e5;
+}
+body:not(.admin-body) .page-main.seasonal-collection-page .seasonal-collection-hero{
+ box-shadow:0 7px 0 #eee1e5,0 15px 25px rgba(96,77,70,.12)!important;
+}
+body:not(.admin-body) .page-main.seasonal-collection-page .standalone-section.seasonal-page>.seasonal.cream{
+ border-color:#dfcdd4!important;box-shadow:0 6px 0 #eee1e5!important;
+}

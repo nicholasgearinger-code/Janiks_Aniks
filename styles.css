@@ -12002,3 +12002,37 @@ body:not(.admin-body) .page-main.seasonal-collection-page .seasonal-collection-h
 body:not(.admin-body) .page-main.seasonal-collection-page .seasonal-collection-hero>.ja-seasonal-rainbow-shadow{
  display:none!important;
 }
+
+/* Plain Mugs typography trial: rounded retro serif, cream sticker outline.
+   Keep the existing text, dimensions, palette and accessible HTML. */
+body:not(.admin-body) .page-main .home-welcome .home-shortcuts a[href="plain-mugs.html"]>strong,
+body:not(.admin-body) .page-main .shop-page .mug-style-grid .mug-style-card.plain>strong,
+body[data-collection="plain"] main.mug-style-collection-page .mug-style-collection-hero #category-title{
+ font-family:"Fraunces",Georgia,serif!important;
+ font-weight:900!important;
+ font-variation-settings:"SOFT" 100,"WONK" 1!important;
+ letter-spacing:-.035em!important;
+ color:#704522!important;
+ -webkit-text-fill-color:#704522!important;
+ -webkit-text-stroke:clamp(3px,.4vw,6px) #fff9ef;
+ paint-order:stroke fill;
+ text-shadow:0 2px 0 #e5d1bc!important;
+ line-height:1.12!important;
+}
+body:not(.admin-body) .page-main .home-welcome .home-shortcuts a[href="plain-mugs.html"]>small,
+body:not(.admin-body) .page-main .shop-page .mug-style-grid .mug-style-card.plain>small{
+ font-family:"Quicksand",sans-serif!important;
+ font-weight:700!important;
+ color:#70543e!important;
+}
+body[data-collection="plain"] main.mug-style-collection-page .mug-style-collection-hero #category-title{
+ -webkit-text-stroke:6px #fff9ef;
+}
+@media(max-width:560px){
+ body:not(.admin-body) .page-main .shop-page .mug-style-grid .mug-style-card.plain>strong{
+  -webkit-text-stroke:2.5px #fff9ef;
+ }
+ body[data-collection="plain"] main.mug-style-collection-page .mug-style-collection-hero #category-title{
+  -webkit-text-stroke:4px #fff9ef;
+ }
+}

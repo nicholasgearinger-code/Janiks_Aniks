@@ -1,0 +1,44 @@
+name: Refresh storefront sitemap
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 */6 * * *'
+  push:
+    branches: [main]
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Generate sitemap from public catalog
+        run: node scripts/generate-sitemap.mjs
+      - name: Stage storefront
+        run: |
+          mkdir -p /tmp/janiks-pages
+          git archive HEAD | tar -x -C /tmp/janiks-pages
+          cp sitemap.xml /tmp/janiks-pages/sitemap.xml
+          rm -rf /tmp/janiks-pages/.github /tmp/janiks-pages/scripts
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: /tmp/janiks-pages
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy updated storefront
+        id: deployment
+        uses: actions/deploy-pages@v4

@@ -1678,3 +1678,60 @@ body .page-main>.ja-stitched-banner .ja-banner-inner>span.ja-banner-flower-right
 .page-main > .home-shortcut-banner.ja-stitched-banner{background-image:linear-gradient(145deg,#fff6f9,#f9e1e9 55%,#f1d3e0)!important;}
 
 
+
+/* Distinct homepage section palettes: powder blue reviews, buttercream best sellers. */
+.page-main>.home-reviews.ja-stitched-reviews:not(.ja-sellers-section){
+ --section-ink:#405b79;--section-edge:#9cb6d1;--section-shadow:#d3e1ef;
+ background:linear-gradient(145deg,#f6faff,#e4eef8 55%,#d6e5f4)!important;
+ border-color:#d1dfed!important;
+}
+.page-main>.home-reviews.ja-sellers-section{
+ --section-ink:#715725;--section-edge:#d8bd79;--section-shadow:#ebddb6;
+ background:linear-gradient(145deg,#fffdf4,#fbf0d2 55%,#f4e3b3)!important;
+ border-color:#e9d9ae!important;
+}
+.page-main>.home-reviews.ja-stitched-reviews:not(.ja-sellers-section)>.home-review-summary{
+ background:linear-gradient(145deg,#fff,#edf4fc)!important;
+ border-color:var(--section-edge)!important;
+ box-shadow:0 7px 0 var(--section-shadow),0 16px 28px rgba(64,91,121,.09)!important;
+}
+.page-main>.home-reviews.ja-sellers-section>.ja-sellers-panel{
+ background:linear-gradient(145deg,#fffefa,#fff4d7)!important;
+ border-color:var(--section-edge)!important;
+ box-shadow:0 7px 0 var(--section-shadow),0 16px 28px rgba(113,87,37,.09)!important;
+}
+.page-main>.home-reviews.ja-stitched-reviews:not(.ja-sellers-section)>.home-review-summary::after,
+.page-main>.home-reviews.ja-sellers-section>.ja-sellers-panel::after{
+ border-color:var(--section-edge)!important;
+}
+.page-main>.home-reviews.ja-stitched-reviews:not(.ja-sellers-section)>.review-intro :is(h2,p),
+.page-main>.home-reviews.ja-stitched-reviews:not(.ja-sellers-section) .home-review-summary-rating strong,
+.page-main>.home-reviews.ja-stitched-reviews:not(.ja-sellers-section) .home-review-summary>p,
+.page-main>.home-reviews.ja-stitched-reviews:not(.ja-sellers-section) .home-review-summary-link,
+.page-main>.home-reviews.ja-stitched-reviews:not(.ja-sellers-section) .ja-review-ornament,
+.page-main>.home-reviews.ja-sellers-section .home-featured-intro :is(h2,p),
+.page-main>.home-reviews.ja-sellers-section :is(.ja-seller-info strong,.ja-seller-price,.ja-seller-cue,.ja-sellers-grid){
+ color:var(--section-ink)!important;
+}
+.page-main>.home-reviews.ja-stitched-reviews:not(.ja-sellers-section)>.review-intro .review-eyebrow{
+ background:linear-gradient(var(--section-edge),var(--section-edge)) left center/26% 1px no-repeat,linear-gradient(var(--section-edge),var(--section-edge)) right center/26% 1px no-repeat!important;
+}
+.page-main>.home-reviews.ja-stitched-reviews:not(.ja-sellers-section)>.review-intro .review-eyebrow::before,
+.page-main>.home-reviews.ja-stitched-reviews:not(.ja-sellers-section)>.review-intro .review-eyebrow::after{
+ color:var(--section-ink)!important;
+}
+.page-main>.home-reviews.ja-stitched-reviews:not(.ja-sellers-section) .home-review-summary-stars{color:#a77522!important;}
+.page-main>.home-reviews.ja-sellers-section .ja-seller-card{
+ background:#fffefa!important;border-color:#e2cf9e!important;
+ box-shadow:0 5px 0 #efe3c2,0 13px 25px rgba(113,87,37,.08)!important;
+}
+.page-main>.home-reviews.ja-sellers-section .ja-seller-card:is(:hover,:focus-visible){
+ box-shadow:0 8px 0 #efe3c2,0 17px 28px rgba(113,87,37,.13)!important;
+}
+.page-main>.home-reviews.ja-sellers-section :is(.ja-seller-media,.ja-seller-card img){background:#f8efda!important;}
+.page-main>.home-reviews.ja-sellers-section .ja-seller-ribbon{
+ background:linear-gradient(180deg,#fff1c7,#efd28a)!important;
+ border-color:#c7a65b!important;color:#715725!important;box-shadow:0 3px 0 #ead8a8,0 8px 16px rgba(113,87,37,.12)!important;
+}
+.page-main>.home-reviews.ja-sellers-section>.ja-sellers-panel .review-more{color:var(--section-ink)!important;}
+.page-main>.home-reviews.ja-stitched-reviews a:focus-visible{outline-color:var(--section-ink,#405b79)!important;}

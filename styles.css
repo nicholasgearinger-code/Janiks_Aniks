@@ -11898,3 +11898,34 @@ body:not(.admin-body) #site-sidebar>.main-nav a:is([data-nav="plain"],[href="pla
 body:not(.admin-body) .page-main .home-shortcuts a:is([href="plain-mugs.html"],[href="category.html?category=plain"])>:is(strong,small),
 body:not(.admin-body) #site-sidebar>.main-nav a:is([data-nav="plain"],[href="plain-mugs.html"])>span:not(.cart-count){color:var(--ja-plain-ink)!important;}
 body:not(.admin-body) .page-main .home-shortcuts a:is([href="plain-mugs.html"],[href="category.html?category=plain"]):is(:hover,:focus-visible){border-color:#a88a70!important;box-shadow:0 8px 0 #cdb49e,0 15px 26px rgba(101,78,62,.18)!important;}
+
+/* Contact Us — buttercream yellow, coordinated with the envelope sticker. */
+:root{
+ --ja-contact-accent:#f6e2a3;--ja-contact-edge:#c9aa61;--ja-contact-ink:#695020;
+ --ja-contact-canvas-top:#fffdf6;--ja-contact-canvas-mid:#fff5dc;--ja-contact-canvas-end:#fffaf0;
+ --ja-contact-gradient:linear-gradient(140deg,#fbedbf,#f6e2a3 54%,#ead196);
+}
+body:not(.admin-body) #site-sidebar>.main-nav a[data-nav="contact"],
+body:not(.admin-body) .page-main .home-shortcuts a[href="contact.html"]{
+ --nav-hero-mid:var(--ja-contact-accent);--nav-page-fill:var(--ja-contact-accent);--nav-page-edge:var(--ja-contact-edge);--nav-page-ink:var(--ja-contact-ink);
+ --home-card-base:var(--ja-contact-accent)!important;--home-card-edge:var(--ja-contact-edge)!important;--home-card-ink:var(--ja-contact-ink)!important;--home-card-hover:#ead196!important;
+ background:var(--ja-contact-gradient)!important;border-color:var(--ja-contact-edge)!important;color:var(--ja-contact-ink)!important;
+}
+body:not(.admin-body) #site-sidebar>.main-nav a[data-nav="contact"]>span:not(.cart-count),
+body:not(.admin-body) .page-main .home-shortcuts a[href="contact.html"]>:is(strong,small){color:var(--ja-contact-ink)!important;}
+body.contact-theme .page-main.contact-collection-page{
+ --contact-ink:#695020!important;--contact-edge:#c9aa61!important;--ja-hero-b:#f6e2a3!important;--ja-hero-edge:#c9aa61!important;
+ --ja-panel-edge:#e8d9ae!important;--ja-panel-shadow:#f3e8ca!important;--ja-cta:#806021;--ja-cta-hover:#684b17;
+ background:linear-gradient(180deg,#fffdf6,#fff5dc 56%,#fffaf0)!important;
+}
+body.contact-theme .page-main.contact-collection-page .contact-collection-hero{
+ background:var(--ja-contact-gradient)!important;border-color:#c9aa61!important;box-shadow:0 7px 0 #e9d6a7,0 15px 25px rgba(105,80,32,.12)!important;
+}
+body.contact-theme .page-main.contact-collection-page .contact-collection-hero :is(h1,p,.contact-collection-eyebrow),
+body.contact-theme .page-main.contact-collection-page :is(.contact-info h2,.contact-panel h2,.contact-info p,.contact-heart,.contact-panel label,#contact-status){color:#695020!important;}
+body.contact-theme .page-main.contact-collection-page .contact-wrap{border-color:#e8d9ae!important;box-shadow:0 6px 0 #f3e8ca!important;}
+body.contact-theme .page-main.contact-collection-page :is(.contact-info,.contact-panel){background:linear-gradient(155deg,#fff,#fff7e2)!important;border-color:#e8d9ae!important;color:#695020!important;}
+body.contact-theme .page-main.contact-collection-page .contact-panel :is(input,select,textarea){border-color:#d9c48f!important;color:#695020!important;}
+body.contact-theme .page-main.contact-collection-page .contact-panel :is(input,select,textarea):focus-visible{outline-color:#806021!important;}
+body.contact-theme .page-main.contact-collection-page #contact-submit{background:#806021!important;border-color:#806021!important;color:#fff!important;}
+body.contact-theme .page-main.contact-collection-page #contact-submit:not(:disabled):is(:hover,:focus-visible){background:#684b17!important;border-color:#684b17!important;}

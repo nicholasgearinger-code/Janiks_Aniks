@@ -11892,8 +11892,8 @@ body:not(.admin-body) .page-main .home-shortcuts a[href="seasonal.html"]:not(#ho
 /* Dedicated collection URLs: synchronize card and navigation palettes. */
 :root{
  --ja-statement-accent:#a6b9ec;--ja-statement-edge:#8198cd;--ja-statement-ink:#253c78;
- --ja-plain-accent:#e9d8c6;--ja-plain-edge:#bea38b;--ja-plain-ink:#654e3e;
- --ja-plain-gradient:linear-gradient(140deg,#f5ebe0,#e9d8c6 54%,#dfc9b3);
+ --ja-plain-accent:#d8c0a8;--ja-plain-edge:#ae9175;--ja-plain-ink:#70543e;
+ --ja-plain-gradient:linear-gradient(140deg,#e6cfb8,#d8c0a8 54%,#cdb296);
 }
 body:not(.admin-body) #site-sidebar>.main-nav a:is([data-nav="statement"],[href="statement-mugs.html"]),
 body:not(.admin-body) .page-main .home-shortcuts a:is([href="statement-mugs.html"],[href="category.html?category=statement"]):not(#home-featured-season){
@@ -11904,17 +11904,17 @@ body:not(.admin-body) .page-main .home-shortcuts a:is([href="statement-mugs.html
 body:not(.admin-body) #site-sidebar>.main-nav a[data-nav="statement"]>span:not(.cart-count){color:var(--ja-statement-ink)!important;}
 body[data-collection="plain"]{
  --mug-style-primary:var(--ja-plain-accent);--mug-style-edge:var(--ja-plain-edge);
- --mug-style-ink:var(--ja-plain-ink);--mug-style-wash:#faf5ef;--mug-style-soft:#f0e5d9;
+ --mug-style-ink:var(--ja-plain-ink);--mug-style-wash:#f3e7da;--mug-style-soft:#e8d6c3;
 }
 .page-main .shop-page .mug-style-grid .mug-style-card.plain{--mug-light:var(--ja-plain-accent);--mug-border:var(--ja-plain-edge);--mug-ink:var(--ja-plain-ink);}
 body:not(.admin-body) .page-main .home-shortcuts a:is([href="plain-mugs.html"],[href="category.html?category=plain"]),
 body:not(.admin-body) #site-sidebar>.main-nav a:is([data-nav="plain"],[href="plain-mugs.html"]){
- --home-card-base:var(--ja-plain-accent)!important;--home-card-hover:#dfc9b3!important;--home-card-edge:var(--ja-plain-edge)!important;--home-card-ink:var(--ja-plain-ink)!important;
- background:var(--ja-plain-gradient)!important;border-color:var(--ja-plain-edge)!important;color:var(--ja-plain-ink)!important;box-shadow:0 6px 0 #cdb49e,0 13px 24px rgba(101,78,62,.13)!important;
+ --home-card-base:var(--ja-plain-accent)!important;--home-card-hover:#cdb296!important;--home-card-edge:var(--ja-plain-edge)!important;--home-card-ink:var(--ja-plain-ink)!important;
+ background:var(--ja-plain-gradient)!important;border-color:var(--ja-plain-edge)!important;color:var(--ja-plain-ink)!important;box-shadow:0 6px 0 #bea389,0 13px 24px rgba(112,84,62,.13)!important;
 }
 body:not(.admin-body) .page-main .home-shortcuts a:is([href="plain-mugs.html"],[href="category.html?category=plain"])>:is(strong,small),
 body:not(.admin-body) #site-sidebar>.main-nav a:is([data-nav="plain"],[href="plain-mugs.html"])>span:not(.cart-count){color:var(--ja-plain-ink)!important;}
-body:not(.admin-body) .page-main .home-shortcuts a:is([href="plain-mugs.html"],[href="category.html?category=plain"]):is(:hover,:focus-visible){border-color:#a88a70!important;box-shadow:0 8px 0 #cdb49e,0 15px 26px rgba(101,78,62,.18)!important;}
+body:not(.admin-body) .page-main .home-shortcuts a:is([href="plain-mugs.html"],[href="category.html?category=plain"]):is(:hover,:focus-visible){border-color:#96795e!important;box-shadow:0 8px 0 #bea389,0 15px 26px rgba(112,84,62,.18)!important;}
 
 /* Contact Us — buttercream yellow, coordinated with the envelope sticker. */
 :root{
@@ -11981,3 +11981,10 @@ body:not(.admin-body) .ja-seasonal-rainbow-shadow::after{
  background:var(--ja-seasonal-gradient) padding-box,var(--ja-seasonal-border) border-box!important;
  pointer-events:none!important;
 }
+
+/* Plain Mugs: match the approved latte card and lighter cream sticker. */
+body:not(.admin-body) .page-main .shop-page .mug-style-grid .mug-style-card.plain{
+ --mug-light:#d8c0a8;--mug-border:#ae9175;--mug-ink:#70543e;
+ background:var(--ja-plain-gradient)!important;border-color:var(--ja-plain-edge)!important;color:var(--ja-plain-ink)!important;
+}
+body:not(.admin-body) .page-main .shop-page .mug-style-grid .mug-style-card.plain>:is(strong,small){color:var(--ja-plain-ink)!important;}

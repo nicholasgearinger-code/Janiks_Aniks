@@ -11988,3 +11988,17 @@ body:not(.admin-body) .page-main .shop-page .mug-style-grid .mug-style-card.plai
  background:var(--ja-plain-gradient)!important;border-color:var(--ja-plain-edge)!important;color:var(--ja-plain-ink)!important;
 }
 body:not(.admin-body) .page-main .shop-page .mug-style-grid .mug-style-card.plain>:is(strong,small){color:var(--ja-plain-ink)!important;}
+
+/* Seasonal canvas and hero: keep the rainbow visible independently of the shadow. */
+body:not(.admin-body) .page-main.seasonal-collection-page{
+ background:linear-gradient(140deg,#fce8f0 0%,#fff0df 20%,#fff5d6 40%,#eaf3dd 60%,#e5effc 80%,#f0e5fa 100%)!important;
+}
+body:not(.admin-body) .page-main.seasonal-collection-page .seasonal-collection-hero,
+body:not(.admin-body) .page-main.seasonal-collection-page .seasonal-collection-hero:has(>.ja-seasonal-rainbow-shadow){
+ background:var(--ja-seasonal-gradient) padding-box,var(--ja-seasonal-border) border-box!important;
+ border:2px solid transparent!important;
+ box-shadow:0 6px 0 #d6b9d8,0 12px 20px rgba(89,67,79,.12)!important;
+}
+body:not(.admin-body) .page-main.seasonal-collection-page .seasonal-collection-hero>.ja-seasonal-rainbow-shadow{
+ display:none!important;
+}

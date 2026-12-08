@@ -47,7 +47,7 @@
     summer: { title: 'Summer Collection', description: 'Sunny Little Finds', image: 'images/Tropical%20Aqua%20Summer%20Sticker.png' },
     fall: { title: 'Fall Collection', description: 'Cozy Autumn Finds', image: 'images/Kawaii%20Pumpkin%20Scarf%20Badge%20Sticker.png' },
     halloween: { title: 'Halloween Collection', description: 'Spooky & Sweet', image: 'images/Kawaii%20Pumpkin%20Candy%20Scalloped%20Sticker.png' },
-    christmas: { title: 'Christmas Collection', description: 'Merry Finds', image: 'images/Kawaii%20Santa%20Holly%20Holiday%20Sticker.png' }
+    christmas: { title: 'Christmas Collection', description: 'Merry Little Finds', image: 'images/Kawaii%20Santa%20Holly%20Holiday%20Sticker.png' }
   };
 
   // Retail seasonal dates are evaluated in the store's Asia/Manila timezone.

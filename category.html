@@ -6,9 +6,9 @@
 <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav"><span class="nav-toggle-icon" aria-hidden="true">☰</span><span class="sr-only">Open navigation</span></button>
 <nav class="main-nav" id="primary-nav" aria-label="Main navigation">
 <a href="shop.html" data-nav="shop"><img class="nav-sticker" src="images/Peach%20Scalloped%20Mug%20Illustration.png" alt="" width="80" height="80" decoding="async"><span>Shop Mugs</span></a>
-<a href="category.html?category=statement" data-nav="statement"><img class="nav-sticker" src="images/Kawaii%20Statement%20Mug%20Sticker.png" alt="" width="80" height="80" decoding="async"><span>Statement Mugs</span></a>
+<a href="statement-mugs.html" data-nav="statement"><img class="nav-sticker" src="images/Kawaii%20Statement%20Mug%20Sticker.png" alt="" width="80" height="80" decoding="async"><span>Statement Mugs</span></a>
 
-<a href="category.html?category=christmas" data-nav="fall"><img class="nav-sticker" src="images/Kawaii%20Santa%20Holly%20Holiday%20Sticker.png" alt="" width="80" height="80" decoding="async"><span>Christmas</span></a>
+<a href="christmas.html" data-nav="fall"><img class="nav-sticker" src="images/Kawaii%20Santa%20Holly%20Holiday%20Sticker.png" alt="" width="80" height="80" decoding="async"><span>Christmas</span></a>
 <a href="seasonal.html" data-nav="seasonal"><img class="nav-sticker" src="images/Kawaii%20Christmas%20Tree%20Scalloped%20Badge.png" alt="" width="80" height="80" decoding="async"><span>Seasonal</span></a>
 <a href="plushies.html" data-nav="plushies"><img class="nav-sticker" src="images/Kawaii%20Bunny%20Heart%20Sticker%20(1).png" alt="" width="80" height="80" decoding="async"><span>Plushies</span></a>
 <a href="figurines.html" data-nav="figurines"><img class="nav-sticker figurines-nav-sticker" src="images/Kawaii%20figurines%20lilac.png" alt="" width="80" height="80" decoding="async"><span>Figurines</span></a>
@@ -49,14 +49,14 @@ const params=new URLSearchParams(location.search);const key=params.get("category
 const indexableCategories=new Set(["plain","cute","coquette","whimsy","statement","character","3d",
   "christmas","halloween","valentines","spring","summer",
   "pink","yellow","green","white","redorange","colorpop"]);
-const eligible=indexableCategories.has(key)&&params.getAll("category").length===1&&[...params.keys()].every(k=>k==="category");
+const dedicatedPages={"cute":"cute-mugs","coquette":"coquette-mugs","whimsy":"whimsy-mugs","character":"character-mugs","3d":"3d-mugs","statement":"statement-mugs","plain":"plain-mugs","christmas":"christmas","valentines":"valentines","spring":"spring","summer":"summer","halloween":"halloween"};const eligible=indexableCategories.has(key)&&params.getAll("category").length===1&&[...params.keys()].every(k=>k==="category");
 const searchDescription=category.description.replace(/Our (.+?) collection is in development\. Designs and product details will appear here as they are added\./,
   "Explore $1 at Janiks Aniks, Legazpi City. Browse designs, check availability, and arrange prepaid store pickup after confirmation.");
 document.querySelector('meta[name="robots"]').content=eligible?"index,follow":"noindex,follow";
 document.querySelector('meta[name="description"]').content=searchDescription;
 const canonical=document.createElement("link");
 canonical.rel="canonical";
-canonical.href="https://janiksaniks.com/"+(eligible?"category.html?category="+encodeURIComponent(key):key==="mugs"?"shop.html":"");
+canonical.href="https://janiksaniks.com/"+(dedicatedPages[key]?dedicatedPages[key]+".html":eligible?"category.html?category="+encodeURIComponent(key):key==="mugs"?"shop.html":"");
 document.head.append(canonical);
 for(const [property,value] of [["og:title",category.title+" | Janiks Aniks"],["og:description",searchDescription],
   ["og:url",canonical.href]]){const meta=document.createElement("meta");meta.setAttribute("property",property);meta.content=value;document.head.append(meta);}

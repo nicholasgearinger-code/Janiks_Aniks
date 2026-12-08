@@ -3957,7 +3957,7 @@ body[data-collection="christmas"] main.inner-page > .category-toolbar{display:no
 
 /* Statement Mugs: exclusive vivid periwinkle/denim-blue palette.
    Keep its own colors independent of the other mug and seasonal themes. */
-.page-main .home-shortcuts a[href="category.html?category=statement"]{
+.page-main .home-shortcuts a:is([href="category.html?category=statement"],[href="statement-mugs.html"]){
   --home-card-base:#acc9ff!important;
   --home-card-hover:#91b6f6!important;
   --home-card-edge:#668bdf!important;
@@ -6511,7 +6511,7 @@ body:has(>.gingham-strip + #site-sidebar + .plushie-collection-page){
   --home-card-base:#f7c5ab;--home-card-hover:#efb89b;
   --home-card-edge:#d99a9b;--home-card-ink:#6c3e43;
 }
-.page-main .home-shortcuts a[href="category.html?category=statement"]{
+.page-main .home-shortcuts a:is([href="category.html?category=statement"],[href="statement-mugs.html"]){
   --home-card-base:#a6b9ec!important;--home-card-hover:#89adf1!important;
   --home-card-edge:#8198cd!important;--home-card-ink:#253c78!important;
 }
@@ -6535,7 +6535,7 @@ body:has(>.gingham-strip + #site-sidebar + .plushie-collection-page){
 #site-sidebar .main-nav a[data-nav="figurines"]{--nav-hero-mid:var(--ja-figurines-accent);}
 /* Apply the same gentle single-hue gradient to the home tiles as the nav. */
 .page-main .home-shortcuts a[href="shop.html"],
-.page-main .home-shortcuts a[href="category.html?category=statement"],
+.page-main .home-shortcuts a:is([href="category.html?category=statement"],[href="statement-mugs.html"]),
 .page-main .home-shortcuts a[href="seasonal.html"],
 .page-main .home-shortcuts a[href="plushies.html"],
 .page-main .home-shortcuts a[href="figurines.html"]{
@@ -8983,16 +8983,16 @@ body[data-collection="plain"]{
 .page-main .shop-page .mug-style-grid .mug-style-card.plain{--mug-light:#e5ded5;--mug-border:#bbafa4;--mug-ink:#56443d;}
 
 /* Plain Mugs homepage card: oat color preserved, with stronger separation from peach section. */
-.page-main .home-welcome .home-shortcuts a[href="category.html?category=plain"]{
+.page-main .home-welcome .home-shortcuts a:is([href="category.html?category=plain"],[href="plain-mugs.html"]){
  background:linear-gradient(145deg,#f5efe7 0%,#e6d9cc 100%)!important;
  border:2px solid #9d8878!important;
  box-shadow:0 6px 0 #c8b3a2,0 13px 24px rgba(74,51,43,.17)!important;
 }
-.page-main .home-welcome .home-shortcuts a[href="category.html?category=plain"]:is(:hover,:focus-visible){
+.page-main .home-welcome .home-shortcuts a:is([href="category.html?category=plain"],[href="plain-mugs.html"]):is(:hover,:focus-visible){
  border-color:#786052!important;
  box-shadow:0 8px 0 #c8b3a2,0 15px 26px rgba(74,51,43,.20)!important;
 }
-.page-main .home-welcome .home-shortcuts a[href="category.html?category=plain"] strong{color:#56443d!important;}
+.page-main .home-welcome .home-shortcuts a:is([href="category.html?category=plain"],[href="plain-mugs.html"]) strong{color:#56443d!important;}
 
 
 /* Halloween lavender pumpkin: slightly larger, closer to the original hero sticker. */
@@ -11785,7 +11785,7 @@ body:not(.admin-body) .page-main.seasonal-collection-page .standalone-section.se
 body:not(.admin-body) #site-sidebar>.main-nav a[data-nav="shop"]{--nav-hero-mid:var(--ja-shop-accent);--nav-page-fill:var(--ja-shop-accent);--nav-page-edge:var(--ja-shop-edge);--nav-page-ink:var(--ja-shop-ink);}
 body:not(.admin-body) .page-main .home-shortcuts a[href="shop.html"]{--home-card-base:var(--ja-shop-accent)!important;--home-card-edge:var(--ja-shop-edge)!important;--home-card-ink:var(--ja-shop-ink)!important;--home-card-hover:color-mix(in srgb,var(--ja-shop-accent) 94%,black)!important;}
 body:not(.admin-body) #site-sidebar>.main-nav a[data-nav="statement"]{--nav-hero-mid:var(--ja-statement-accent);--nav-page-fill:var(--ja-statement-accent);--nav-page-edge:var(--ja-statement-edge);--nav-page-ink:var(--ja-statement-ink);}
-body:not(.admin-body) .page-main .home-shortcuts a[href="category.html?category=statement"]{--home-card-base:var(--ja-statement-accent)!important;--home-card-edge:var(--ja-statement-edge)!important;--home-card-ink:var(--ja-statement-ink)!important;--home-card-hover:color-mix(in srgb,var(--ja-statement-accent) 94%,black)!important;}
+body:not(.admin-body) .page-main .home-shortcuts a:is([href="category.html?category=statement"],[href="statement-mugs.html"]){--home-card-base:var(--ja-statement-accent)!important;--home-card-edge:var(--ja-statement-edge)!important;--home-card-ink:var(--ja-statement-ink)!important;--home-card-hover:color-mix(in srgb,var(--ja-statement-accent) 94%,black)!important;}
 body:not(.admin-body) #site-sidebar>.main-nav a[data-nav="seasonal"]{--nav-hero-mid:var(--ja-seasonal-accent);--nav-page-fill:var(--ja-seasonal-accent);--nav-page-edge:var(--ja-seasonal-edge);--nav-page-ink:var(--ja-seasonal-ink);}
 body:not(.admin-body) .page-main .home-shortcuts a[href="seasonal.html"]{--home-card-base:var(--ja-seasonal-accent)!important;--home-card-edge:var(--ja-seasonal-edge)!important;--home-card-ink:var(--ja-seasonal-ink)!important;--home-card-hover:color-mix(in srgb,var(--ja-seasonal-accent) 94%,black)!important;}
 body:not(.admin-body) #site-sidebar>.main-nav a[data-nav="plushies"]{--nav-hero-mid:var(--ja-plushies-accent);--nav-page-fill:var(--ja-plushies-accent);--nav-page-edge:var(--ja-plushies-edge);--nav-page-ink:var(--ja-plushies-ink);}
@@ -11809,8 +11809,8 @@ body:not(.admin-body) #site-sidebar>.main-nav a[data-nav="fall"][data-featured-s
 body:not(.admin-body) .page-main .home-shortcuts a#home-featured-season[data-featured-season="christmas"]{--season-feature-color:#d88391;--season-feature-edge:#982b41;--season-feature-ink:#fff9ed;}
 body:not(.admin-body) #site-sidebar>.main-nav a:is([data-nav="shop"],[data-nav="statement"],[data-nav="seasonal"],[data-nav="plushies"],[data-nav="figurines"],[data-nav="payments"],[data-nav="visit"],[data-nav="contact"],[data-nav="fall"]){background-color:var(--nav-hero-mid)!important;background-image:linear-gradient(140deg,color-mix(in srgb,var(--nav-hero-mid) 80%,white),var(--nav-hero-mid) 54%,color-mix(in srgb,var(--nav-hero-mid) 94%,black))!important;border-color:var(--nav-page-edge)!important;color:var(--nav-page-ink)!important;}
 body:not(.admin-body) #site-sidebar>.main-nav a:is([data-nav="shop"],[data-nav="statement"],[data-nav="seasonal"],[data-nav="plushies"],[data-nav="figurines"],[data-nav="payments"],[data-nav="visit"],[data-nav="contact"],[data-nav="fall"])>span:not(.cart-count){color:var(--nav-page-ink)!important;}
-body:not(.admin-body) .page-main .home-shortcuts a:is([href="shop.html"],[href="category.html?category=statement"],[href="seasonal.html"],[href="plushies.html"],[href="figurines.html"]):not(#home-featured-season){background-color:var(--home-card-base)!important;background-image:linear-gradient(140deg,color-mix(in srgb,var(--home-card-base) 80%,white),var(--home-card-base) 54%,color-mix(in srgb,var(--home-card-base) 94%,black))!important;border-color:var(--home-card-edge)!important;}
-body:not(.admin-body) .page-main .home-shortcuts a:is([href="shop.html"],[href="category.html?category=statement"],[href="seasonal.html"],[href="plushies.html"],[href="figurines.html"]):not(#home-featured-season)>:is(strong,small){color:var(--home-card-ink)!important;}
+body:not(.admin-body) .page-main .home-shortcuts a:is([href="shop.html"],:is([href="category.html?category=statement"],[href="statement-mugs.html"]),[href="seasonal.html"],[href="plushies.html"],[href="figurines.html"]):not(#home-featured-season){background-color:var(--home-card-base)!important;background-image:linear-gradient(140deg,color-mix(in srgb,var(--home-card-base) 80%,white),var(--home-card-base) 54%,color-mix(in srgb,var(--home-card-base) 94%,black))!important;border-color:var(--home-card-edge)!important;}
+body:not(.admin-body) .page-main .home-shortcuts a:is([href="shop.html"],:is([href="category.html?category=statement"],[href="statement-mugs.html"]),[href="seasonal.html"],[href="plushies.html"],[href="figurines.html"]):not(#home-featured-season)>:is(strong,small){color:var(--home-card-ink)!important;}
 body:not(.admin-body) .page-main .home-shortcuts a#home-featured-season[data-featured-season]{background-color:var(--season-feature-color)!important;background-image:linear-gradient(140deg,color-mix(in srgb,var(--season-feature-color) 80%,white),var(--season-feature-color) 54%,color-mix(in srgb,var(--season-feature-color) 94%,black))!important;border-color:var(--season-feature-edge)!important;}
 body:not(.admin-body) .page-main .home-shortcuts a#home-featured-season[data-featured-season]>:is(strong,small){color:var(--season-feature-ink)!important;}
 
@@ -11871,3 +11871,30 @@ body:not(.admin-body) .page-main.seasonal-collection-page .seasonal-collection-h
 body:not(.admin-body) .page-main.seasonal-collection-page .standalone-section.seasonal-page>.seasonal.cream{
  border-color:#dfcdd4!important;box-shadow:0 6px 0 #eee1e5!important;
 }
+
+/* Dedicated collection URLs: synchronize card and navigation palettes. */
+:root{
+ --ja-statement-accent:#a6b9ec;--ja-statement-edge:#8198cd;--ja-statement-ink:#253c78;
+ --ja-plain-accent:#d9dce0;--ja-plain-edge:#a3a8b0;--ja-plain-ink:#484d56;
+ --ja-plain-gradient:linear-gradient(140deg,#eceef0,#d9dce0 54%,#cdd1d6);
+}
+body:not(.admin-body) #site-sidebar>.main-nav a:is([data-nav="statement"],[href="statement-mugs.html"]),
+body:not(.admin-body) .page-main .home-shortcuts a:is([href="statement-mugs.html"],[href="category.html?category=statement"]):not(#home-featured-season){
+ --home-card-base:var(--ja-statement-accent)!important;--home-card-edge:var(--ja-statement-edge)!important;--home-card-ink:var(--ja-statement-ink)!important;
+ background:linear-gradient(140deg,#c1d0f5,#a6b9ec 54%,#9eafe0)!important;border-color:var(--ja-statement-edge)!important;color:var(--ja-statement-ink)!important;
+}
+body:not(.admin-body) .page-main .home-shortcuts a:is([href="statement-mugs.html"],[href="category.html?category=statement"])>:is(strong,small),
+body:not(.admin-body) #site-sidebar>.main-nav a[data-nav="statement"]>span:not(.cart-count){color:var(--ja-statement-ink)!important;}
+body[data-collection="plain"]{
+ --mug-style-primary:var(--ja-plain-accent);--mug-style-edge:var(--ja-plain-edge);
+ --mug-style-ink:var(--ja-plain-ink);--mug-style-wash:#f4f5f6;--mug-style-soft:#e5e7ea;
+}
+.page-main .shop-page .mug-style-grid .mug-style-card.plain{--mug-light:var(--ja-plain-accent);--mug-border:var(--ja-plain-edge);--mug-ink:var(--ja-plain-ink);}
+body:not(.admin-body) .page-main .home-shortcuts a:is([href="plain-mugs.html"],[href="category.html?category=plain"]),
+body:not(.admin-body) #site-sidebar>.main-nav a:is([data-nav="plain"],[href="plain-mugs.html"]){
+ --home-card-base:var(--ja-plain-accent)!important;--home-card-hover:#cbd0d5!important;--home-card-edge:var(--ja-plain-edge)!important;--home-card-ink:var(--ja-plain-ink)!important;
+ background:var(--ja-plain-gradient)!important;border-color:var(--ja-plain-edge)!important;color:var(--ja-plain-ink)!important;box-shadow:0 6px 0 #bfc4cb,0 13px 24px rgba(65,72,82,.13)!important;
+}
+body:not(.admin-body) .page-main .home-shortcuts a:is([href="plain-mugs.html"],[href="category.html?category=plain"])>:is(strong,small),
+body:not(.admin-body) #site-sidebar>.main-nav a:is([data-nav="plain"],[href="plain-mugs.html"])>span:not(.cart-count){color:var(--ja-plain-ink)!important;}
+body:not(.admin-body) .page-main .home-shortcuts a:is([href="plain-mugs.html"],[href="category.html?category=plain"]):is(:hover,:focus-visible){border-color:#858c96!important;box-shadow:0 8px 0 #bfc4cb,0 15px 26px rgba(65,72,82,.18)!important;}

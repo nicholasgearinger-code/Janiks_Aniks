@@ -322,6 +322,15 @@
     document.addEventListener('pointerdown',function(e){if(!form.contains(e.target))hide();});
     Promise.resolve(window.JANIKS_PRODUCTS_READY).then(function(){if(input.value)render();}).catch(function(){});
   }
-  document.addEventListener('DOMContentLoaded',function(){updateSeasonalNav();window.setInterval(updateSeasonalNav,60*60*1000);countVisit();countReferral();try{initNav();}catch(e){console.warn('[Janiks] Navigation initialization failed',e);}try{initHeaderSearch();}catch(e){console.warn('[Janiks] Search initialization failed',e);}updateBadges();Promise.resolve(window.JANIKS_PRODUCTS_READY).catch(function(){return [];}).then(function(){initProduct();initCart();});});
+  function initSeasonalRainbowShadow(){
+    document.querySelectorAll('#site-sidebar .main-nav a[data-nav="seasonal"], .home-shortcuts a[href="seasonal.html"]:not(#home-featured-season), .seasonal-collection-page .seasonal-collection-hero').forEach(function(el){
+      if(el.querySelector('.ja-seasonal-rainbow-shadow'))return;
+      var shadow=document.createElement('i');
+      shadow.className='ja-seasonal-rainbow-shadow';
+      shadow.setAttribute('aria-hidden','true');
+      el.appendChild(shadow);
+    });
+  }
+  document.addEventListener('DOMContentLoaded',function(){updateSeasonalNav();initSeasonalRainbowShadow();window.setInterval(updateSeasonalNav,60*60*1000);countVisit();countReferral();try{initNav();}catch(e){console.warn('[Janiks] Navigation initialization failed',e);}try{initHeaderSearch();}catch(e){console.warn('[Janiks] Search initialization failed',e);}updateBadges();Promise.resolve(window.JANIKS_PRODUCTS_READY).catch(function(){return [];}).then(function(){initProduct();initCart();});});
   window.JANIKS_CART={add:add,read:readCart};
 })();

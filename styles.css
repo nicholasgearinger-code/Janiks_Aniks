@@ -11948,7 +11948,8 @@ body.contact-theme .page-main.contact-collection-page #contact-submit{background
 body.contact-theme .page-main.contact-collection-page #contact-submit:not(:disabled):is(:hover,:focus-visible){background:#684b17!important;border-color:#684b17!important;}
 
 
-/* Seasonal rainbow shadow: separate decorative strip, no change to border thickness. */
+
+/* Seasonal rainbow shadow: two overlapping rounded layers, not a separate strip. */
 body:not(.admin-body) #site-sidebar>.main-nav a[data-nav="seasonal"][data-nav],
 body:not(.admin-body) .page-main .home-shortcuts a[href="seasonal.html"][href]:not(#home-featured-season),
 body:not(.admin-body) .page-main.seasonal-collection-page .seasonal-collection-hero{
@@ -11958,12 +11959,25 @@ body:not(.admin-body) .page-main.seasonal-collection-page .seasonal-collection-h
  position:relative!important;isolation:isolate!important;overflow:visible!important;
  box-shadow:0 10px 18px rgba(100,78,100,.11)!important;
 }
+body:not(.admin-body) #site-sidebar>.main-nav a[data-nav="seasonal"][data-nav]:has(>.ja-seasonal-rainbow-shadow),
+body:not(.admin-body) .page-main .home-shortcuts a[href="seasonal.html"][href]:not(#home-featured-season):has(>.ja-seasonal-rainbow-shadow),
+body:not(.admin-body) .page-main.seasonal-collection-page .seasonal-collection-hero:has(>.ja-seasonal-rainbow-shadow){
+ background:transparent!important;
+ border-color:transparent!important;
+}
 body:not(.admin-body) .ja-seasonal-rainbow-shadow{
- position:absolute!important;display:block!important;inset:auto -2px -8px!important;
- width:auto!important;height:14px!important;min-height:0!important;
+ position:absolute!important;display:block!important;
+ inset:4px -2px -8px -2px!important;
+ width:auto!important;height:auto!important;min-height:0!important;
  padding:0!important;margin:0!important;border:0!important;
- border-radius:0 0 23px 23px!important;
- background:linear-gradient(90deg,#d58ba8,#d9a174 20%,#d2b653 40%,#91b66b 60%,#789fd4 80%,#aa83c8)!important;
- clip-path:inset(8px 0 0 0 round 0 0 23px 23px);
+ border-radius:inherit!important;
+ background:var(--ja-seasonal-shadow)!important;
+ clip-path:none!important;mask:none!important;-webkit-mask:none!important;
  box-shadow:none!important;pointer-events:none!important;z-index:-1!important;
+}
+body:not(.admin-body) .ja-seasonal-rainbow-shadow::after{
+ content:""!important;position:absolute!important;inset:-6px 0 6px!important;
+ border-radius:inherit!important;border:2px solid transparent!important;
+ background:var(--ja-seasonal-gradient) padding-box,var(--ja-seasonal-border) border-box!important;
+ pointer-events:none!important;
 }

@@ -1,6 +1,47 @@
 /* Shared shop interactions: mobile navigation, persistent cart, product detail rendering. */
 (function(){
   'use strict';
+  // Recover storefront images from transient custom-domain/CDN delivery failures.
+  // Only retry local static images; never redirect customer or catalog uploads.
+  var imageRecovery=new WeakMap();
+  var imageOrigin='https://raw.githubusercontent.com/nicholasgearinger-code/Janiks_Aniks/main/';
+  function retryStoreImage(img){
+    if(!img||img.tagName!=='IMG'||img.getAttribute('srcset'))return;
+    var url;
+    try{url=new URL(img.getAttribute('src')||'',document.baseURI);}catch(e){return;}
+    if(url.origin!==location.origin||!/^\/images\//.test(url.pathname))return;
+    var path=url.pathname.slice(1);
+    var state=imageRecovery.get(img);
+    if(!state||state.path!==path){state={path:path,attempt:0};imageRecovery.set(img,state);}
+    if(state.attempt>=2)return;
+    state.attempt++;
+    var attempt=state.attempt;
+    var current=img.getAttribute('src');
+    // Defer until existing inline error handlers have finished.
+    setTimeout(function(){
+      if(!img.isConnected||img.getAttribute('src')!==current||imageRecovery.get(img)!==state)return;
+      if(attempt===1){
+        url.searchParams.set('ja_image_retry','20261208');
+        img.src=url.href;
+      }else{
+        img.src=imageOrigin+path;
+      }
+    },0);
+  }
+  document.addEventListener('error',function(e){retryStoreImage(e.target);},true);
+  document.addEventListener('load',function(e){
+    var img=e.target;
+    if(!img||img.tagName!=='IMG'||!imageRecovery.has(img)||!img.naturalWidth)return;
+    var figure=img.closest('.ja-story-photo');
+    if(figure&&figure.hidden)figure.hidden=false;
+  },true);
+  function recoverFailedImages(){
+    document.querySelectorAll('img[src]').forEach(function(img){
+      if(img.complete&&!img.naturalWidth)retryStoreImage(img);
+    });
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',recoverFailedImages);
+  else recoverFailedImages();
   var CART_KEY='janiks-aniks-cart-v1';
   function readCart(){try{var value=JSON.parse(localStorage.getItem(CART_KEY)||'[]');return Array.isArray(value)?value.filter(function(x){return x&&typeof x.slug==='string'&&Number.isInteger(x.quantity)&&x.quantity>0;}):[];}catch(e){return [];}}
   function saveCart(cart){try{localStorage.setItem(CART_KEY,JSON.stringify(cart));}catch(e){}updateBadges();document.dispatchEvent(new Event('janiks-cart-changed'));}

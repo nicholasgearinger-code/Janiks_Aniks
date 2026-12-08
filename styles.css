@@ -12003,3 +12003,84 @@ body:not(.admin-body) .page-main.seasonal-collection-page .seasonal-collection-h
  display:none!important;
 }
 
+
+/* Signature illustrated ribbon cards — shared by home, mugs and seasons. */
+body:not(.admin-body) .page-main .home-welcome .home-shortcuts>a[href],
+body:not(.admin-body) .page-main.mug-collection-page .shop-page .mug-style-grid>a.mug-style-card,
+body:not(.admin-body) .page-main.seasonal-collection-page .seasonal-page .seasonal-grid>a.season-card{
+ display:grid!important;grid-template-columns:minmax(0,32%) minmax(0,1fr)!important;
+ grid-template-rows:minmax(0,1fr) minmax(0,1fr)!important;
+ align-items:center!important;align-content:center!important;justify-items:stretch!important;
+ column-gap:3%!important;row-gap:6px!important;padding:12px 5% 12px 3%!important;
+ min-height:0!important;max-width:none!important;width:100%!important;aspect-ratio:3 / 1!important;
+ container-type:inline-size;box-sizing:border-box!important;
+}
+body:not(.admin-body) .page-main .home-welcome .home-shortcuts>a[href]{--ja-ribbon-ink:var(--home-card-ink,#654e3e);}
+body:not(.admin-body) .page-main.mug-collection-page .shop-page .mug-style-grid>a.mug-style-card{--ja-ribbon-ink:var(--mug-ink,#654e3e);}
+body:not(.admin-body) .page-main.seasonal-collection-page .seasonal-page .seasonal-grid>a.season-card{--ja-ribbon-ink:var(--season-page-ink,#654e3e);}
+body:not(.admin-body) .page-main .home-welcome .home-shortcuts>a[href]#home-featured-season{--ja-ribbon-ink:var(--season-feature-ink,#773344);}
+body:not(.admin-body) .page-main.seasonal-collection-page .seasonal-page .seasonal-grid>a.season-card.christmas{--ja-ribbon-ink:#762b3d;}
+body:not(.admin-body) .page-main .home-welcome .home-shortcuts>a[href]#home-featured-season[data-featured-season="christmas"]{--ja-ribbon-ink:#762b3d;}
+body:not(.admin-body) .page-main .home-welcome .home-shortcuts>a[href] > strong,
+body:not(.admin-body) .page-main.mug-collection-page .shop-page .mug-style-grid>a.mug-style-card > strong,
+body:not(.admin-body) .page-main.seasonal-collection-page .seasonal-page .seasonal-grid>a.season-card > strong{
+ grid-column:2!important;grid-row:1!important;align-self:end!important;justify-self:stretch!important;
+ position:relative!important;z-index:2!important;display:block!important;
+ font-family:"Fraunces",Georgia,serif!important;font-weight:900!important;
+ font-variation-settings:"SOFT" 100,"WONK" 1!important;
+ font-size:clamp(18px,7.5cqi,60px)!important;line-height:1.08!important;letter-spacing:-.035em!important;
+ text-align:center!important;white-space:normal!important;overflow-wrap:normal!important;max-width:none!important;
+ margin:0!important;padding:0!important;background:none!important;border:0!important;box-shadow:none!important;
+ color:var(--ja-ribbon-ink)!important;-webkit-text-fill-color:var(--ja-ribbon-ink)!important;
+ -webkit-text-stroke:clamp(2.5px,1.05cqi,8px) #fffaf3!important;paint-order:stroke fill;
+ text-shadow:0 2px 0 rgba(100,65,48,.11)!important;
+}
+body:not(.admin-body) .page-main .home-welcome .home-shortcuts>a[href] > small,
+body:not(.admin-body) .page-main.mug-collection-page .shop-page .mug-style-grid>a.mug-style-card > small,
+body:not(.admin-body) .page-main.seasonal-collection-page .seasonal-page .seasonal-grid>a.season-card > small{
+ grid-column:2!important;grid-row:2!important;align-self:start!important;justify-self:stretch!important;
+ position:relative!important;z-index:2!important;display:block!important;
+ width:100%!important;max-width:none!important;box-sizing:border-box!important;
+ font:700 clamp(10px,3.65cqi,23px)/1.25 "Quicksand",sans-serif!important;
+ text-align:center!important;white-space:normal!important;overflow-wrap:normal!important;
+ color:var(--ja-ribbon-ink)!important;background:#fff6eb!important;opacity:1!important;
+ padding:6px 7%!important;margin:0!important;border:0!important;border-radius:0!important;
+ clip-path:polygon(0 0,100% 0,96% 50%,100% 100%,0 100%,4% 50%);
+}
+body:not(.admin-body) .page-main .home-welcome .home-shortcuts>a[href]>img.card-icon,
+body:not(.admin-body) .page-main.mug-collection-page .shop-page .mug-style-grid>a.mug-style-card>img.mug-style-sticker,
+body:not(.admin-body) .page-main.mug-collection-page .shop-page .mug-style-grid>a.mug-style-card>.statement-sticker,
+body:not(.admin-body) .page-main.seasonal-collection-page .seasonal-page .seasonal-grid>a.season-card>.ja-season-stage{
+ grid-column:1!important;grid-row:1 / 3!important;align-self:center!important;justify-self:center!important;
+ width:100%!important;max-width:none!important;height:auto!important;max-height:100%!important;aspect-ratio:1!important;
+ object-fit:contain!important;margin:0!important;padding:0!important;background:none!important;border:0!important;
+ outline:0!important;border-radius:0!important;box-shadow:none!important;
+ filter:drop-shadow(0 3px 2px rgba(85,53,28,.15))!important;
+}
+body:not(.admin-body) .page-main.seasonal-collection-page .seasonal-page .seasonal-grid>a.season-card>.ja-season-stage{display:grid!important;place-items:center!important;}
+body:not(.admin-body) .page-main.seasonal-collection-page .seasonal-page .seasonal-grid>a.season-card .season-artwork{width:100%!important;height:100%!important;max-width:100%!important;max-height:100%!important;object-fit:contain!important;transform:none!important;scale:1!important;margin:0!important;}
+body:not(.admin-body) .page-main .home-welcome .home-shortcuts>a[href]>.ja-home-bow,body:not(.admin-body) .page-main .home-welcome .home-shortcuts>a[href]>.ja-home-sparkle,
+body:not(.admin-body) .page-main.mug-collection-page .shop-page .mug-style-grid>a.mug-style-card>.text-link,body:not(.admin-body) .page-main.seasonal-collection-page .seasonal-page .seasonal-grid>a.season-card>.text-link,
+body:not(.admin-body) .page-main.seasonal-collection-page .seasonal-page .seasonal-grid>a.season-card>.ja-season-ornaments,body:not(.admin-body) .page-main.seasonal-collection-page .seasonal-page .seasonal-grid>a.season-card>.ja-season-edition,body:not(.admin-body) .page-main.seasonal-collection-page .seasonal-page .seasonal-grid>a.season-card .ja-season-halo{display:none!important;}
+body:not(.admin-body) .page-main.seasonal-collection-page .seasonal-page .seasonal-grid>a.season-card[hidden]{display:none!important;}
+/* Two wide cards on larger screens, a full-width card on phones. */
+body:not(.admin-body) .page-main .home-welcome .home-shortcuts,
+body:not(.admin-body) .page-main.mug-collection-page .mug-style-grid,
+body:not(.admin-body) .page-main.seasonal-collection-page .seasonal-grid{
+ grid-template-columns:repeat(2,minmax(0,1fr))!important;max-width:100%!important;
+}
+@media(max-width:700px){
+ body:not(.admin-body) .page-main .home-welcome .home-shortcuts,
+ body:not(.admin-body) .page-main.mug-collection-page .mug-style-grid,
+ body:not(.admin-body) .page-main.seasonal-collection-page .seasonal-grid{
+  grid-template-columns:minmax(0,1fr)!important;
+ }
+ body:not(.admin-body) .page-main .home-welcome .home-shortcuts>a[href],
+body:not(.admin-body) .page-main.mug-collection-page .shop-page .mug-style-grid>a.mug-style-card,
+body:not(.admin-body) .page-main.seasonal-collection-page .seasonal-page .seasonal-grid>a.season-card{aspect-ratio:auto!important;min-height:118px!important;grid-template-rows:auto auto!important;}
+ body:not(.admin-body) .page-main .home-welcome .home-shortcuts>a[href] > strong,
+body:not(.admin-body) .page-main.mug-collection-page .shop-page .mug-style-grid>a.mug-style-card > strong,
+body:not(.admin-body) .page-main.seasonal-collection-page .seasonal-page .seasonal-grid>a.season-card > strong{font-size:clamp(18px,7.6cqi,42px)!important;}
+}
+/* Longer seasonal labels need a slightly smaller display size. */
+body:not(.admin-body) .page-main.seasonal-collection-page .seasonal-page .seasonal-grid>a.season-card>strong{font-size:clamp(17px,6.1cqi,48px)!important;}

@@ -1,4 +1,4 @@
-@import url("https://fonts.googleapis.com/css2?family=Fraunces:SOFT,WONK,opsz,wght@100,1,72,900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Fraunces:SOFT,WONK,opsz,wght@100,1,72,700;100,1,72,800;100,1,72,900&family=Nunito:wght@600;700;800&family=Quicksand:wght@500;600;700&display=swap");
 /* Janiks Aniks storefront — consolidated stylesheet. Cascade order preserved. */
 *{box-sizing:border-box}
 :root{--red:#B3122E;--pink:#F9C6D3;--cream:#FFF4F0;--wine:#5A0F1F}
@@ -12169,3 +12169,26 @@ body[data-collection="plain"] main header.mug-style-collection-hero{--ja-hero-ri
 body[data-collection="statement"]:not(.admin-body) main.inner-page>header.page-heading:has(>#statement-heading-sticker:not([hidden])){--ja-hero-ribbon:"Words With Personality";color:#253c78!important;}
 body[data-collection="statement"]:not(.admin-body) main.inner-page>header.page-heading:has(>#statement-heading-sticker:not([hidden]))>#category-title{color:#253c78!important;-webkit-text-fill-color:#253c78!important;}
 body[data-collection="statement"]:not(.admin-body) main.inner-page>header.page-heading:has(>#statement-heading-sticker:not([hidden]))>#statement-heading-sticker{order:0!important;position:relative!important;inset:auto!important;transform:none!important;}
+
+/* Shared storefront typography system. Keep existing sizes, palettes and geometry. */
+:root{
+ --ja-heading-font:"Fraunces",Georgia,serif;
+ --ja-body-font:"Quicksand",system-ui,sans-serif;
+ --ja-action-font:"Nunito","Quicksand",system-ui,sans-serif;
+}
+body:not(.admin-body){font-family:var(--ja-body-font);}
+html body:not(.admin-body) :is(main,footer) :is(h1,h2,h3):not(.admin-title){
+ font-family:var(--ja-heading-font)!important;
+ font-weight:800!important;
+ font-variation-settings:"SOFT" 100,"WONK" 1!important;
+ font-style:normal!important;letter-spacing:-.025em!important;text-wrap:balance;
+}
+html body:not(.admin-body) main h1{font-weight:900!important;}
+html body:not(.admin-body) main :is(h2,h3){-webkit-text-stroke:0!important;paint-order:normal;}
+html body:not(.admin-body) main :is(.catalog-card,.ja-product-card,.cart-line-detail) :is(h2,h3){font-weight:700!important;}
+html body:not(.admin-body) :is(main,footer) :is(p,label,input,textarea,select){font-family:var(--ja-body-font)!important;}
+html body:not(.admin-body) :is(main,footer) :is(button,.btn,.btn-primary,.text-button,.ja-story-button,.statement-language-button):not(.icon-button){font-family:var(--ja-action-font)!important;font-weight:800!important;}
+html body:not(.admin-body) main :is([class$="-eyebrow"],[class$="-kicker"],.review-eyebrow){font-family:var(--ja-body-font)!important;font-weight:700!important;}
+html body:not(.admin-body) main :is(.home-shortcuts,.mug-style-grid,.seasonal-grid)>a>strong{font-family:var(--ja-heading-font)!important;font-weight:900!important;}
+html body:not(.admin-body) main :is(.home-shortcuts,.mug-style-grid,.seasonal-grid)>a>small{font-family:var(--ja-action-font)!important;font-weight:800!important;}
+html body:not(.admin-body) main .ja-story-copy h1 em{font-family:inherit!important;font-weight:inherit!important;}

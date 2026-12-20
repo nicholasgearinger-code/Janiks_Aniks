@@ -112,7 +112,18 @@
   }
   // Arrange navigation by rainbow-inspired color flow; retain quick links.
   function reorderStorefrontNav(nav){
-    var order=['fall','plushies','shop','contact','visit','payments','statement','figurines','seasonal','cart','account'];
+    nav.querySelectorAll('a[data-nav="fall"],a[data-nav="statement"],a[href="plain-mugs.html"],a[data-nav="contact"],a[data-nav="payments"]').forEach(function(link){link.remove();});
+    var order=['shop','seasonal','plushies','figurines','visit','cart','account'];
+    document.querySelectorAll('footer').forEach(function(footer){
+      var links=footer.querySelector('a[href="payments.html"]');
+      if(!footer.querySelector('a[href="contact.html"]')){
+        var contact=document.createElement('a');contact.href='contact.html';contact.textContent='Contact Us';
+        var parent=links?links.parentNode:footer.appendChild(document.createElement('p'));
+        if(parent.textContent.trim())parent.appendChild(document.createTextNode(' · '));
+        parent.appendChild(contact);
+      }
+      if(!links){var payment=document.createElement('a');payment.href='payments.html';payment.textContent='Payments';var p=footer.querySelector('a[href="contact.html"]').parentNode;p.appendChild(document.createTextNode(' · '));p.appendChild(payment);}
+    });
     order.forEach(function(key){
       var link=nav.querySelector('a[data-nav="'+key+'"]');
       if(link&&link.parentNode===nav)nav.appendChild(link);

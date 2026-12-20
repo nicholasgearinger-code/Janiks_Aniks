@@ -77,10 +77,9 @@
   function update() {
     const date=storeDate();
     const season=selectedSeason(date.month,date.day);
-    // Active seasonal promotion stays on the homepage and nav, not in the grid.
-    // During February's unassigned period, show every collection in the grid.
+    // Keep every seasonal collection accessible, including the homepage feature.
     document.querySelectorAll('.seasonal-page .season-card').forEach(card=>{
-      card.hidden=Boolean(season && card.classList.contains(season));
+      card.hidden=false;
     });
     document.querySelectorAll('#primary-nav a[data-nav="fall"]').forEach(nav=>{
       if (!season) {

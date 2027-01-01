@@ -278,8 +278,8 @@
       if(exclusionNotice)exclusionNotice.textContent='⚠ This browser could not save owner tracking exclusion. Allow site storage, then sign in again.';
       console.warn('[Janiks analytics] Could not save owner exclusion on this browser.');
     }
-    $('sign-out').hidden=false;showOnly('dashboard');if(window.JaniksInventory)window.JaniksInventory.init(client);await loadProducts();if(window.JaniksOverview)window.JaniksOverview.init(client);if(window.JaniksReviews)window.JaniksReviews.init(client);
+    $('sign-out').hidden=false;showOnly('dashboard');if(window.JaniksInventory)window.JaniksInventory.init(client);await loadProducts();if(window.JaniksOverview)window.JaniksOverview.init(client);if(window.JaniksReviews)window.JaniksReviews.init(client);if(window.JaniksVisitors)window.JaniksVisitors.init(client);
   }
-  async function signOut() { if(window.JaniksOverview)window.JaniksOverview.clear();if(window.JaniksReviews)window.JaniksReviews.clear(); await client.auth.signOut(); showOnly('login-panel');$('sign-out').hidden=true; }
+  async function signOut() { if(window.JaniksOverview)window.JaniksOverview.clear();if(window.JaniksReviews)window.JaniksReviews.clear();if(window.JaniksVisitors)window.JaniksVisitors.clear(); await client.auth.signOut(); showOnly('login-panel');$('sign-out').hidden=true; }
   document.addEventListener('DOMContentLoaded',start);
 })();

@@ -1,0 +1,24 @@
+/* Shopping confidence additions — Janiks Aniks */
+.ja-order-guide{max-width:1180px;margin:clamp(28px,5vw,58px) auto;padding:clamp(22px,4vw,42px);border:2px solid #d9b5c9;border-radius:28px;background:linear-gradient(145deg,#fffafd,#f8eaf3);box-shadow:0 7px 0 #efdce8,0 16px 34px rgba(104,65,91,.08);color:#62435a}
+.ja-order-guide .ja-guide-kicker,.ja-faq-preview .ja-guide-kicker{font-size:.78rem;letter-spacing:.12em;font-weight:800;text-transform:uppercase;color:#986b87}
+.ja-order-guide h2,.ja-faq-preview h2{margin:.25em 0 .3em;color:#62435a}
+.ja-order-guide>p,.ja-faq-preview>p{max-width:65ch;color:#765b70}
+.ja-order-steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:24px}
+.ja-order-step{padding:20px;border:1.5px solid #e4cbdc;border-radius:20px;background:#fff;color:#62435a}
+.ja-order-step .ja-step-number{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:#efd8e7;color:#744e68;font-weight:900}
+.ja-order-step h3{margin:12px 0 6px}.ja-order-step p{margin:0;color:#765b70;font-size:.94rem}
+.ja-guide-footnote{margin-top:18px;padding:14px 16px;border-radius:14px;background:#f3e6ef;color:#62435a;font-size:.92rem}
+.ja-faq-preview{max-width:1180px;margin:clamp(28px,5vw,58px) auto;padding:clamp(22px,4vw,38px);border:2px solid #c8d9cd;border-radius:26px;background:linear-gradient(145deg,#fbfffc,#edf6ef);color:#365f53}
+.ja-faq-preview h2{color:#365f53}.ja-faq-preview>p{color:#527567}
+.ja-faq-preview-links{display:flex;flex-wrap:wrap;gap:12px;margin-top:16px}
+.ja-faq-preview-links a,.ja-faq-preview-links a:visited{display:inline-flex;align-items:center;justify-content:center;padding:11px 17px;border-radius:999px;border:1.5px solid #9dbfac;background:#dcece2;color:#365f53;font-weight:800;text-decoration:none}
+.ja-faq-page{max-width:1040px;margin:0 auto;padding:clamp(22px,4vw,48px) 18px 60px;color:#62435a}
+.ja-faq-hero{text-align:center;padding:clamp(25px,5vw,48px);border:2px solid #d9b5c9;border-radius:28px;background:linear-gradient(140deg,#fffafd,#f6e6f1)}
+.ja-faq-hero h1{margin:.2em 0;color:#62435a}.ja-faq-hero p{max-width:62ch;margin:0 auto;color:#765b70}
+.ja-faq-list{display:grid;gap:14px;margin-top:26px}
+.ja-faq-item{padding:20px 22px;border:1.5px solid #e4cbdc;border-radius:18px;background:#fff;box-shadow:0 4px 0 #f3e7ef}
+.ja-faq-item h2{margin:0 0 8px;font-size:1.08rem;color:#62435a}.ja-faq-item p{margin:0;color:#765b70}
+.ja-faq-cta{margin-top:24px;padding:22px;border-radius:20px;background:#edf6ef;border:1.5px solid #c8d9cd;color:#365f53}
+.ja-faq-cta a{color:#365f53;font-weight:800}
+.ja-store-map-link{display:inline-flex;align-items:center;gap:8px;margin-top:8px;padding:11px 16px;border-radius:999px;background:#e6efe5;border:1.5px solid #c1d3bd;color:#425c3d;font-weight:800;text-decoration:none}
+@media(max-width:720px){.ja-order-steps{grid-template-columns:1fr}.ja-order-step{padding:17px}.ja-order-guide,.ja-faq-preview{margin-inline:12px}.ja-faq-item{padding:17px}}

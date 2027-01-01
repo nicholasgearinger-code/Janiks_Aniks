@@ -164,3 +164,15 @@
 .ja-admin-gallery-actions button{min-width:34px;min-height:34px;border-radius:9px;border:1px solid #e8bdd0;background:#fff;color:#9b3a61;font-size:17px;cursor:pointer}
 .ja-admin-gallery-actions button:disabled{opacity:.4;cursor:not-allowed}
 @media(max-width:450px){.ja-admin-gallery-item{gap:7px;padding:7px}.ja-admin-gallery-item>img{width:52px;height:52px}.ja-admin-gallery-actions button{min-width:29px;min-height:32px}}
+
+/* Daily visitor trends */
+.visitor-trends-card{margin:18px 0 22px;background:linear-gradient(145deg,#fff 0%,#fff8fb 100%)}
+.visitor-trends-card .admin-heading-row{align-items:flex-end;gap:14px}
+.visitor-trends-card .admin-heading-row h2{margin:0 0 5px}
+.visitor-trends-card .admin-heading-row p{margin:0}
+.visitor-trends-card .analytics-toolbar{margin:0;align-items:flex-end}
+.visitor-trends-card .analytics-chart{min-height:260px;padding:10px 4px 0}
+.visitor-trends-card .analytics-chart svg{width:100%;height:auto;overflow:visible}
+.visitor-trend-kpis{grid-template-columns:repeat(3,minmax(0,1fr));margin:18px 0 8px}
+.visitor-trend-kpis article{background:#fffafd;border-color:#f1d7e2}
+@media(max-width:680px){.visitor-trends-card .admin-heading-row{align-items:stretch}.visitor-trends-card .analytics-toolbar{width:100%;gap:8px}.visitor-trends-card .analytics-toolbar label{flex:1;min-width:0}.visitor-trends-card .analytics-toolbar button{white-space:nowrap}.visitor-trend-kpis{gap:7px}.visitor-trend-kpis article{padding:12px 9px}.visitor-trend-kpis strong{font-size:22px}}

@@ -12,12 +12,17 @@ try{
  const client=window.supabase.createClient(config.projectUrl,config.publishableKey);
  const session=await client.auth.getSession();
  if(!session.data?.session?.access_token)throw Error('Sign in to your customer account before placing an order.');
+ const signature=JSON.stringify(lines.map(x=>({slug:x.slug,quantity:x.quantity})).sort((a,b)=>a.slug.localeCompare(b.slug)));
+ const storageKey='janiks-checkout-idempotency-v1';let saved=null;
+ try{saved=JSON.parse(localStorage.getItem(storageKey)||'null')}catch{}
+ if(!saved||saved.signature!==signature||typeof saved.key!=='string'){saved={signature,key:crypto.randomUUID()};localStorage.setItem(storageKey,JSON.stringify(saved));}
  const response=await fetch(config.projectUrl+'/functions/v1/create-gcash-order',{
   method:'POST',headers:{'Content-Type':'application/json','apikey':config.publishableKey,'Authorization':'Bearer '+session.data.session.access_token},
-  body:JSON.stringify({name:$('checkout-name').value.trim(),phone:$('checkout-phone').value.trim(),fulfillment:$('checkout-fulfillment').value,items:lines.map(x=>({slug:x.slug,quantity:x.quantity}))})
+  body:JSON.stringify({name:$('checkout-name').value.trim(),phone:$('checkout-phone').value.trim(),fulfillment:$('checkout-fulfillment').value,items:lines.map(x=>({slug:x.slug,quantity:x.quantity})),idempotency_key:saved.key})
  });
  const data=await response.json();
- if(!response.ok)throw Error(data.error||'Unable to create GCash order');
+ if(!response.ok)throw Error(data.error||'Unable to create order');
+ try{localStorage.removeItem(storageKey)}catch{}
  $('checkout-message').textContent='Order '+data.order_number+' recorded. Payment is pending until the store receives and verifies your GCash transaction. Only after payment verification will we arrange your order. We will confirm a specific pickup day once the items are ready at the pickup store. No shipping or delivery. Do not visit before confirmation; contact us ahead of time if you need to reschedule. Use the QR code or payment link below, paying exactly '+money(data.total)+'.';
  const area=$('gcash-payments');area.hidden=false;
  const img=$('gcash-qr');img.src=config.gcashQrImage;
@@ -25,5 +30,5 @@ try{
  $('gcash-order-number').textContent=data.order_number;
  $('gcash-total').textContent=money(data.total);
  button.textContent='Order submitted';button.disabled=true;
- }catch(error){$('checkout-message').textContent=error.message||'Checkout unavailable';button.disabled=false;}});
+}catch(error){$('checkout-message').textContent=error.message||'Checkout unavailable';button.disabled=false;}});
 });})();
